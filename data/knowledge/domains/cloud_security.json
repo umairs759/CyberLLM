@@ -1,0 +1,16 @@
+{
+  "domain": "Cloud Security",
+  "cybok_ka": "C11",
+  "topics": [
+    {
+      "title": "AWS S3 Bucket Security",
+      "description": "Ensuring object storage is not publicly readable or writable.",
+      "remediation": "Enable S3 Block Public Access at the account and bucket level."
+    },
+    {
+      "title": "Cloud IAM Least Privilege",
+      "description": "Granting only necessary actions on specific resource ARNs.",
+      "remediation": "Avoid Principal * and Action * in policy statements."
+    }
+  ]
+}

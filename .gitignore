@@ -1,0 +1,50 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+deploy/staging.env
+
+# Virtual environments
+.venv/
+.venv-clean/
+.venv-clean-tmp/
+venv/
+ENV/
+env/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Logs
+*.log*
+logs/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+test-results/
+playwright-report/
+tests/out/
+
+# Local knowledge index and SQLite transient files
+knowledge/index/*.db
+knowledge/index/*.db-shm
+knowledge/index/*.db-wal
+knowledge/index/backups/
+knowledge/backups/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+.cache/playwright/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

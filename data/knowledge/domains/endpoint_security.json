@@ -1,0 +1,11 @@
+{
+  "domain": "Endpoint Security",
+  "cybok_ka": "B5",
+  "topics": [
+    {
+      "title": "Living-off-the-Land Binaries (LOLBAS)",
+      "description": "Using trusted system binaries (certutil, bitsadmin, mshta, wmic) to execute malicious code.",
+      "detection": "Process execution anomalies with certutil -urlcache or bitsadmin /transfer."
+    }
+  ]
+}

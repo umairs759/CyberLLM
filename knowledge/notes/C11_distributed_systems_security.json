@@ -1,0 +1,50 @@
+{
+  "note_id": "C11_distributed_systems_security",
+  "topic": "Distributed Systems Security",
+  "definition": "Distributed Systems Security (C11) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Systems Security' category. INTRODUCTION A distributed system is typically a composition of geo-dispersed resources (computing and communication) that collectively (a) provides services that link dispersed data producers and consumers, (b) provides on-demand, highly reliable, highly available, and consistent resource access, often using replication schemas to handle resource failures, and (c) enables a collective aggregated capability (computational or services) from the distributed resources to provide (an illusion of) a logically centralised/coordinated resource or service. Expanding on the above, the distributed resources are typically dispersed (for example, in an Azure or Amazon Cloud, in Peer-to-Peer Systems such as Gnutella or BitTorrent, or in a Blockchain implementation such as Bitcoin or Ethereum) to provide various features to the users. These include geo-proximate and low-latency access to computing elements, high-bandwidth and high-performance resource access, and especially highly-available unin- terrupted services in the case of resource failure",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 437\u2013468 across 24 indexed sections. gh-performance resource access, and especially highly-available unin- terrupted services in the case of resource failure or deliberate breaches. The overall technical needs in a distributed system consequently relate to the orchestration of the distributed resources such that the user can transparently access the enhanced services arising from the distribution of resources without having to deal with the technical mechanisms providing the varied forms of distributed resource and service orchestrations. To support these functionalities, a distributed system commonly entails a progression of four elements.",
+  "important_terminology": [
+    "Classes of Distributed Systems and Vulnerabilities",
+    "Classes of Distributed Systems",
+    "Classes of Vulnerabilities & Threats",
+    "Access/Admission Control & ID Management",
+    "Data Transportation",
+    "Resource Management and Coordination Services"
+  ],
+  "technical_concepts": [
+    "12.1 Classes of Distributed Systems and Vulnerabilities (pp. 439\u2013441)",
+    "12.1.1 Classes of Distributed Systems (pp. 439\u2013439)",
+    "12.1.2 Classes of Vulnerabilities & Threats (pp. 440\u2013441)",
+    "12.1.2.1 Access/Admission Control & ID Management (pp. 440\u2013440)",
+    "12.1.2.2 Data Transportation (pp. 441\u2013441)",
+    "12.1.2.3 Resource Management and Coordination Services (pp. 441\u2013441)",
+    "12.1.2.4 Data Security (pp. 442\u2013442)",
+    "12.2 Distributed Systems: Decentralised P2P Models (pp. 442\u2013444)"
+  ],
+  "defensive_applications": [
+    "Byzantine-resilient consensus",
+    "Zero Trust service-to-service mTLS",
+    "Cloud IAM & isolation"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK C11 section '12.1 Classes of Distributed Systems and Vulnerabilities' (p.439)",
+    "Referenced in CyBOK C11 section '12.1.1 Classes of Distributed Systems' (p.439)",
+    "Referenced in CyBOK C11 section '12.1.2 Classes of Vulnerabilities & Threats' (p.440)"
+  ],
+  "common_misconceptions": [
+    "Perimeter firewalls do not protect internal east-west traffic in distributed microservices."
+  ],
+  "related_cybersecurity_topics": [
+    "Network Security (E18)",
+    "Authentication, Authorisation & Accountability (C13)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "C11 \u2014 Distributed Systems Security (Systems Security)",
+  "page_reference": "pp. 437\u2013468",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

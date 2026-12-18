@@ -1,0 +1,16 @@
+{
+  "domain": "Identity & Access Management",
+  "cybok_ka": "C13",
+  "topics": [
+    {
+      "title": "Kerberoasting",
+      "description": "Requesting TGS tickets for Service Principal Names (SPNs) and cracking the RC4/AES hashes offline.",
+      "detection": "Event ID 4769 with Ticket Encryption Type 0x17 (RC4)."
+    },
+    {
+      "title": "DCSync Attack",
+      "description": "Simulating a Domain Controller via DRSUAPI to replicate password hashes from Active Directory.",
+      "detection": "Event ID 4662 with Replicating Directory Changes permissions."
+    }
+  ]
+}

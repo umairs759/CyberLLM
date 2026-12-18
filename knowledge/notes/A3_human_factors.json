@@ -1,0 +1,50 @@
+{
+  "note_id": "A3_human_factors",
+  "topic": "Human Factors",
+  "definition": "Human Factors (A3) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Human, Organisational & Regulatory Aspects' category. Angela Sasse Ruhr Universit\u00e4t Bochum & University College London Awais Rashid University of Bristol",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 191\u2013214 across 16 indexed sections. 4.1 INTRODUCTION: UNDERSTANDING HUMAN BEHAVIOUR IN SECURITY In their foundational 1975 paper,The Protection of Information in Computer Systems, Jerome Saltzer and Michael Schroeder established ten principles for designing security [ 11]. Three of those principles are rooted in the knowledge of behavioural sciences: \u2022 Psychology:the security mechanism must be \u2018psychologically acceptable\u2019 to the humans who have to apply it; \u2022 Human Factors and Economics:each individual user, and the organisation as a whole, should have to deal with as few distinct security mechanisms as possible; \u2022 Crime Science and Economics:the effort required to beat a security measure should exceed the resources and potential rewards for the attacker. Nearly 100 years before Schroeder & Saltzer, the founding father of cryptography, Auguste Kerckhoffs formulated six principles for operating a secure communication system, with a key focus on human factors: Three of those were\u201cit must be easy to use and must neither require stress of mind nor the knowledge of a long",
+  "important_terminology": [
+    "Introduction: Understanding human behaviour in security",
+    "Usable security \u2013 the basics",
+    "Fitting the task to the human",
+    "General human capabilities and limitations",
+    "Goals and tasks",
+    "Interaction Context"
+  ],
+  "technical_concepts": [
+    "4.1 Introduction: Understanding human behaviour in security (pp. 192\u2013193)",
+    "4.2 Usable security \u2013 the basics (pp. 194\u2013202)",
+    "4.2.1 Fitting the task to the human (pp. 195\u2013202)",
+    "4.2.1.1 General human capabilities and limitations (pp. 195\u2013197)",
+    "4.2.1.2 Goals and tasks (pp. 198\u2013200)",
+    "4.2.1.3 Interaction Context (pp. 201\u2013201)",
+    "4.2.1.4 Capabilities and limitations of the device (pp. 202\u2013202)",
+    "4.3 Human Error (pp. 203\u2013205)"
+  ],
+  "defensive_applications": [
+    "Phishing-resistant MFA rollout",
+    "Usable security policy design",
+    "Security culture measurement"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK A3 section '4.1 Introduction: Understanding human behaviour in security' (p.192)",
+    "Referenced in CyBOK A3 section '4.2 Usable security \u2013 the basics' (p.194)",
+    "Referenced in CyBOK A3 section '4.2.1 Fitting the task to the human' (p.195)"
+  ],
+  "common_misconceptions": [
+    "Users are not simply 'the weakest link'; poorly designed security workflows cause workarounds."
+  ],
+  "related_cybersecurity_topics": [
+    "Risk Management & Governance (A1)",
+    "Authentication, Authorisation & Accountability (C13)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "A3 \u2014 Human Factors (Human, Organisational & Regulatory Aspects)",
+  "page_reference": "pp. 191\u2013214",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

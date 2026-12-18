@@ -1,0 +1,16 @@
+{
+  "domain": "Network Security",
+  "cybok_ka": "E18",
+  "topics": [
+    {
+      "title": "DNS Tunneling",
+      "description": "Encoding non-DNS data into DNS queries/responses to bypass firewalls.",
+      "detection": "High volume of unique subdomains, high entropy in labels, unusual TXT/NULL record queries."
+    },
+    {
+      "title": "TLS Inspection & Decryption",
+      "description": "Terminating encrypted sessions to inspect payload for threats before re-encrypting.",
+      "best_practices": "Exclude banking/healthcare, validate certificate chains and revocation status."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_document": "Security Engineering: A Guide to Building Dependable Distributed Systems (3rd Edition)",
+  "license_type": "COPYRIGHTED_RESTRICTED",
+  "source_status": "SOURCE_MISSING",
+  "expected_source_path": "knowledge_sources/restricted/SEv3.pdf",
+  "content_policy": "Do not store or publish verbatim textbook passages. Write independent summaries only after verifying them against the authorized source.",
+  "note_fields": [
+    "topic",
+    "definition",
+    "explanation",
+    "important_terminology",
+    "technical_concepts",
+    "defensive_applications",
+    "practical_examples",
+    "common_misconceptions",
+    "related_cybersecurity_topics",
+    "source_document",
+    "chapter_or_section",
+    "page_reference",
+    "verification_status"
+  ],
+  "notes": []
+}

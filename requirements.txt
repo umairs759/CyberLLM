@@ -1,0 +1,10 @@
+# CyberGPT Core Production Dependencies
+Flask==3.1.3
+flask-cors==6.0.5
+aiohttp==3.14.4
+gunicorn==27.0.1
+python-dotenv==1.2.2
+pypdf==6.21.4
+Werkzeug==3.1.9
+Flask-WTF==1.2.2
+redis==6.4.0

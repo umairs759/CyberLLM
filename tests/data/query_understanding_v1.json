@@ -1,0 +1,23 @@
+[
+  {"ka":"A1","topic":"risk management","english":"What is risk management?","roman_urdu":"Mujhe risk management asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"A2","topic":"GDPR","english":"What is GDPR?","roman_urdu":"Mujhe GDPR asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"A3","topic":"social engineering","english":"What is social engineering?","roman_urdu":"Mujhe social engineering asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"A4","topic":"privacy","english":"What is privacy?","roman_urdu":"Mujhe privacy asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"B5","topic":"ransomware","english":"What is ransomware?","roman_urdu":"Mujhe ransomware asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"B6","topic":"threat actor","english":"What is a threat actor?","roman_urdu":"Mujhe threat actor asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"B7","topic":"incident response","english":"What is incident response?","roman_urdu":"Mujhe incident response asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"B8","topic":"forensics","english":"What is forensics?","roman_urdu":"Mujhe forensics asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"C9","topic":"cryptography","english":"What is cryptography?","roman_urdu":"Mujhe cryptography asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"C10","topic":"operating system","english":"What is operating system security?","roman_urdu":"Mujhe operating system security asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"C11","topic":"cloud security","english":"What is cloud security?","roman_urdu":"Mujhe cloud security asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"C12","topic":"formal verification","english":"What is formal verification?","roman_urdu":"Mujhe formal verification asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"C13","topic":"MFA","english":"What is MFA?","roman_urdu":"Mujhe MFA asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"D14","topic":"buffer overflow","english":"What is a buffer overflow?","roman_urdu":"Mujhe buffer overflow asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"D15","topic":"SQL injection","english":"What is SQL injection?","roman_urdu":"Mujhe SQL injection asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"D16","topic":"threat modeling","english":"What is threat modeling?","roman_urdu":"Mujhe threat modeling asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"E17","topic":"TLS","english":"What is TLS?","roman_urdu":"Mujhe TLS asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"E18","topic":"firewall","english":"What is a firewall?","roman_urdu":"Mujhe firewall asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"E19","topic":"TPM","english":"What is a TPM?","roman_urdu":"Mujhe TPM asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"E20","topic":"industrial control","english":"What is industrial control security?","roman_urdu":"Mujhe industrial control security asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"},
+  {"ka":"E21","topic":"wireless","english":"What is wireless security?","roman_urdu":"Mujhe wireless security asaan alfaz mein samjhao, defender ko kya verify karna chahiye?"}
+]

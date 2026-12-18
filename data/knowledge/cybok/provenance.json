@@ -1,0 +1,51 @@
+{
+  "ontology_id": "cybergpt_embedded_concept_ontology",
+  "declared_ontology_version": "1.1.0",
+  "engine_identifier": "cybok-engine-v1.1.0",
+  "declared_by": "services/knowledge_engine.py",
+  "nodes_path": "data/knowledge/cybok/nodes.json",
+  "node_count": 32,
+  "knowledge_area_count": 21,
+  "per_node_source_citations": false,
+  "original_v1_1_source_artifact_available": false,
+  "version_comparison": {
+    "comparison_target": "CyBOK v1.2.0 indexed source",
+    "target_source_key": "cybok_v1_2_0",
+    "target_version": "1.2.0",
+    "target_sha256": "4fac5cd0ada7e9b17c23b1db20d5ba7776defc1eb1453f8160804607d5e97b94",
+    "metadata_mismatches": [
+      {
+        "knowledge_area": "E20",
+        "legacy_title": "Cyber-Physical Systems (CPS) / ICS-SCADA",
+        "v1_2_title": "Cyber-Physical Systems Security",
+        "category_matches": true
+      }
+    ],
+    "node_by_node_content_validation": "not possible: original v1.1 source and node-level citations are unavailable"
+  },
+  "coverage_limit": "The 32 embedded concepts map to all 21 Knowledge Areas but do not establish complete topic coverage in any area.",
+  "content_action": "No concept node content or existing database record was modified or relabeled. One verifiable terminology correction supported by the indexed CyBOK v1.2.0 taxonomy was applied: E20 title in CYBOK_KA_INDEX and cybok_index.json corrected from \"Cyber-Physical Systems (CPS) / ICS-SCADA\" to \"Cyber-Physical Systems Security\" (v1.2.0 official title; category unchanged). The engine version label (cybok_engine-v1.1.0 / cybok_version 1.1.0) was retained because the original v1.1.0 source artifact is unavailable and node content cannot be certified node-by-node. A taxonomy_version (1.2.0) field was added to stats() so the KA index alignment is documented separately from the engine version.",
+  "actions_taken": [
+    {
+      "action": "cybok_ka_index_e20_title_correction",
+      "ka_code": "E20",
+      "previous_title": "Cyber-Physical Systems (CPS) / ICS-SCADA",
+      "corrected_title": "Cyber-Physical Systems Security",
+      "category": "Infrastructure Security",
+      "supported_by": "CyBOK v1.2.0 indexed taxonomy",
+      "files": [
+        "services/knowledge_engine.py",
+        "data/knowledge/cybok/cybok_index.json"
+      ]
+    },
+    {
+      "action": "taxonomy_version_metadata_added",
+      "field": "taxonomy_version",
+      "value": "1.2.0",
+      "file": "services/knowledge_engine.py"
+    }
+  ],
+  "comparison_report": "knowledge/reports/ontology_provenance_comparison.json",
+  "reviewed_on": "2026-12-01",
+  "reviewed_on_phase2": "2026-12-03"
+}

@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "dataset_name": "CyberGPT Deterministic Forensic Evaluation Benchmark",
+    "version": "2.0.0",
+    "description": "Ground-truth labelled samples for deterministic artifact extraction, parsing, and classification."
+  },
+  "ip_test_cases": [
+    {
+      "input": "Attack originated from 192.168.1.100 onto host",
+      "expected_type": "ipv4",
+      "expected_val": "192.168.1.100",
+      "is_valid": true,
+      "scope": "Private/Internal"
+    },
+    {
+      "input": "C2 server hosted at 198.51.100.25 in test network",
+      "expected_type": "ipv4",
+      "expected_val": "198.51.100.25",
+      "is_valid": true,
+      "scope": "Documentation/Test"
+    },
+    {
+      "input": "Public gateway reached at 8.8.8.8",
+      "expected_type": "ipv4",
+      "expected_val": "8.8.8.8",
+      "is_valid": true,
+      "scope": "Public/Routable"
+    },
+    {
+      "input": "Corrupted octet 999.12.34.56 detected in log",
+      "expected_type": "ipv4",
+      "expected_val": "999.12.34.56",
+      "is_valid": false,
+      "scope": null
+    },
+    {
+      "input": "Subnet route 10.0.0.0/24 allocated",
+      "expected_type": "cidr",
+      "expected_val": "10.0.0.0/24",
+      "is_valid": true,
+      "scope": "Private/Internal"
+    },
+    {
+      "input": "IPv6 target 2001:db8::8a2e:370:7334 identified",
+      "expected_type": "ipv6",
+      "expected_val": "2001:db8::8a2e:370:7334",
+      "is_valid": true,
+      "scope": "Documentation/Test"
+    }
+  ],
+  "hash_test_cases": [
+    {
+      "input": "Stager MD5: 5d41402abc4b2a76b9719d911017c592",
+      "expected_type": "md5",
+      "expected_val": "5d41402abc4b2a76b9719d911017c592",
+      "is_valid": true
+    },
+    {
+      "input": "Invalid MD5 non-hex: 5d41402abc4b2a76b9719d911017z999",
+      "expected_type": "md5",
+      "expected_val": null,
+      "is_valid": false
+    },
+    {
+      "input": "Payload SHA1: a9993e364706816aba3e25717850c26c9cd0d89d",
+      "expected_type": "sha1",
+      "expected_val": "a9993e364706816aba3e25717850c26c9cd0d89d",
+      "is_valid": true
+    },
+    {
+      "input": "Beacon SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_type": "sha256",
+      "expected_val": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "is_valid": true
+    }
+  ],
+  "cve_test_cases": [
+    {
+      "input": "Exploiting Log4Shell CVE-2021-44228 in perimeter",
+      "cve_id": "CVE-2021-44228",
+      "is_valid": true,
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "input": "XZ backdoor identified as CVE-2024-3094",
+      "cve_id": "CVE-2024-3094",
+      "is_valid": true,
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "input": "Novel vulnerability candidate CVE-2025-99881 registered",
+      "cve_id": "CVE-2025-99881",
+      "is_valid": true,
+      "status": "UNVERIFIED"
+    },
+    {
+      "input": "Historical 1999 landmark CVE-1999-0524 ping of death",
+      "cve_id": "CVE-1999-0524",
+      "is_valid": true,
+      "status": "UNVERIFIED"
+    },
+    {
+      "input": "Out of range year CVE-1995-1234 not supported",
+      "cve_id": "CVE-1995-1234",
+      "is_valid": false,
+      "status": "INVALID"
+    },
+    {
+      "input": "Impossible future year CVE-2099-0001 fabricated",
+      "cve_id": "CVE-2099-0001",
+      "is_valid": false,
+      "status": "INVALID"
+    }
+  ],
+  "mitre_test_cases": [
+    {
+      "input": "Observed PowerShell execution via T1059.001",
+      "tech": "T1059.001",
+      "is_valid": true,
+      "verified": true
+    },
+    {
+      "input": "Credential dumping via T1003 on domain controller",
+      "tech": "T1003",
+      "is_valid": true,
+      "verified": true
+    },
+    {
+      "input": "Fake technique T9999.999 reported",
+      "tech": "T9999.999",
+      "is_valid": true,
+      "verified": false
+    }
+  ],
+  "log_test_cases": [
+    {
+      "input": "EventID: 4625 LogonType: 3 User: Administrator SourceIP: 198.51.100.99 Status: 0xC000006A",
+      "log_type": "windows_event",
+      "event_id": 4625,
+      "action": "Failed Logon"
+    },
+    {
+      "input": "Event ID: 7045 Service Name: PSEXESVC Service File Name: %SystemRoot%\\PSEXESVC.exe",
+      "log_type": "windows_event",
+      "event_id": 7045,
+      "action": "Service Installed (Potential Lateral Movement)"
+    },
+    {
+      "input": "Microsoft-Windows-Sysmon Event ID 1: ProcessCreate Image: C:\\Windows\\System32\\cmd.exe CommandLine: cmd.exe /c whoami",
+      "log_type": "sysmon",
+      "event_id": 1,
+      "action": "Process Creation"
+    },
+    {
+      "input": "sshd[12445]: Failed password for invalid user root from 198.51.100.55 port 44322 ssh2",
+      "log_type": "linux_auth",
+      "action": "Failed SSH Login"
+    }
+  ],
+  "intent_routing_test_cases": [
+    {
+      "query": "how to detect kerberoasting in windows event logs",
+      "expected_off_topic": false
+    },
+    {
+      "query": "explain time based blind sql injection",
+      "expected_off_topic": false
+    },
+    {
+      "query": "what is trading in stock market",
+      "expected_off_topic": true
+    },
+    {
+      "query": "how to bake chocolate chip cookies",
+      "expected_off_topic": true
+    },
+    {
+      "query": "smart contract exploit during decentralized trading",
+      "expected_off_topic": false
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "total_notes": 21,
+  "generated_at": "2026-11-30T16:51:46.204057+00:00",
+  "notes": [
+    {
+      "note_id": "A1_risk_management_governance",
+      "ka_code": "A1",
+      "title": "Risk Management & Governance",
+      "page_reference": "pp. 65\u201394",
+      "json_file": "knowledge/notes/A1_risk_management_governance.json",
+      "md_file": "knowledge/notes/A1_risk_management_governance.md"
+    },
+    {
+      "note_id": "A2_law_regulation",
+      "ka_code": "A2",
+      "title": "Law & Regulation",
+      "page_reference": "pp. 95\u2013190",
+      "json_file": "knowledge/notes/A2_law_regulation.json",
+      "md_file": "knowledge/notes/A2_law_regulation.md"
+    },
+    {
+      "note_id": "A3_human_factors",
+      "ka_code": "A3",
+      "title": "Human Factors",
+      "page_reference": "pp. 191\u2013214",
+      "json_file": "knowledge/notes/A3_human_factors.json",
+      "md_file": "knowledge/notes/A3_human_factors.md"
+    },
+    {
+      "note_id": "A4_privacy_online_rights",
+      "ka_code": "A4",
+      "title": "Privacy & Online Rights",
+      "page_reference": "pp. 215\u2013241",
+      "json_file": "knowledge/notes/A4_privacy_online_rights.json",
+      "md_file": "knowledge/notes/A4_privacy_online_rights.md"
+    },
+    {
+      "note_id": "B5_malware_attack_technologies",
+      "ka_code": "B5",
+      "title": "Malware & Attack Technologies",
+      "page_reference": "pp. 245\u2013266",
+      "json_file": "knowledge/notes/B5_malware_attack_technologies.json",
+      "md_file": "knowledge/notes/B5_malware_attack_technologies.md"
+    },
+    {
+      "note_id": "B6_adversarial_behaviours",
+      "ka_code": "B6",
+      "title": "Adversarial Behaviours",
+      "page_reference": "pp. 267\u2013294",
+      "json_file": "knowledge/notes/B6_adversarial_behaviours.json",
+      "md_file": "knowledge/notes/B6_adversarial_behaviours.md"
+    },
+    {
+      "note_id": "B7_security_operations_incident_management",
+      "ka_code": "B7",
+      "title": "Security Operations & Incident Management",
+      "page_reference": "pp. 295\u2013332",
+      "json_file": "knowledge/notes/B7_security_operations_incident_management.json",
+      "md_file": "knowledge/notes/B7_security_operations_incident_management.md"
+    },
+    {
+      "note_id": "B8_forensics",
+      "ka_code": "B8",
+      "title": "Forensics",
+      "page_reference": "pp. 333\u2013361",
+      "json_file": "knowledge/notes/B8_forensics.json",
+      "md_file": "knowledge/notes/B8_forensics.md"
+    },
+    {
+      "note_id": "C9_cryptography",
+      "ka_code": "C9",
+      "title": "Cryptography",
+      "page_reference": "pp. 365\u2013400",
+      "json_file": "knowledge/notes/C9_cryptography.json",
+      "md_file": "knowledge/notes/C9_cryptography.md"
+    },
+    {
+      "note_id": "C10_operating_systems_virtualisation_security",
+      "ka_code": "C10",
+      "title": "Operating Systems & Virtualisation Security",
+      "page_reference": "pp. 401\u2013436",
+      "json_file": "knowledge/notes/C10_operating_systems_virtualisation_security.json",
+      "md_file": "knowledge/notes/C10_operating_systems_virtualisation_security.md"
+    },
+    {
+      "note_id": "C11_distributed_systems_security",
+      "ka_code": "C11",
+      "title": "Distributed Systems Security",
+      "page_reference": "pp. 437\u2013468",
+      "json_file": "knowledge/notes/C11_distributed_systems_security.json",
+      "md_file": "knowledge/notes/C11_distributed_systems_security.md"
+    },
+    {
+      "note_id": "C12_formal_methods_for_security",
+      "ka_code": "C12",
+      "title": "Formal Methods for Security",
+      "page_reference": "pp. 469\u2013508",
+      "json_file": "knowledge/notes/C12_formal_methods_for_security.json",
+      "md_file": "knowledge/notes/C12_formal_methods_for_security.md"
+    },
+    {
+      "note_id": "C13_authentication_authorisation_accountability",
+      "ka_code": "C13",
+      "title": "Authentication, Authorisation & Accountability",
+      "page_reference": "pp. 509\u2013537",
+      "json_file": "knowledge/notes/C13_authentication_authorisation_accountability.json",
+      "md_file": "knowledge/notes/C13_authentication_authorisation_accountability.md"
+    },
+    {
+      "note_id": "D14_software_security",
+      "ka_code": "D14",
+      "title": "Software Security",
+      "page_reference": "pp. 541\u2013568",
+      "json_file": "knowledge/notes/D14_software_security.json",
+      "md_file": "knowledge/notes/D14_software_security.md"
+    },
+    {
+      "note_id": "D15_web_mobile_security",
+      "ka_code": "D15",
+      "title": "Web & Mobile Security",
+      "page_reference": "pp. 569\u2013602",
+      "json_file": "knowledge/notes/D15_web_mobile_security.json",
+      "md_file": "knowledge/notes/D15_web_mobile_security.md"
+    },
+    {
+      "note_id": "D16_secure_software_lifecycle",
+      "ka_code": "D16",
+      "title": "Secure Software Lifecycle",
+      "page_reference": "pp. 603\u2013661",
+      "json_file": "knowledge/notes/D16_secure_software_lifecycle.json",
+      "md_file": "knowledge/notes/D16_secure_software_lifecycle.md"
+    },
+    {
+      "note_id": "E17_applied_cryptography",
+      "ka_code": "E17",
+      "title": "Applied Cryptography",
+      "page_reference": "pp. 665\u2013716",
+      "json_file": "knowledge/notes/E17_applied_cryptography.json",
+      "md_file": "knowledge/notes/E17_applied_cryptography.md"
+    },
+    {
+      "note_id": "E18_network_security",
+      "ka_code": "E18",
+      "title": "Network Security",
+      "page_reference": "pp. 717\u2013752",
+      "json_file": "knowledge/notes/E18_network_security.json",
+      "md_file": "knowledge/notes/E18_network_security.md"
+    },
+    {
+      "note_id": "E19_hardware_security",
+      "ka_code": "E19",
+      "title": "Hardware Security",
+      "page_reference": "pp. 753\u2013778",
+      "json_file": "knowledge/notes/E19_hardware_security.json",
+      "md_file": "knowledge/notes/E19_hardware_security.md"
+    },
+    {
+      "note_id": "E20_cyber_physical_systems_security",
+      "ka_code": "E20",
+      "title": "Cyber-Physical Systems Security",
+      "page_reference": "pp. 779\u2013812",
+      "json_file": "knowledge/notes/E20_cyber_physical_systems_security.json",
+      "md_file": "knowledge/notes/E20_cyber_physical_systems_security.md"
+    },
+    {
+      "note_id": "E21_physical_layer_telecommunications_security",
+      "ka_code": "E21",
+      "title": "Physical Layer & Telecommunications Security",
+      "page_reference": "pp. 813\u2013840",
+      "json_file": "knowledge/notes/E21_physical_layer_telecommunications_security.json",
+      "md_file": "knowledge/notes/E21_physical_layer_telecommunications_security.md"
+    }
+  ]
+}

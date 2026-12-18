@@ -1,0 +1,66 @@
+{
+  "framework": "NIST SP 800-61r2",
+  "title": "Computer Security Incident Handling Guide",
+  "source_name": "NIST Computer Security Division",
+  "source_url": "https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final",
+  "publication": "Special Publication 800-61 Revision 2",
+  "last_verification_date": "2026-03-01",
+  "phases": [
+    {
+      "phase": "Preparation",
+      "description": "Establishing incident response capability, tools, communication channels, baselines, and preventative controls before an incident occurs.",
+      "key_actions": [
+        "Develop and test IR playbooks",
+        "Deploy EDR and centralized SIEM ingestion",
+        "Establish out-of-band communication channels",
+        "Train response personnel"
+      ]
+    },
+    {
+      "phase": "Detection & Analysis",
+      "description": "Identifying signs of an incident (precursors and indicators), determining scope, validating alerts to filter false positives, and prioritizing response.",
+      "key_actions": [
+        "Correlate telemetry across host, network, and cloud",
+        "Triage indicators against threat intelligence",
+        "Document timeline of adversary activities",
+        "Determine affected assets and scope"
+      ]
+    },
+    {
+      "phase": "Containment",
+      "description": "Limiting the impact of an incident and preventing further damage before components are destroyed or corrupted.",
+      "key_actions": [
+        "Short-term containment: network isolation of compromised hosts, revoking active session tokens",
+        "Long-term containment: applying temporary firewall rules, disabling compromised accounts",
+        "Evidence preservation before destructive remediation"
+      ]
+    },
+    {
+      "phase": "Eradication",
+      "description": "Eliminating components of the incident, such as deleting malware, disabling breached user accounts, and addressing exploited vulnerabilities.",
+      "key_actions": [
+        "Remove malware, persistence keys, cron jobs, and scheduled tasks",
+        "Revoke and rotate compromised credentials and certificates",
+        "Remediate underlying vulnerabilities (patching, configuration hardening)"
+      ]
+    },
+    {
+      "phase": "Recovery",
+      "description": "Restoring systems to normal operation, confirming clean operations, and remediating vulnerabilities to prevent repeat incidents.",
+      "key_actions": [
+        "Restore systems from verified clean backups or golden images",
+        "Rebuild compromised servers in clean environments",
+        "Increase monitoring fidelity on affected segments"
+      ]
+    },
+    {
+      "phase": "Post-Incident Activity (Lessons Learned)",
+      "description": "Reviewing incident handling performance to improve future response, document root cause, and update procedures.",
+      "key_actions": [
+        "Conduct post-mortem / lessons learned meeting within 2 weeks",
+        "Document final incident report with executive summary and technical appendices",
+        "Update detection rules and playbooks based on lessons learned"
+      ]
+    }
+  ]
+}

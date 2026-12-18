@@ -1,0 +1,1989 @@
+{
+  "source": "CyBOK Version 1.2.0",
+  "total_knowledge_areas": 21,
+  "ka_count_valid": true,
+  "generated_at": "2026-11-30T16:51:48.911163+00:00",
+  "knowledge_areas": [
+    {
+      "ka_code": "A1",
+      "official_title": "Risk Management & Governance",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "relevant_sections": [
+        "2.1 Introduction",
+        "2.2 What is risk?",
+        "2.3 Why is risk assessment and management important?",
+        "2.4 What is cyber risk assessment and management?",
+        "2.5 Risk governance",
+        "2.5.1 What is risk governance and why is it essential?",
+        "2.5.2 The human factor and risk communication",
+        "2.5.3 Security culture and awareness",
+        "2.5.4 Enacting Security Policy",
+        "2.6 Risk assessment and management principles",
+        "2.6.1 Component vs. Systems Perspectives",
+        "2.6.2 Elements of Risk",
+        "2.6.3 Risk assessment and management methods",
+        "2.6.4 Vulnerability management",
+        "2.6.5 Risk assessment and management in cyber-physical systems and operational technology",
+        "2.6.6 Security Metrics",
+        "2.7 Business continuity: incident response and recovery planning",
+        "2.8 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 18,
+      "extracted_pages": 30,
+      "total_ka_pages": 30,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 105,
+      "generated_original_notes": [
+        "A1_risk_management_governance"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Risk Management & Governance.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Risk Management & Governance.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Risk Management & Governance.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Risk Management & Governance.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Risk Management & Governance.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "A2",
+      "official_title": "Law & Regulation",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "relevant_sections": [
+        "3.1 Introductory principles of law and legal research",
+        "3.1.1 The nature of law and legal analysis",
+        "3.1.2 Applying law to cyberspace and information technologies",
+        "3.1.3 Distinguishing criminal and civil law",
+        "3.1.3.1 Criminal law",
+        "3.1.3.2 Civil (non-criminal) law",
+        "3.1.3.3 One act: two types of liability & two courts",
+        "3.1.4 The nature of evidence and proof",
+        "3.1.5 A more holistic approach to legal risk analysis",
+        "3.2 Jurisdiction",
+        "3.2.1 Territorial jurisdiction",
+        "3.2.2 Prescriptive jurisdiction",
+        "3.2.2.1 Prescriptive jurisdiction over online content",
+        "3.2.2.2 Prescriptive jurisdiction over computer crime",
+        "3.2.2.3 Prescriptive jurisdiction and data protection (GDPR)",
+        "3.2.3 Enforcement jurisdiction",
+        "3.2.3.1 Asset seizure and forfeiture generally",
+        "3.2.3.2 Seizure and forfeiture of servers, domain names, and registries",
+        "3.2.3.3 Territorial location of the right to demand repayment of bank deposits",
+        "3.2.3.4 Foreign recognition and enforcement of civil judgments",
+        "3.2.3.5 The arrest of natural persons in state territory",
+        "3.2.3.6 Extradition of natural persons",
+        "3.2.3.7 Technological content filtering",
+        "3.2.3.8 Orders to in-state persons directing production of data under their control whether held on domestic or foreign IT systems",
+        "3.2.3.9 International legal assistance",
+        "3.2.4 The problem of data sovereignty",
+        "3.3 Privacy laws in general and electronic interception",
+        "3.3.1 International norms: foundations from international human rights law",
+        "3.3.2 Interception by a state",
+        "3.3.3 Interception by persons other than states",
+        "3.3.4 Enforcement of privacy laws \u2013 penalties for violation",
+        "3.4 Data protection",
+        "3.4.1 Subject matter and regulatory focus",
+        "3.4.1.1 Data subject, personal data (and PII)",
+        "3.4.1.2 Processing",
+        "3.4.1.3 Controller and processor",
+        "3.4.2 Core regulatory principles",
+        "3.4.3 Investigation and prevention of crime, and similar activities",
+        "3.4.4 Appropriate security measures",
+        "3.4.5 Assessment and design of processing systems",
+        "3.4.6 International data transfer",
+        "3.4.6.1 Adequacy determinations and Privacy Shield",
+        "3.4.6.2 Transfers subject to safeguards",
+        "3.4.6.3 Transfers pursuant to international mutual legal assistance treaty",
+        "3.4.6.4 Derogations allowing transfers",
+        "3.4.7 Personal data breach notification",
+        "3.4.8 Enforcement and penalties",
+        "3.5 Computer Crime",
+        "3.5.1 Crimes against information systems",
+        "3.5.1.1 Improper access to a system",
+        "3.5.1.2 Improper interference with data",
+        "3.5.1.3 Improper interference with systems",
+        "3.5.1.4 Improper interception of communication",
+        "3.5.1.5 Producing hacking tools with improper intentions",
+        "3.5.2 De minimis exceptions to crimes against information systems",
+        "3.5.3 The enforcement of and penalties for crimes against information systems",
+        "3.5.4 Warranted state activity",
+        "3.5.5 Research and development activities conducted by non-state persons",
+        "3.5.6 Self-help disfavoured: software locks and hack-back",
+        "3.5.6.1 Undisclosed software locks",
+        "3.5.6.2 Hack-back",
+        "3.6 Contract",
+        "3.6.1 Online contracts: time of contract and receipt of contractual communication",
+        "3.6.2 Encouraging security standards via contract",
+        "3.6.2.1 Supply chain",
+        "3.6.2.2 Closed trading and payment systems",
+        "3.6.2.3 Freedom of contract and its limitations",
+        "3.6.3 Warranties and their exclusion",
+        "3.6.4 Limitations of liability and exclusions of liability",
+        "3.6.5 Breach of contract & remedies",
+        "3.6.6 Effect of contract on non-contracting parties",
+        "3.6.7 Conflict of law \u2013 contracts",
+        "3.7 Tort",
+        "3.7.1 Negligence",
+        "3.7.1.1 Duty of care: how far does it extend",
+        "3.7.1.2 Breach of duty: measuring reasonableness",
+        "3.7.1.3 The interpretation of `fault' differs by place and changes over time",
+        "3.7.2 Strict liability for defective products",
+        "3.7.3 Limiting the scope of liability: legal causation",
+        "3.7.4 Quantum of liability",
+        "3.7.5 Attributing, apportioning and reducing tort liability",
+        "3.7.5.1 Vicarious liability",
+        "3.7.5.2 Joint and several liability",
+        "3.7.5.3 Affirmative defences",
+        "3.7.6 Conflict of law \u2013 torts",
+        "3.8 Intellectual property",
+        "3.8.1 Understanding intellectual property",
+        "3.8.2 Catalogue of intellectual property rights",
+        "3.8.2.1 Copyright",
+        "3.8.2.2 Patents",
+        "3.8.2.3 Trademarks",
+        "3.8.2.4 Trade secrets",
+        "3.8.3 Enforcement \u2013 remedies",
+        "3.8.3.1 Criminal liability",
+        "3.8.3.2 Civil liability",
+        "3.8.4 Reverse engineering",
+        "3.8.4.1 Circumventing copyright technological protection measures",
+        "3.8.4.2 Testing a proprietary cryptographic algorithm",
+        "3.8.5 International treatment and conflict of law",
+        "3.9 Internet intermediaries - shields from liability and take-down procedures",
+        "3.10 Dematerialisation of documents and electronic trust services",
+        "3.10.1 Admission into evidence of electronic documents",
+        "3.10.2 Requirements of form and the threat of unenforceability",
+        "3.10.3 Electronic signatures and identity trust services",
+        "3.10.4 Conflict of law \u2013 electronic signatures and trust services",
+        "3.11 Other regulatory matters",
+        "3.11.1 Industry-specific regulations and NIS Directive",
+        "3.11.2 Encouraging increased cyber security for products and services",
+        "3.11.3 Restrictions on exporting security technologies",
+        "3.11.4 Matters classified as secret by a state",
+        "3.12 Public international law",
+        "3.12.1 Attributing action to a state under international law",
+        "3.12.2 State cyber operations in general",
+        "3.12.3 Cyber espionage in peacetime",
+        "3.12.4 Cross-border criminal investigation",
+        "3.12.5 The law of armed conflict",
+        "3.13 Ethics",
+        "3.13.1 Obligations owed to a client",
+        "3.13.2 Codes of conduct",
+        "3.13.3 Vulnerability testing and disclosure",
+        "3.13.3.1 Testing for vulnerabilities",
+        "3.13.3.2 Disclosure of vulnerabilities",
+        "3.13.3.3 Facilitating and acting on vulnerability disclosures",
+        "3.14 Conclusion: Legal Risk Management"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 124,
+      "extracted_pages": 96,
+      "total_ka_pages": 96,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 379,
+      "generated_original_notes": [
+        "A2_law_regulation"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Law & Regulation.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Law & Regulation.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Law & Regulation.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Law & Regulation.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Law & Regulation.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "A3",
+      "official_title": "Human Factors",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "relevant_sections": [
+        "4.1 Introduction: Understanding human behaviour in security",
+        "4.2 Usable security \u2013 the basics",
+        "4.2.1 Fitting the task to the human",
+        "4.2.1.1 General human capabilities and limitations",
+        "4.2.1.2 Goals and tasks",
+        "4.2.1.3 Interaction Context",
+        "4.2.1.4 Capabilities and limitations of the device",
+        "4.3 Human Error",
+        "4.4 Cyber security awareness and education",
+        "4.4.1 New approaches to support security awareness and behaviour change",
+        "4.4.2 Mental models of cyber risks and defences",
+        "4.5 Positive Security",
+        "4.6 Stakeholder Engagement",
+        "4.6.1 Employees",
+        "4.6.2 Software developers and usable security",
+        "4.7 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 16,
+      "extracted_pages": 24,
+      "total_ka_pages": 24,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 82,
+      "generated_original_notes": [
+        "A3_human_factors"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Human Factors.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Human Factors.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Human Factors.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Human Factors.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Human Factors.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "A4",
+      "official_title": "Privacy & Online Rights",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "relevant_sections": [
+        "5.1 Privacy as Confidentiality",
+        "5.1.1 Data Confidentiality",
+        "5.1.1.1 Cryptography-based access control",
+        "5.1.1.2 Obfuscation-based inference control",
+        "5.1.2 Metadata Confidentiality",
+        "5.2 Privacy as Control",
+        "5.2.1 Support for privacy settings configuration",
+        "5.2.2 Support for privacy policy negotiation",
+        "5.2.3 Support for privacy policy interpretability",
+        "5.3 Privacy as Transparency",
+        "5.3.1 Feedback-based transparency",
+        "5.3.2 Audit-based transparency",
+        "5.4 Privacy Technologies and Democratic Values",
+        "5.4.1 Privacy technologies as support for democratic political systems",
+        "5.4.2 Censorship resistance and freedom of speech",
+        "5.5 Privacy Engineering",
+        "5.6 Conclusions"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 17,
+      "extracted_pages": 27,
+      "total_ka_pages": 27,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 110,
+      "generated_original_notes": [
+        "A4_privacy_online_rights"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Privacy & Online Rights.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Privacy & Online Rights.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Privacy & Online Rights.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Privacy & Online Rights.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Privacy & Online Rights.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "B5",
+      "official_title": "Malware & Attack Technologies",
+      "category": "Attacks & Defences",
+      "relevant_sections": [
+        "6.1 A taxonomy of Malware",
+        "6.1.1 Potentially unwanted programs (PUPs)",
+        "6.2 Malicious Activities by Malware",
+        "6.2.1 The Underground Eco-System",
+        "6.3 Malware Analysis",
+        "6.3.1 Analysis Techniques",
+        "6.3.1.1 Static Analysis",
+        "6.3.1.2 Dynamic analysis",
+        "6.3.1.3 Fuzzing",
+        "6.3.1.4 Symbolic Execution",
+        "6.3.1.5 Concolic Execution",
+        "6.3.2 Analysis Environments",
+        "6.3.2.1 Safety and Live-Environment Requirements",
+        "6.3.2.2 Virtualised Network Environments",
+        "6.3.3 Anti-Analysis and Evasion Techniques",
+        "6.3.3.1 Evading the Analysis Methods",
+        "6.3.3.2 Identifying the Analysis Environments",
+        "6.4 Malware Detection",
+        "6.4.1 Identifying the Presence of Malware",
+        "6.4.1.1 Finding Malware in a Haystack",
+        "6.4.2 Detection of Malware Attacks",
+        "6.4.2.1 Host-based and Network-Based Monitoring",
+        "6.4.2.2 Machine Learning-Based Security Analytics",
+        "6.4.2.3 Evasion, Countermeasures, and Limitations",
+        "6.5 Malware Response",
+        "6.5.1 Disruption of Malware Operations",
+        "6.5.1.1 Evasion and Countermeasures",
+        "6.5.2 Attribution",
+        "6.5.2.1 Evasion and Countermeasures"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 29,
+      "extracted_pages": 22,
+      "total_ka_pages": 22,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 86,
+      "generated_original_notes": [
+        "B5_malware_attack_technologies"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Malware & Attack Technologies.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Malware & Attack Technologies.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Malware & Attack Technologies.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Malware & Attack Technologies.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Malware & Attack Technologies.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "B6",
+      "official_title": "Adversarial Behaviours",
+      "category": "Attacks & Defences",
+      "relevant_sections": [
+        "7.1 A Characterisation of Adversaries",
+        "7.2 The Elements of a Malicious Operation",
+        "7.3 Models to Understand Malicious Operations"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 3,
+      "extracted_pages": 27,
+      "total_ka_pages": 28,
+      "visually_reviewed_noncontent_pages": [
+        294
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 104,
+      "generated_original_notes": [
+        "B6_adversarial_behaviours"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Adversarial Behaviours.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Adversarial Behaviours.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Adversarial Behaviours.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Adversarial Behaviours.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Adversarial Behaviours.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "B7",
+      "official_title": "Security Operations & Incident Management",
+      "category": "Attacks & Defences",
+      "relevant_sections": [
+        "8.1 Fundamental concepts",
+        "8.1.1 Workflows and vocabulary",
+        "8.1.2 Architectural principles",
+        "8.2 Monitor: data sources",
+        "8.2.1 Network traffic",
+        "8.2.2 Network aggregates: Netflow",
+        "8.2.3 Network infrastructure information",
+        "8.2.3.1 Naming",
+        "8.2.3.2 Routing",
+        "8.2.4 Application logs: web server logs and files",
+        "8.2.4.1 Web server logs",
+        "8.2.4.2 Files and documents",
+        "8.2.5 System and kernel logs",
+        "8.2.6 Syslog",
+        "8.3 Analyse: analysis methods",
+        "8.3.1 Misuse detection",
+        "8.3.2 Anomaly detection",
+        "8.3.2.1 Models",
+        "8.3.2.2 Specification versus learning",
+        "8.3.2.3 Adherence to use cases",
+        "8.3.3 Blended misuse and anomaly detection",
+        "8.3.4 Machine learning",
+        "8.3.5 Testing and validating intrusion detection systems",
+        "8.3.6 The base-rate fallacy",
+        "8.3.7 Contribution of SIEM to analysis and detection",
+        "8.4 Plan: security information and event management",
+        "8.4.1 Data collection",
+        "8.4.2 Alert correlation",
+        "8.4.3 Security operations and benchmarking",
+        "8.5 Execute: Mitigation and countermeasures",
+        "8.5.1 Intrusion prevention systems",
+        "8.5.2 Denial-of-service",
+        "8.5.3 SIEM platforms and countermeasures",
+        "8.5.4 SOAR: Impact and risk assessment",
+        "8.5.5 Site reliability engineering",
+        "8.6 Knowledge: Intelligence and analytics",
+        "8.6.1 Cybersecurity knowledge managment",
+        "8.6.2 Honeypots and honeynets",
+        "8.6.3 Cyber-threat intelligence",
+        "8.6.4 Situational awareness",
+        "8.7 Human factors: Incident management",
+        "8.7.1 Prepare: Incident management planning",
+        "8.7.2 Handle: Actual incident response",
+        "8.7.3 Follow-up: post-incident activities",
+        "8.8 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 45,
+      "extracted_pages": 37,
+      "total_ka_pages": 38,
+      "visually_reviewed_noncontent_pages": [
+        332
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 132,
+      "generated_original_notes": [
+        "B7_security_operations_incident_management"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Security Operations & Incident Management.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Security Operations & Incident Management.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Security Operations & Incident Management.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Security Operations & Incident Management.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Security Operations & Incident Management.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "B8",
+      "official_title": "Forensics",
+      "category": "Attacks & Defences",
+      "relevant_sections": [
+        "9.1 Definitions and Conceptual Models",
+        "9.1.1 Legal Concerns and the Daubert Standard",
+        "9.1.2 Definitions",
+        "9.1.3 Conceptual Models",
+        "9.1.3.1 Cognitive Task Model",
+        "9.1.3.2 Bottom-Up Processes",
+        "9.1.3.3 Top-Down Processes",
+        "9.1.3.4 The Foraging Loop",
+        "9.1.3.5 The Sense-Making Loop",
+        "9.1.3.6 Data Extraction vs. Analysis vs. Legal Interpretation",
+        "9.1.3.7 Forensic Process",
+        "9.2 Operating System Analysis",
+        "9.2.1 Storage Forensics",
+        "9.2.1.1 Data Abstraction Layers",
+        "9.2.2 Data Acquisition",
+        "9.2.3 Filesystem Analysis",
+        "9.2.4 Block Device Analysis",
+        "9.2.5 Data Recovery & File Content Carving",
+        "9.3 Main Memory Forensics",
+        "9.4 Application Forensics",
+        "9.4.1 Case Study: the Web Browser",
+        "9.5 Cloud Forensics",
+        "9.5.1 Cloud Basics",
+        "9.5.2 Forensic Challenges",
+        "9.5.3 SaaS Forensics",
+        "9.6 Artifact Analysis",
+        "9.6.1 Finding a Known Data Object: Cryptographic Hashing",
+        "9.6.2 Block-Level Analysis",
+        "9.6.3 approximate matching",
+        "9.6.4 Cloud-Native Artifacts",
+        "9.7 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 31,
+      "extracted_pages": 29,
+      "total_ka_pages": 29,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 111,
+      "generated_original_notes": [
+        "B8_forensics"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Forensics.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Forensics.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Forensics.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Forensics.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Forensics.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "C9",
+      "official_title": "Cryptography",
+      "category": "Systems Security",
+      "relevant_sections": [
+        "10.1 Mathematics",
+        "10.2 Cryptographic Security Models",
+        "10.2.1 Syntax of Basic Schemes",
+        "10.2.2 Basic Security Definitions",
+        "10.2.3 Hard Problems",
+        "10.2.4 Setup Assumptions",
+        "10.2.5 Simulation and UC Security",
+        "10.3 Information-theoretically Secure Constructions",
+        "10.3.1 One-Time Pad",
+        "10.3.2 Secret Sharing",
+        "10.4 Symmetric Primitives",
+        "10.4.1 Block Ciphers",
+        "10.4.2 Stream Ciphers",
+        "10.4.3 Hash Functions",
+        "10.4.3.1 Merkle-Damg\u00e5rd Construction",
+        "10.4.3.2 Sponge Constructions",
+        "10.4.3.3 Random Oracle Model",
+        "10.5 Symmetric Encryption and Authentication",
+        "10.5.1 Modes of Operation",
+        "10.5.2 Message Authentication Codes",
+        "10.5.3 Key Derivation and Extendable Output Functions",
+        "10.5.4 Merkle-Trees and Blockchains",
+        "10.6 Public Key Encryption",
+        "10.6.1 KEM-DEM Philosophy",
+        "10.6.2 Constructions based on RSA",
+        "10.6.3 Constructions based on Elliptic Curves",
+        "10.6.4 Lattice-based Constructions",
+        "10.7 Public Key Signatures",
+        "10.7.1 RSA-PSS",
+        "10.7.2 DSA, EC-DSA and Schnorr Signatures",
+        "10.8 Standard Protocols",
+        "10.8.1 Authentication Protocols",
+        "10.8.1.1 Encryption-Based Protocols",
+        "10.8.1.2 Message Authentication-Based Protocols",
+        "10.8.1.3 Zero-Knowledge-Based",
+        "10.8.2 Key Agreement Protocols",
+        "10.8.2.1 Key Transport",
+        "10.8.2.2 Diffie\u2013Hellman Key Agreement",
+        "10.8.2.3 Station-to-Station Protocol",
+        "10.9 Advanced Protocols",
+        "10.9.1 Oblivious Transfer",
+        "10.9.2 Private Information Retrieval and ORAM",
+        "10.9.3 Zero-Knowledge",
+        "10.9.3.1 -Protocols",
+        "10.9.4 Secure Multi-Party Computation",
+        "10.10 Public Key Encryption/Signatures With Special Properties",
+        "10.10.1 Group Signatures",
+        "10.10.2 Ring Signatures",
+        "10.10.3 Blind Signatures",
+        "10.10.4 Identity-Based Encryption",
+        "10.10.5 Linearly Homomorphic Encryption",
+        "10.10.6 Fully Homomorphic Encryption",
+        "10.11 Implementation Aspects"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 53,
+      "extracted_pages": 35,
+      "total_ka_pages": 36,
+      "visually_reviewed_noncontent_pages": [
+        400
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 107,
+      "generated_original_notes": [
+        "C9_cryptography"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "C10",
+      "official_title": "Operating Systems & Virtualisation Security",
+      "category": "Systems Security",
+      "relevant_sections": [
+        "11.1 Attacker model",
+        "11.2 The role of operating systems and their design in security",
+        "11.3 Operating System Security Principles and Models",
+        "11.3.1 Security principles in operating systems",
+        "11.3.2 Security models in operating systems",
+        "11.4 Primitives for Isolation and Mediation",
+        "11.4.1 Authentication and identification",
+        "11.4.2 Access control lists",
+        "11.4.3 Capabilities",
+        "11.4.4 Physical access and secure deletion",
+        "11.4.5 Memory protection and address spaces",
+        "11.4.6 Modern hardware extensions for memory protection",
+        "11.4.7 Protection rings",
+        "11.4.8 One ring to rule them all. And another. And another.",
+        "11.4.9 Low-end devices and the IoT",
+        "11.5 Operating System Hardening",
+        "11.5.1 Information hiding",
+        "11.5.2 Control-flow restrictions",
+        "11.5.3 Partitioning.",
+        "11.5.4 Code and data integrity checks",
+        "11.5.5 Anomaly detection",
+        "11.6 Operating Systems, Hypervisors\u2014what about related areas?",
+        "11.7 Embracing Security"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 23,
+      "extracted_pages": 35,
+      "total_ka_pages": 36,
+      "visually_reviewed_noncontent_pages": [
+        436
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 145,
+      "generated_original_notes": [
+        "C10_operating_systems_virtualisation_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Operating Systems & Virtualisation Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Operating Systems & Virtualisation Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Operating Systems & Virtualisation Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Operating Systems & Virtualisation Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Operating Systems & Virtualisation Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "C11",
+      "official_title": "Distributed Systems Security",
+      "category": "Systems Security",
+      "relevant_sections": [
+        "12.1 Classes of Distributed Systems and Vulnerabilities",
+        "12.1.1 Classes of Distributed Systems",
+        "12.1.2 Classes of Vulnerabilities & Threats",
+        "12.1.2.1 Access/Admission Control & ID Management",
+        "12.1.2.2 Data Transportation",
+        "12.1.2.3 Resource Management and Coordination Services",
+        "12.1.2.4 Data Security",
+        "12.2 Distributed Systems: Decentralised P2P Models",
+        "12.2.1 Unstructured P2P Protocols",
+        "12.2.2 Structured P2P Protocols",
+        "12.2.3 Hybrid P2P Protocols",
+        "12.2.4 Hierarchical P2P Protocols",
+        "12.3 Distributed Systems: Attacking P2P Systems",
+        "12.3.1 Attack Types",
+        "12.3.1.1 Summary",
+        "12.3.2 Attacks and their Mitigation",
+        "12.4 Distributed Systems: Coordinated Resource Clustering",
+        "12.4.1 Systems Coordination Styles",
+        "12.4.2 Reliable and Secure Group Communication",
+        "12.4.3 Coordination Properties",
+        "12.4.4 Replication Management and Coordination Schema: The Basis Behind Attack Mitigation",
+        "12.5 Distributed Systems: Coordination Classes and Attackability",
+        "12.5.1 The Resource Coordination Class \u2013 Infrastructure View",
+        "12.5.2 The Services Coordination Class \u2013 Applications View"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 24,
+      "extracted_pages": 31,
+      "total_ka_pages": 32,
+      "visually_reviewed_noncontent_pages": [
+        468
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 116,
+      "generated_original_notes": [
+        "C11_distributed_systems_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Distributed Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Distributed Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Distributed Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Distributed Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Distributed Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "C12",
+      "official_title": "Formal Methods for Security",
+      "category": "Systems Security",
+      "relevant_sections": [
+        "13.1 Motivation",
+        "13.1.1 Inadequacy of Traditional Development Methods",
+        "13.1.2 Towards More Scientific Development Methods",
+        "13.1.3 Limitations",
+        "13.2 Foundations, Methods, and Tools",
+        "13.2.1 Properties of Systems and Their Executions",
+        "13.2.1.1 Trace Properties",
+        "13.2.1.2 Hyperproperties",
+        "13.2.1.3 Relations on Systems",
+        "13.2.2 Logics and Specification Languages",
+        "13.2.3 Property Checking",
+        "13.2.3.1 Interactive Theorem Proving",
+        "13.2.3.2 Decision Procedures",
+        "13.2.3.3 Static Analysis",
+        "13.2.3.4 Dynamic Analysis",
+        "13.3 Hardware",
+        "13.3.1 Hardware Verification",
+        "13.3.2 Side-Channels",
+        "13.3.3 API Attacks on Security Hardware",
+        "13.4 Cryptographic Protocols",
+        "13.4.1 Symbolic Methods",
+        "13.4.1.1 Theorem Proving",
+        "13.4.1.2 Model Checking Trace Properties",
+        "13.4.1.3 Model Checking Non-trace Properties",
+        "13.4.2 Stochastic Methods",
+        "13.4.3 Computational Methods",
+        "13.4.3.1 Game-based Proofs",
+        "13.4.3.2 Simulation-based Proofs",
+        "13.5 Software and Large-Scale Systems",
+        "13.5.1 Information Flow Control",
+        "13.5.1.1 Static Analysis and Typing",
+        "13.5.1.2 Self-composition and Product Programs",
+        "13.5.2 Cryptographic Libraries",
+        "13.5.3 Low-level Code",
+        "13.5.4 Operating Systems",
+        "13.5.4.1 Functional Correctness of Kernel Components",
+        "13.5.4.2 Absence of Bug Classes",
+        "13.5.5 Web-based Applications",
+        "13.5.5.1 Web Programming",
+        "13.5.5.2 Web Components",
+        "13.5.5.3 Component Interaction",
+        "13.5.6 Full-stack Verification",
+        "13.6 Configuration",
+        "13.6.1 Policy Analysis",
+        "13.6.2 Specification-based Synthesis"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 45,
+      "extracted_pages": 39,
+      "total_ka_pages": 40,
+      "visually_reviewed_noncontent_pages": [
+        508
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 153,
+      "generated_original_notes": [
+        "C12_formal_methods_for_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Formal Methods for Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Formal Methods for Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Formal Methods for Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Formal Methods for Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Formal Methods for Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "C13",
+      "official_title": "Authentication, Authorisation & Accountability",
+      "category": "Systems Security",
+      "relevant_sections": [
+        "14.1 Introduction",
+        "14.2 Content",
+        "14.3 Authorisation",
+        "14.3.1 Access Control",
+        "14.3.1.1 Core Concepts",
+        "14.3.1.2 Security Policies",
+        "14.3.1.3 Role-based Access Control",
+        "14.3.1.4 Attribute-based Access Control",
+        "14.3.1.5 Code-based Access Control",
+        "14.3.1.6 Mobile Security",
+        "14.3.1.7 Digital Rights Management",
+        "14.3.1.8 Usage Control",
+        "14.3.2 Enforcing Access Control",
+        "14.3.2.1 Delegation and Revocation",
+        "14.3.2.2 Reference Monitor",
+        "14.3.2.3 Types of Reference Monitors",
+        "14.3.3 Theory",
+        "14.3.3.1 Security Models",
+        "14.3.3.2 Enforceable Policies",
+        "14.3.3.3 Access Control Logics",
+        "14.4 Access Control in Distributed Systems",
+        "14.4.1 Core Concepts",
+        "14.4.2 Origin-based Policies",
+        "14.4.2.1 Cross-site Scripting",
+        "14.4.2.2 Cross-origin Resource Sharing",
+        "14.4.3 Federated Access Control",
+        "14.4.4 Cryptography and Access Control",
+        "14.4.4.1 Attribute-Based Encryption",
+        "14.4.4.2 Key-centric Access Control",
+        "14.5 Authentication",
+        "14.5.1 Identity Management",
+        "14.5.2 User Authentication",
+        "14.5.2.1 Passwords",
+        "14.5.2.2 Biometrics for Authentication",
+        "14.5.2.3 Authentication Tokens",
+        "14.5.2.4 Behavioural Authentication",
+        "14.5.2.5 Two-factor Authentication 2FA",
+        "14.5.3 Authentication in Distributed Systems",
+        "14.5.3.1 Needham-Schroeder Protocol",
+        "14.5.3.2 Kerberos",
+        "14.5.3.3 SAML",
+        "14.5.3.4 OAuth 2 \u2013 OpenID Connect",
+        "14.5.4 Facets of Authentication",
+        "14.5.4.1 Patterns for Entity Authentication",
+        "14.5.4.2 Correspondence Properties",
+        "14.5.4.3 Authentication as Verified Association",
+        "14.5.4.4 Authentication for Credit or for Responsibility",
+        "14.6 Accountability",
+        "14.6.1 Technical Aspects",
+        "14.6.1.1 Audit Policies",
+        "14.6.1.2 Preserving the Evidence",
+        "14.6.1.3 Analysing the Evidence",
+        "14.6.1.4 Assessing the Evidence",
+        "14.6.2 Privacy and Accountability",
+        "14.6.3 Distributed Logs",
+        "14.6.4 Related Concepts"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 56,
+      "extracted_pages": 29,
+      "total_ka_pages": 29,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 106,
+      "generated_original_notes": [
+        "C13_authentication_authorisation_accountability"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Authentication, Authorisation & Accountability.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Authentication, Authorisation & Accountability.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Authentication, Authorisation & Accountability.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Authentication, Authorisation & Accountability.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Authentication, Authorisation & Accountability.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "D14",
+      "official_title": "Software Security",
+      "category": "Software & Platform Security",
+      "relevant_sections": [
+        "15.1 Categories of Vulnerabilities",
+        "15.1.1 Memory Management Vulnerabilities",
+        "15.1.2 Structured Output Generation Vulnerabilities",
+        "15.1.3 Race Condition Vulnerabilities",
+        "15.1.4 API Vulnerabilities",
+        "15.1.5 Side-channel Vulnerabilities",
+        "15.1.6 Discussion",
+        "15.1.6.1 Better connection with overall security objectives needs more complex specifications",
+        "15.1.6.2 Side channel vulnerabilities are different",
+        "15.1.6.3 Vulnerabilities as faults",
+        "15.2 Prevention of Vulnerabilities",
+        "15.2.1 Language Design and Type Systems",
+        "15.2.1.1 Memory management vulnerabilities",
+        "15.2.1.2 Structured output generation vulnerabilities",
+        "15.2.1.3 Race condition vulnerabilities",
+        "15.2.1.4 Other vulnerabilities",
+        "15.2.2 API Design",
+        "15.2.3 Coding Practices",
+        "15.3 Detection of Vulnerabilities",
+        "15.3.1 Static Detection",
+        "15.3.1.1 Heuristic static detection",
+        "15.3.1.2 Sound static verification",
+        "15.3.2 Dynamic Detection",
+        "15.3.2.1 Monitoring",
+        "15.3.2.2 Generating relevant executions",
+        "15.3.3 Hybrid Detection",
+        "15.4 Mitigating Exploitation of Vulnerabilities",
+        "15.4.1 Runtime Detection of Attacks",
+        "15.4.2 Automated Software Diversity",
+        "15.4.3 Limiting Privileges",
+        "15.4.4 Software Integrity Checking"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 31,
+      "extracted_pages": 27,
+      "total_ka_pages": 28,
+      "visually_reviewed_noncontent_pages": [
+        568
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 94,
+      "generated_original_notes": [
+        "D14_software_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Software Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Software Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Software Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Software Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Software Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "D15",
+      "official_title": "Web & Mobile Security",
+      "category": "Software & Platform Security",
+      "relevant_sections": [
+        "16.1 Introduction",
+        "16.2 Fundamental Concepts and Approaches",
+        "16.2.1 Appification",
+        "16.2.2 Webification",
+        "16.2.2.1 Uniform Resource Locators",
+        "16.2.2.2 Hypertext Transfer Protocol",
+        "16.2.2.3 Hypertext Markup Language",
+        "16.2.2.4 Cascading Style Sheets",
+        "16.2.2.5 JavaScript",
+        "16.2.2.6 WebAssembly",
+        "16.2.2.7 WebViews",
+        "16.2.3 Application Stores",
+        "16.2.4 Sandboxing",
+        "16.2.4.1 Application Isolation",
+        "16.2.4.2 Content Isolation",
+        "16.2.5 Permission Dialog Based Access Control",
+        "16.2.5.1 The Security Principals",
+        "16.2.5.2 The Reference Monitor",
+        "16.2.5.3 The Security Policy",
+        "16.2.5.4 Different Permission Approaches",
+        "16.2.6 Web PKI and HTTPS",
+        "16.2.7 Authentication",
+        "16.2.7.1 HTTP Authentication",
+        "16.2.7.2 Mobile Device Authentication",
+        "16.2.8 Cookies",
+        "16.2.9 Passwords and Alternatives",
+        "16.2.9.1 Password Policies",
+        "16.2.9.2 Password Strength Meters",
+        "16.2.9.3 Password Managers",
+        "16.2.9.4 Multi-Factor Authentication",
+        "16.2.9.5 WebAuthn",
+        "16.2.9.6 OAuth",
+        "16.2.10 Frequent Software Updates",
+        "16.3 Client Side Vulnerabilities and Mitigations",
+        "16.3.1 Phishing & Clickjacking",
+        "16.3.1.1 Phishing",
+        "16.3.1.2 Clickjacking",
+        "16.3.2 Client Side Storage",
+        "16.3.2.1 Client Side Storage in the Browser",
+        "16.3.2.2 Client Side Storage in Mobile Applications",
+        "16.3.3 Physical Attacks",
+        "16.3.3.1 Smudge attacks",
+        "16.3.3.2 Shoulder Surfing",
+        "16.4 Server Side Vulnerabilities and Mitigations",
+        "16.4.1 Injection Vulnerabilities",
+        "16.4.1.1 SQL-Injection",
+        "16.4.1.2 Command Injections",
+        "16.4.1.3 User Uploaded Files",
+        "16.4.1.4 Local File Inclusion",
+        "16.4.1.5 Cross-Site Scripting (XSS)",
+        "16.4.1.6 Cross-Site Request Forgery",
+        "16.4.2 Server Side Misconfigurations & Vulnerable Components",
+        "16.4.2.1 Firewall",
+        "16.4.2.2 Load Balancers",
+        "16.4.2.3 Databases",
+        "16.5 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 56,
+      "extracted_pages": 33,
+      "total_ka_pages": 34,
+      "visually_reviewed_noncontent_pages": [
+        602
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 116,
+      "generated_original_notes": [
+        "D15_web_mobile_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Web & Mobile Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Web & Mobile Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Web & Mobile Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Web & Mobile Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Web & Mobile Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "D16",
+      "official_title": "Secure Software Lifecycle",
+      "category": "Software & Platform Security",
+      "relevant_sections": [
+        "17.1 Motivation",
+        "17.2 Secure Software Development",
+        "17.2.1 Seminal Prescriptive Secure Software Lifecycle Processes",
+        "17.2.1.1 Microsoft Security Development Lifecycle (SDL)",
+        "17.2.1.2 Touchpoints",
+        "17.2.1.3 SAFECode",
+        "17.2.1.4 Comparing the seminal prescriptive models",
+        "17.2.2 NIST 800-218: Recommendations for Mitigating the Risk of Software Vulnerabilities (SSDF)",
+        "17.3 Agile/DevOps/DevSecOps Software Development",
+        "17.4 Software Supply Chain Security",
+        "17.4.1 Dependency Management, Provenance, and Package Ecosystem Attacks",
+        "17.4.1.1 Artifact Provenance and Integrity",
+        "17.4.1.2 Package Ecosystem Attacks",
+        "17.4.2 US Executive Order 14028: Improving the Nation\u2019s Cybersecurity",
+        "17.4.3 Other secure software supply chain risk management frameworks",
+        "17.5 AI Code Generation and AI-Native Software Development",
+        "17.5.1 Security Risks of AI-Generated Code",
+        "17.5.2 Security of AI-Native Systems",
+        "17.5.3 OWASP Top 10 for LLM Applications",
+        "17.5.4 NIST 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models (SSDF-AI)",
+        "17.6 Domain-Specific Secure Software Lifecycle",
+        "17.6.1 Mobile",
+        "17.6.2 Cloud Computing",
+        "17.6.3 Internet of Things (IoT)",
+        "17.6.4 Road Vehicles",
+        "17.6.5 ECommerce/Payment Card Industry",
+        "17.6.6 Application Software Interface (API)",
+        "17.7 Assessment of the Secure Software Lifecycle",
+        "17.7.1 OWASP Software Assurance Maturity Model (SAMM)",
+        "17.7.2 Building Security In Maturity Model (BSIMM)",
+        "17.7.3 The Common Criteria",
+        "17.8 Regulations of the Secure Software Lifecycle",
+        "17.8.1 EU Cyber Resilience Act (CRA)",
+        "17.8.2 Other regulations",
+        "17.9 Adopting a Secure Software Lifecycle"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 35,
+      "extracted_pages": 59,
+      "total_ka_pages": 59,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 216,
+      "generated_original_notes": [
+        "D16_secure_software_lifecycle"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Secure Software Lifecycle.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Secure Software Lifecycle.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Secure Software Lifecycle.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Secure Software Lifecycle.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Secure Software Lifecycle.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "E17",
+      "official_title": "Applied Cryptography",
+      "category": "Infrastructure Security",
+      "relevant_sections": [
+        "18.1 Algorithms, Schemes and Protocols",
+        "18.1.1 Basic Concepts",
+        "18.1.2 Hash functions",
+        "18.1.3 Block ciphers",
+        "18.1.4 Stream ciphers",
+        "18.1.5 Message Authentication Code (MAC) schemes",
+        "18.1.6 Authenticated Encryption (AE) schemes",
+        "18.1.6.1 AE Security",
+        "18.1.6.2 Nonces in AE",
+        "18.1.6.3 AE Variants",
+        "18.1.6.4 Constructing AE Schemes",
+        "18.1.7 Public Key Encryption Schemes and Key Encapsulation Mechanisms",
+        "18.1.7.1 PKE Security",
+        "18.1.7.2 Key Encapsulation Mechanisms",
+        "18.1.7.3 Some common PKE schemes and KEMs",
+        "18.1.8 Diffie-Hellman Key Exchange",
+        "18.1.8.1 From Diffie-Hellman to ElGamal",
+        "18.1.9 Digital Signatures",
+        "18.1.10 Cryptographic Diversity",
+        "18.1.11 The Adversary",
+        "18.1.12 The Role of Formal Security Definitions and Proofs",
+        "18.1.13 Key Sizes",
+        "18.1.14 Cryptographic Agility",
+        "18.1.15 Development of Standardised Cryptography",
+        "18.1.16 Post-quantum Cryptography",
+        "18.1.17 Quantum Key Distribution",
+        "18.1.18 From Schemes to Protocols",
+        "18.2 Cryptographic Implementation",
+        "18.2.1 Cryptographic Libraries",
+        "18.2.2 API Design for Cryptographic Libraries",
+        "18.2.3 Implementation Challenges",
+        "18.2.3.1 Length Side Channels",
+        "18.2.3.2 Timing Side Channels",
+        "18.2.3.3 Error Side Channels",
+        "18.2.3.4 Attacks Arising from Shared Resources",
+        "18.2.3.5 Implementation Weaknesses",
+        "18.2.3.6 Attacks Arising from Composition",
+        "18.2.3.7 Hardware Side Channels",
+        "18.2.3.8 Fault Attacks",
+        "18.2.4 Defences",
+        "18.2.5 Random Bit Generation",
+        "18.3 Key Management",
+        "18.3.1 The Key Life-cycle",
+        "18.3.2 Key Derivation",
+        "18.3.3 Password-Based Key Derivation",
+        "18.3.4 Key Generation",
+        "18.3.5 Key Storage",
+        "18.3.6 Key Transportation",
+        "18.3.7 Refreshing Keys and Forward Security",
+        "18.3.8 Managing Public Keys and Public Key Infrastructure",
+        "18.3.8.1 Binding Public Keys and Identities via Certificates",
+        "18.3.8.2 Reliance on Naming, CA Operations and Time",
+        "18.3.8.3 Reliance on Certificate Status Information",
+        "18.3.8.4 Reliance on Correct Software and Unbroken Cryptography",
+        "18.3.8.5 Other Approaches to Managing Public Keys",
+        "18.4 Consuming Cryptography",
+        "18.4.1 The Challenges of Consuming Cryptography",
+        "18.4.2 Addressing the Challenges",
+        "18.4.3 Making Cryptography Invisible",
+        "18.5 Applied Cryptography in Action",
+        "18.5.1 Transport Layer Security",
+        "18.5.2 Secure Messaging",
+        "18.5.2.1 Apple iMessage",
+        "18.5.2.2 Signal",
+        "18.5.2.3 Telegram",
+        "18.5.3 Contact Tracing \u00e0 la DP-3T",
+        "18.6 The Future of Applied Cryptography"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 67,
+      "extracted_pages": 52,
+      "total_ka_pages": 52,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 208,
+      "generated_original_notes": [
+        "E17_applied_cryptography"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Applied Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Applied Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Applied Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Applied Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Applied Cryptography.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "E18",
+      "official_title": "Network Security",
+      "category": "Infrastructure Security",
+      "relevant_sections": [
+        "19.1 Security Goals and Attacker Models",
+        "19.1.1 Security Goals in Networked Systems",
+        "19.1.2 Attacker Models",
+        "19.2 Networking Applications",
+        "19.2.1 Local Area Networks (LANs)",
+        "19.2.2 Connected Networks and the Internet",
+        "19.2.3 Bus Networks",
+        "19.2.4 Wireless Networks",
+        "19.2.5 Fully-Distributed Networks: DHTs and Unstructured P2P Networks",
+        "19.2.6 Software-Defined Networking and Network Function Virtualisation",
+        "19.3 Network Protocols and Their Security",
+        "19.3.1 Security at the Application Layer",
+        "19.3.1.1 Email and Messaging Security",
+        "19.3.1.2 Hyper Text Transfer Protocol Secure (HTTPS)",
+        "19.3.1.3 DNS Security",
+        "19.3.1.4 Network Time Protocol (NTP) Security",
+        "19.3.1.5 DHT Security",
+        "19.3.1.6 Anonymous and Censorship-Free Communication",
+        "19.3.2 Security at the Transport Layer",
+        "19.3.2.1 TLS (Transport Layer Security)",
+        "19.3.2.2 Public Key Infrastructure",
+        "19.3.2.3 TCP Security",
+        "19.3.2.4 UDP Security",
+        "19.3.2.5 QUIC",
+        "19.3.3 Security at the Internet Layer",
+        "19.3.3.1 IPv4 Security",
+        "19.3.3.2 IPv6 Security",
+        "19.3.3.3 Routing Security",
+        "19.3.3.4 ICMP Security",
+        "19.3.4 Security on the Link Layer",
+        "19.3.4.1 Port-based Network Access Control (IEEE 802.1X)",
+        "19.3.4.2 WAN Link-Layer Security",
+        "19.3.4.3 Attacks On Ethernet Switches",
+        "19.3.4.4 ARP / NDP",
+        "19.3.4.5 Network Segmentation",
+        "19.3.4.6 Wireless Security",
+        "19.3.4.7 Bus Security",
+        "19.4 Network Security Tools",
+        "19.4.1 Firewalling",
+        "19.4.2 Intrusion Detection and Prevention Systems",
+        "19.4.3 Network Security Monitoring",
+        "19.4.4 SDN and NFV Security",
+        "19.4.5 Network Access Control",
+        "19.4.6 Zero Trust Networking",
+        "19.4.7 DoS Countermeasures",
+        "19.5 Conclusion",
+        "19.5.1 The Art of Secure Networking",
+        "19.5.2 Further Network Security Topics"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 48,
+      "extracted_pages": 35,
+      "total_ka_pages": 36,
+      "visually_reviewed_noncontent_pages": [
+        752
+      ],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 130,
+      "generated_original_notes": [
+        "E18_network_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Network Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Network Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Network Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Network Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Network Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "E19",
+      "official_title": "Hardware Security",
+      "category": "Infrastructure Security",
+      "relevant_sections": [
+        "20.1 Hardware design cycle and its link to hardware security",
+        "20.1.1 Short background on the hardware design process",
+        "20.1.2 Root of trust",
+        "20.1.3 Threat model",
+        "20.1.4 Root of trust, threat model and hardware design abstraction layers",
+        "20.2 Measuring hardware security",
+        "20.2.1 FIPS140-2",
+        "20.2.2 Common criteria and EMVCo",
+        "20.2.3 SESIP: Security Evaluation Standard for IoT Platforms",
+        "20.3 Secure Platforms",
+        "20.3.1 HSM Hardware Security Module",
+        "20.3.2 Secure Element and Smartcard",
+        "20.3.3 Trusted Platform Module (TPM)",
+        "20.4 Hardware support for software security at architecture level",
+        "20.4.1 Trusted Execution Environment (TEE)",
+        "20.4.2 IBM 4758 Secure coprocessor",
+        "20.4.3 ARM Trustzone",
+        "20.4.4 Protected Module Architectures and HWSW co-design solutions",
+        "20.4.5 Light-weight and individual solutions",
+        "20.5 Hardware design for cryptographic algorithms at RTL level",
+        "20.5.1 Design process from RTL to ASIC or FPGA",
+        "20.5.2 Cryptographic algorithms at RTL level",
+        "20.6 Side-channel attacks, fault attacks and countermeasures",
+        "20.6.1 Attacks",
+        "20.6.2 Countermeasures",
+        "20.7 Entropy generating building blocks: random numbers, physically unclonable functions",
+        "20.7.1 Random number generation",
+        "20.7.2 Physically Unclonable Functions",
+        "20.8 Hardware design process",
+        "20.8.1 Design and fabrication of silicon integrated circuits",
+        "20.8.2 Trojan circuits",
+        "20.8.3 Circuit level techniques",
+        "20.8.4 Board Level Security",
+        "20.8.5 Time",
+        "20.9 Conclusion"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 35,
+      "extracted_pages": 26,
+      "total_ka_pages": 26,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 98,
+      "generated_original_notes": [
+        "E19_hardware_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Hardware Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Hardware Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Hardware Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Hardware Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Hardware Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "E20",
+      "official_title": "Cyber-Physical Systems Security",
+      "category": "Infrastructure Security",
+      "relevant_sections": [
+        "21.1 Cyber-Physical Systems and their Security Risks",
+        "21.1.1 Characteristics of CPS",
+        "21.1.2 Protections Against Natural Events and Accidents",
+        "21.1.3 Security and Privacy Concerns",
+        "21.1.3.1 Attacks Against CPSs",
+        "21.1.3.2 High-Profile, Real-World Attacks Against CPSs",
+        "21.2 Crosscutting Security",
+        "21.2.1 Preventing Attacks",
+        "21.2.2 Detecting Attacks",
+        "21.2.3 Mitigating Attacks",
+        "21.3 CPS Domains",
+        "21.3.1 Industrial Control Systems",
+        "21.3.2 Electric Power Grids",
+        "21.3.2.1 Smart Grids",
+        "21.3.3 Transportation Systems and Autonomous Vehicles",
+        "21.3.3.1 Ground, Air, and Sea Vehicles",
+        "21.3.4 Robotics and Advanced Manufacturing",
+        "21.3.5 Medical Devices",
+        "21.3.6 The Internet of Things",
+        "21.4 Policy and Political Aspects of CPS Security",
+        "21.4.1 Incentives and Regulation",
+        "21.4.2 Cyber-Conflict",
+        "21.4.3 Industry Practices and Standards"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 23,
+      "extracted_pages": 34,
+      "total_ka_pages": 34,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 129,
+      "generated_original_notes": [
+        "E20_cyber_physical_systems_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Cyber-Physical Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cyber-Physical Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cyber-Physical Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cyber-Physical Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Cyber-Physical Systems Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    },
+    {
+      "ka_code": "E21",
+      "official_title": "Physical Layer & Telecommunications Security",
+      "category": "Infrastructure Security",
+      "relevant_sections": [
+        "22.1 Physical Layer Schemes for Confidentiality, Integrity and Access Control",
+        "22.1.1 Key Establishment based on Channel Reciprocity",
+        "22.1.2 MIMO-supported Approaches: Orthogonal Blinding, Zero-Forcing",
+        "22.1.3 Secrecy Capacity",
+        "22.1.4 Friendly Jamming",
+        "22.1.5 Using Physical Layer to Protect Data Integrity",
+        "22.1.6 Low probability of intercept and Covert Communication",
+        "22.2 Jamming and Jamming-Resilient Communication",
+        "22.2.1 Coordinated Spread Spectrum Techniques",
+        "22.2.2 Uncoordinated Spread Spectrum Techniques",
+        "22.2.3 Signal Annihilation and Overshadowing",
+        "22.3 Physical-Layer Identification",
+        "22.3.1 Device under Identification",
+        "22.3.2 Identification Signals",
+        "22.3.3 Device Fingerprints",
+        "22.3.4 Attacks on Physical Layer Identification",
+        "22.4 Distance Bounding and Secure Positioning",
+        "22.4.1 Distance Bounding Protocols",
+        "22.4.2 Distance Measurement Techniques",
+        "22.4.3 Physical Layer Attacks on Secure Distance Measurement",
+        "22.4.4 Secure Positioning",
+        "22.5 Compromising Emanations and Sensor Spoofing",
+        "22.5.1 Compromising Emanations",
+        "22.5.2 Sensor Compromise",
+        "22.6 Physical Layer Security of Selected Communication Technologies",
+        "22.6.1 Near-field communication (NFC)",
+        "22.6.2 Air Traffic Communication Networks",
+        "22.6.3 Cellular Networks",
+        "22.6.4 GNSS Security and Spoofing Attacks"
+      ],
+      "available_source_coverage": "COVERED",
+      "indexed_sections": 29,
+      "extracted_pages": 28,
+      "total_ka_pages": 28,
+      "visually_reviewed_noncontent_pages": [],
+      "unaccounted_pages": 0,
+      "indexed_chunks": 110,
+      "generated_original_notes": [
+        "E21_physical_layer_telecommunications_security"
+      ],
+      "evaluation_questions_count": 5,
+      "retrieval_test_results": {
+        "passed": 5,
+        "total": 5,
+        "details": [
+          {
+            "question": "Explain Physical Layer & Telecommunications Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Physical Layer & Telecommunications Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Physical Layer & Telecommunications Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Physical Layer & Telecommunications Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          },
+          {
+            "question": "Explain Physical Layer & Telecommunications Security.",
+            "passed": 1,
+            "relevance_score": 1.0,
+            "citation_valid": 1
+          }
+        ]
+      },
+      "remaining_gaps": []
+    }
+  ]
+}

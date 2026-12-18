@@ -1,0 +1,50 @@
+{
+  "note_id": "D15_web_mobile_security",
+  "topic": "Web & Mobile Security",
+  "definition": "Web & Mobile Security (D15) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Software & Platform Security' category. 16.1 INTRODUCTION The purpose of this Knowledge Area is to provide an overview of security mechanisms, attacks and defences in modern web and mobile ecosystems. This overview is intended for use in academic courses and to guide industry professionals interested in this area. Web and mobile security have become the primary means through which many users interact with the Internet and computing systems.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 569\u2013602 across 56 indexed sections. Web and mobile client apps typically interact with server side application interfaces using web technologies. This second phenomenon, also sometimes calledwebi\ufb01cation, equally affects both web and mobile ecosystems. In the 1990s, web and mobile security had a strong focus on server-side and infrastructure security.",
+  "important_terminology": [
+    "Introduction",
+    "Fundamental Concepts and Approaches",
+    "Appification",
+    "Webification",
+    "Uniform Resource Locators",
+    "Hypertext Transfer Protocol"
+  ],
+  "technical_concepts": [
+    "16.1 Introduction (pp. 570\u2013571)",
+    "16.2 Fundamental Concepts and Approaches (pp. 572\u2013588)",
+    "16.2.1 Appification (pp. 572\u2013572)",
+    "16.2.2 Webification (pp. 573\u2013576)",
+    "16.2.2.1 Uniform Resource Locators (pp. 573\u2013573)",
+    "16.2.2.2 Hypertext Transfer Protocol (pp. 574\u2013574)",
+    "16.2.2.3 Hypertext Markup Language (pp. 575\u2013575)",
+    "16.2.2.4 Cascading Style Sheets (pp. 575\u2013575)"
+  ],
+  "defensive_applications": [
+    "CSP & SameSite cookies",
+    "Parameterized queries against SQLi",
+    "Mobile certificate pinning & secure storage"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK D15 section '16.1 Introduction' (p.570)",
+    "Referenced in CyBOK D15 section '16.2 Fundamental Concepts and Approaches' (p.572)",
+    "Referenced in CyBOK D15 section '16.2.1 Appification' (p.572)"
+  ],
+  "common_misconceptions": [
+    "HTTPS protects transport confidentiality but does not prevent XSS, CSRF, or SQL injection."
+  ],
+  "related_cybersecurity_topics": [
+    "Authentication, Authorisation & Accountability (C13)",
+    "Software Security (D14)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "D15 \u2014 Web & Mobile Security (Software & Platform Security)",
+  "page_reference": "pp. 569\u2013602",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "note_id": "C12_formal_methods_for_security",
+  "topic": "Formal Methods for Security",
+  "definition": "Formal Methods for Security (C12) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Systems Security' category. INTRODUCTION This Knowledge Area surveys the most relevant topics in formal methods for security. As a discipline, formal methods address foundations, methods and tools, based on mathematics and logic, for rigorously developing and reasoning about computer systems, whether they be software, hardware, or a combination of the two. The application of formal methods to security has emerged over recent decades as a well-established research area focused on the speci\ufb01cation and proof of security properties of systems, their components, and protocols.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 469\u2013508 across 45 indexed sections. alternatively, to identify vulnerabilities in the context of a well- de\ufb01ned class of adversaries. Formal methods have a wide scope of applicability. Hence this Knowledge Area is relevant to many other KAs as it encompasses general approaches to modelling, analysis, and veri\ufb01- cation that relate to many technical aspects of cybersecurity.",
+  "important_terminology": [
+    "Motivation",
+    "Inadequacy of Traditional Development Methods",
+    "Towards More Scientific Development Methods",
+    "Limitations",
+    "Foundations, Methods, and Tools",
+    "Properties of Systems and Their Executions"
+  ],
+  "technical_concepts": [
+    "13.1 Motivation (pp. 471\u2013473)",
+    "13.1.1 Inadequacy of Traditional Development Methods (pp. 471\u2013471)",
+    "13.1.2 Towards More Scientific Development Methods (pp. 472\u2013472)",
+    "13.1.3 Limitations (pp. 473\u2013473)",
+    "13.2 Foundations, Methods, and Tools (pp. 474\u2013482)",
+    "13.2.1 Properties of Systems and Their Executions (pp. 474\u2013477)",
+    "13.2.1.1 Trace Properties (pp. 474\u2013474)",
+    "13.2.1.2 Hyperproperties (pp. 475\u2013475)"
+  ],
+  "defensive_applications": [
+    "Protocol model checking (Tamarin/ProVerif)",
+    "Static verification of critical kernels",
+    "Access-control policy verification"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK C12 section '13.1 Motivation' (p.471)",
+    "Referenced in CyBOK C12 section '13.1.1 Inadequacy of Traditional Development Methods' (p.471)",
+    "Referenced in CyBOK C12 section '13.1.2 Towards More Scientific Development Methods' (p.472)"
+  ],
+  "common_misconceptions": [
+    "Formal verification proves properties against a model; assumptions outside the model still require testing."
+  ],
+  "related_cybersecurity_topics": [
+    "Cryptography (C9)",
+    "Secure Software Lifecycle (D16)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "C12 \u2014 Formal Methods for Security (Systems Security)",
+  "page_reference": "pp. 469\u2013508",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

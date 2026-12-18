@@ -1,0 +1,11 @@
+{
+  "domain": "Cryptography",
+  "cybok_ka": "C9",
+  "topics": [
+    {
+      "title": "Password Hashing Standards",
+      "description": "Employing computationally hard memory-bound hash algorithms.",
+      "recommendation": "Use Argon2id or bcrypt with high work factor; never use MD5 or SHA-1 for passwords."
+    }
+  ]
+}

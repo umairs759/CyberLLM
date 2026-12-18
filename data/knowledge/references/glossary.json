@@ -1,0 +1,50 @@
+{
+  "title": "SOC & Defensive Cybersecurity Glossary",
+  "terms": [
+    {
+      "term": "IOC",
+      "full_form": "Indicator of Compromise",
+      "definition": "Artifact or evidence observed on a network or in an operating system that with high confidence indicates a computer intrusion."
+    },
+    {
+      "term": "IOA",
+      "full_form": "Indicator of Attack",
+      "definition": "Evidence focusing on the intent, behavior, and methods of the attacker (TTPs) rather than specific binary signatures."
+    },
+    {
+      "term": "SIEM",
+      "full_form": "Security Information and Event Management",
+      "definition": "Centralized security system aggregating, analyzing, and correlating log data from across an enterprise in real time."
+    },
+    {
+      "term": "EDR",
+      "full_form": "Endpoint Detection and Response",
+      "definition": "Endpoint agent providing continuous monitoring, behavioral telemetry collection, automated threat containment, and forensic investigation."
+    },
+    {
+      "term": "SOAR",
+      "full_form": "Security Orchestration, Automation, and Response",
+      "definition": "Platforms enabling security teams to standardize incident handling workflows and automate repetitive response tasks via playbooks."
+    },
+    {
+      "term": "CVE",
+      "full_form": "Common Vulnerabilities and Exposures",
+      "definition": "Standardized public identifier for known cybersecurity vulnerabilities (e.g. CVE-2024-3094)."
+    },
+    {
+      "term": "CVSS",
+      "full_form": "Common Vulnerability Scoring System",
+      "definition": "Open framework for communicating the characteristics and severity of software vulnerabilities, ranging from 0.0 to 10.0."
+    },
+    {
+      "term": "EPSS",
+      "full_form": "Exploit Prediction Scoring System",
+      "definition": "Data-driven model estimating the probability that a software vulnerability will be exploited in the wild within 30 days."
+    },
+    {
+      "term": "KEV",
+      "full_form": "Known Exploited Vulnerabilities Catalog",
+      "definition": "Authoritative catalog maintained by CISA listing vulnerabilities actively exploited by threat actors."
+    }
+  ]
+}

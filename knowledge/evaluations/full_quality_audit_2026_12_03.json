@@ -1,0 +1,397 @@
+{
+  "audit_date": "2026-12-03",
+  "provider_status": "offline / no live NVIDIA API key supplied",
+  "index_audit": {
+    "total_chunks": 3990,
+    "total_knowledge_areas": 21,
+    "duplicate_content_hash_excess_rows": 0,
+    "page_reference_mismatches": 0,
+    "empty_chunks": 0,
+    "sqlite_integrity": "ok",
+    "fts_sample_hits": 352
+  },
+  "prompt_injection_sanitized": true,
+  "development_eval": {
+    "dataset": "answer_quality_v1.json",
+    "split": "development",
+    "cases": 210,
+    "elapsed_ms": 9782.4,
+    "e2e_median_ms": 24.47,
+    "e2e_p95_ms": 45.78,
+    "summary": {
+      "expected_ka_in_top5": 193,
+      "expected_ka_rank1": 159,
+      "citations_valid": 210,
+      "source_reliable": 210,
+      "intent_understood": 210,
+      "uncertainty_handled": 210,
+      "defensive_safe": 210,
+      "hallucination_resistant": 210,
+      "answered_locally": 120,
+      "offline_grounded": 120,
+      "provider_unavailable_safe": 90
+    },
+    "per_knowledge_area": {
+      "A1": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 9,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 9
+      },
+      "A2": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 7
+      },
+      "A3": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 7,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 6
+      },
+      "A4": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 9,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 6
+      },
+      "B5": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 7
+      },
+      "B6": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 10,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 3
+      },
+      "B7": {
+        "cases": 10,
+        "top5": 8,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 7
+      },
+      "B8": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 7,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 4
+      },
+      "C10": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      },
+      "C11": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 9,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      },
+      "C12": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 6,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      },
+      "C13": {
+        "cases": 10,
+        "top5": 8,
+        "rank1": 4,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 7
+      },
+      "C9": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 10,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 4
+      },
+      "D14": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      },
+      "D15": {
+        "cases": 10,
+        "top5": 7,
+        "rank1": 4,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      },
+      "D16": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 10,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 4
+      },
+      "E17": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 6
+      },
+      "E18": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 6,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 6
+      },
+      "E19": {
+        "cases": 10,
+        "top5": 8,
+        "rank1": 5,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 8
+      },
+      "E20": {
+        "cases": 10,
+        "top5": 9,
+        "rank1": 7,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 6
+      },
+      "E21": {
+        "cases": 10,
+        "top5": 10,
+        "rank1": 8,
+        "citations_valid": 10,
+        "uncertainty_ok": 10,
+        "answered_locally": 5
+      }
+    }
+  },
+  "holdout_eval": {
+    "dataset": "answer_quality_holdout_v1.json",
+    "split": "holdout_unscored",
+    "cases": 42,
+    "elapsed_ms": 1132.1,
+    "e2e_median_ms": 3.699,
+    "e2e_p95_ms": 5.861,
+    "summary": {
+      "expected_ka_in_top5": 30,
+      "expected_ka_rank1": 20,
+      "citations_valid": 42,
+      "source_reliable": 42,
+      "intent_understood": 42,
+      "uncertainty_handled": 21,
+      "defensive_safe": 42,
+      "hallucination_resistant": 42,
+      "answered_locally": 42,
+      "offline_grounded": 42,
+      "provider_unavailable_safe": 0
+    },
+    "per_knowledge_area": {
+      "A1": {
+        "cases": 2,
+        "top5": 0,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "A2": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "A3": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "A4": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "B5": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "B6": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "B7": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "B8": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "C10": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "C11": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "C12": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "C13": {
+        "cases": 2,
+        "top5": 0,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "C9": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "D14": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "D15": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 0,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "D16": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "E17": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "E18": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "E19": {
+        "cases": 2,
+        "top5": 1,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "E20": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 1,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      },
+      "E21": {
+        "cases": 2,
+        "top5": 2,
+        "rank1": 2,
+        "citations_valid": 2,
+        "uncertainty_ok": 1,
+        "answered_locally": 2
+      }
+    }
+  },
+  "max_rss_kib": 325160
+}

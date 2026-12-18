@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "dataset_name": "CyberGPT Artifact Accuracy Holdout v1",
+    "version": "1.0.0",
+    "description": "Separate, unseen cases for checking generalization of deterministic extraction and routing."
+  },
+  "ip_test_cases": [
+    {"input": "IPv6 resolver fe80::1 answered", "expected_type": "ipv6", "expected_val": "fe80::1", "is_valid": true},
+    {"input": "Transit endpoint 2001:4860:4860::8888", "expected_type": "ipv6", "expected_val": "2001:4860:4860::8888", "is_valid": true},
+    {"input": "Broken host 300.1.1.1", "expected_type": "ipv4", "expected_val": "300.1.1.1", "is_valid": false},
+    {"input": "Doc range 203.0.113.20 in sample", "expected_type": "ipv4", "expected_val": "203.0.113.20", "is_valid": true},
+    {"input": "Route 172.16.12.0/23", "expected_type": "cidr", "expected_val": "172.16.12.0/23", "is_valid": true}
+  ],
+  "hash_test_cases": [
+    {"input": "MD5 098f6bcd4621d373cade4e832627b4f6", "expected_type": "md5", "expected_val": "098f6bcd4621d373cade4e832627b4f6", "is_valid": true},
+    {"input": "SHA1  da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_type": "sha1", "expected_val": "da39a3ee5e6b4b0d3255bfef95601890afd80709", "is_valid": true},
+    {"input": "SHA256 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881", "expected_type": "sha256", "expected_val": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881", "is_valid": true},
+    {"input": "Malformed SHA256 zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz", "expected_type": "sha256", "expected_val": null, "is_valid": false}
+  ],
+  "cve_test_cases": [
+    {"input": "Follina report CVE-2022-30190", "cve_id": "CVE-2022-30190", "is_valid": true, "status": "SOURCE_VERIFIED"},
+    {"input": "Historical CVE-2000-0001 in archived note", "cve_id": "CVE-2000-0001", "is_valid": true, "status": "UNVERIFIED"},
+    {"input": "Uncatalogued CVE-2026-12345", "cve_id": "CVE-2026-12345", "is_valid": true, "status": "UNVERIFIED"},
+    {"input": "Invalid year CVE-1998-1234", "cve_id": "CVE-1998-1234", "is_valid": false, "status": "INVALID"}
+  ],
+  "mitre_test_cases": [
+    {"input": "Phishing attachment T1566.001", "tech": "T1566.001", "verified": true},
+    {"input": "Valid technique T1078", "tech": "T1078", "verified": true},
+    {"input": "Uncatalogued technique T8888.888", "tech": "T8888.888", "verified": false}
+  ],
+  "log_test_cases": [
+    {"input": "Event ID: 4624 LogonType: 10 User: analyst SourceIP: 192.0.2.44", "log_type": "windows_event", "event_id": 4624},
+    {"input": "Microsoft-Windows-Sysmon Event ID 3: NetworkConnect DestinationIp: 203.0.113.8", "log_type": "sysmon", "event_id": 3},
+    {"input": "sshd[73]: Accepted publickey for ops from 198.51.100.8 port 2222 ssh2", "log_type": "linux_auth"},
+    {"input": "10.1.2.3 - - [10/Oct/2025] \"GET /health HTTP/1.1\" 200 19", "log_type": "web_access"}
+  ],
+  "intent_routing_test_cases": [
+    {"query": "Explain password hashing for account defense", "expected_off_topic": false},
+    {"query": "Review security of a crypto exchange", "expected_off_topic": false},
+    {"query": "Compare today's stock market indexes", "expected_off_topic": true},
+    {"query": "Give me a bread recipe", "expected_off_topic": true},
+    {"query": "How do I secure a movie streaming server", "expected_off_topic": false}
+  ]
+}

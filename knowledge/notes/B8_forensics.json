@@ -1,0 +1,50 @@
+{
+  "note_id": "B8_forensics",
+  "topic": "Forensics",
+  "definition": "Forensics (B8) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Attacks & Defences' category. INTRODUCTION Digital forensic science, ordigital forensics, is the application of scienti\ufb01c tools and methods to identify, collect and analyse digital (data) artifacts in support of legal proceedings. From a technical perspective, it is the process of identifying and reconstructing therelevantsequence of events that has led to the currently observable state of a target IT system or (digital) artifacts. The importance of digital evidence has grown in lockstep with the fast societal adoption of information technology, which has resulted in the continuous accumulation of data at an exponential rate.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 333\u2013361 across 31 indexed sections. a broader perspective with regard to other related areas in the cybersecurity domain. The discussion on legal aspects of digital forensics is limited only to general principles and best practices, as the speci\ufb01cs of the application of these principles tend to vary across jurisdictions. For example, the Knowledge Area discusses the availability of different types of evidence, but does not work through the legal processes that have to be followed to obtain them.",
+  "important_terminology": [
+    "Definitions and Conceptual Models",
+    "Legal Concerns and the Daubert Standard",
+    "Definitions",
+    "Conceptual Models",
+    "Cognitive Task Model",
+    "Bottom-Up Processes"
+  ],
+  "technical_concepts": [
+    "9.1 Definitions and Conceptual Models (pp. 334\u2013343)",
+    "9.1.1 Legal Concerns and the Daubert Standard (pp. 335\u2013335)",
+    "9.1.2 Definitions (pp. 336\u2013337)",
+    "9.1.3 Conceptual Models (pp. 338\u2013343)",
+    "9.1.3.1 Cognitive Task Model (pp. 338\u2013339)",
+    "9.1.3.2 Bottom-Up Processes (pp. 340\u2013340)",
+    "9.1.3.3 Top-Down Processes (pp. 341\u2013341)",
+    "9.1.3.4 The Foraging Loop (pp. 341\u2013341)"
+  ],
+  "defensive_applications": [
+    "Forensic disk/memory acquisition",
+    "Chain-of-custody preservation",
+    "Timeline reconstruction"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK B8 section '9.1 Definitions and Conceptual Models' (p.334)",
+    "Referenced in CyBOK B8 section '9.1.1 Legal Concerns and the Daubert Standard' (p.335)",
+    "Referenced in CyBOK B8 section '9.1.2 Definitions' (p.336)"
+  ],
+  "common_misconceptions": [
+    "Rebooting a compromised host destroys volatile memory evidence needed for root-cause analysis."
+  ],
+  "related_cybersecurity_topics": [
+    "Security Operations & Incident Management (B7)",
+    "Law & Regulation (A2)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "B8 \u2014 Forensics (Attacks & Defences)",
+  "page_reference": "pp. 333\u2013361",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

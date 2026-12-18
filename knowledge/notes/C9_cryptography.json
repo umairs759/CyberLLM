@@ -1,0 +1,50 @@
+{
+  "note_id": "C9_cryptography",
+  "topic": "Cryptography",
+  "definition": "Cryptography (C9) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Systems Security' category. INTRODUCTION The purpose of this chapter is to explain the various aspects of cryptography which we feel should be known to an expert in cyber-security. The presentation is at a level needed for an instructor in a module in cryptography; so they can select the depth needed in each topic. Whilst not all experts in cyber-security need be aware of all the technical aspects mentioned below, we feel they should be aware of all the overall topics and have an intuitive grasp as to what they mean, and what services they can provide.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 365\u2013400 across 53 indexed sections. verall presentation assumes a basic knowledge of either \ufb01rst-year undergraduate mathematics, or that found in a discrete mathematics course of an undergraduate Computer Science degree. The chapter is structured as follows: After a quick recap on some basic mathematical notation (Section 10.1), we then give an introduction to how security is de\ufb01ned in modern cryptography. This section (Section 10.2) forms the basis of our discussions in the other sections.",
+  "important_terminology": [
+    "Mathematics",
+    "Cryptographic Security Models",
+    "Syntax of Basic Schemes",
+    "Basic Security Definitions",
+    "Hard Problems",
+    "Setup Assumptions"
+  ],
+  "technical_concepts": [
+    "10.1 Mathematics (pp. 367\u2013367)",
+    "10.2 Cryptographic Security Models (pp. 367\u2013372)",
+    "10.2.1 Syntax of Basic Schemes (pp. 368\u2013368)",
+    "10.2.2 Basic Security Definitions (pp. 369\u2013370)",
+    "10.2.3 Hard Problems (pp. 371\u2013371)",
+    "10.2.4 Setup Assumptions (pp. 372\u2013372)",
+    "10.2.5 Simulation and UC Security (pp. 372\u2013372)",
+    "10.3 Information-theoretically Secure Constructions (pp. 373\u2013373)"
+  ],
+  "defensive_applications": [
+    "AEAD ciphers (AES-GCM, ChaCha20-Poly1305)",
+    "Post-quantum migration planning",
+    "Formal security proofs"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK C9 section '10.1 Mathematics' (p.367)",
+    "Referenced in CyBOK C9 section '10.2 Cryptographic Security Models' (p.367)",
+    "Referenced in CyBOK C9 section '10.2.1 Syntax of Basic Schemes' (p.368)"
+  ],
+  "common_misconceptions": [
+    "Encryption provides confidentiality, not necessarily integrity or authenticity without MAC/AEAD."
+  ],
+  "related_cybersecurity_topics": [
+    "Applied Cryptography (E17)",
+    "Formal Methods for Security (C12)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "C9 \u2014 Cryptography (Systems Security)",
+  "page_reference": "pp. 365\u2013400",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

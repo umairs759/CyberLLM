@@ -1,0 +1,59 @@
+{
+  "framework": "OWASP Top 10",
+  "version": "2021",
+  "source_name": "OWASP Foundation",
+  "source_url": "https://owasp.org/Top10/",
+  "last_verification_date": "2026-03-10",
+  "categories": [
+    {
+      "id": "A01:2021",
+      "name": "Broken Access Control",
+      "description": "Failures that allow unauthorized actors to act as users or administrators, access sensitive files, or manipulate direct object references (IDOR).",
+      "defenses": [
+        "Deny by default",
+        "Implement record-level access control checks server-side",
+        "Disable directory browsing"
+      ]
+    },
+    {
+      "id": "A02:2021",
+      "name": "Cryptographic Failures",
+      "description": "Failures related to cryptography leading to exposure of sensitive data in transit or at rest.",
+      "defenses": [
+        "Encrypt all sensitive data in transit with TLS 1.3",
+        "Encrypt data at rest with AES-256-GCM",
+        "Use strong salted password hashes (Argon2id, bcrypt)"
+      ]
+    },
+    {
+      "id": "A03:2021",
+      "name": "Injection",
+      "description": "Vulnerabilities where user-supplied data is not validated, filtered, or sanitized by the application before being executed (SQLi, Command Injection, LDAP injection).",
+      "defenses": [
+        "Use parameterized queries / prepared statements",
+        "Enforce strict input validation using positive allowlists",
+        "Limit database account permissions"
+      ]
+    },
+    {
+      "id": "A05:2021",
+      "name": "Security Misconfiguration",
+      "description": "Missing appropriate security hardening across the application stack, cloud storage permissions, default credentials, verbose error pages.",
+      "defenses": [
+        "Harden base OS and web servers",
+        "Disable debug mode and verbose stack traces in production",
+        "Implement automated configuration auditing"
+      ]
+    },
+    {
+      "id": "A07:2021",
+      "name": "Identification and Authentication Failures",
+      "description": "Weaknesses in user authentication, session management, credential stuffing vulnerability, missing brute force protections.",
+      "defenses": [
+        "Implement multi-factor authentication (MFA)",
+        "Enforce password complexity and check against breach corpuses",
+        "Use secure, signed session identifiers with HttpOnly, Secure, and SameSite attributes"
+      ]
+    }
+  ]
+}

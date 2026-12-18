@@ -1,0 +1,5046 @@
+{
+  "schema_version": "1.0",
+  "source": "CyBOK Version 1.2.0",
+  "validated_ka_count": 21,
+  "ka_count_matches_21": true,
+  "generated_at": "2026-11-30T16:51:48.911163+00:00",
+  "knowledge_areas": [
+    {
+      "ka_code": "A1",
+      "official_title": "Risk Management & Governance",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "start_page": 65,
+      "end_page": 94,
+      "sections": [
+        {
+          "section_number": "2.1",
+          "title": "2.1 Introduction",
+          "start_page": 66,
+          "end_page": 66
+        },
+        {
+          "section_number": "2.2",
+          "title": "2.2 What is risk?",
+          "start_page": 66,
+          "end_page": 66
+        },
+        {
+          "section_number": "2.3",
+          "title": "2.3 Why is risk assessment and management important?",
+          "start_page": 67,
+          "end_page": 69
+        },
+        {
+          "section_number": "2.4",
+          "title": "2.4 What is cyber risk assessment and management?",
+          "start_page": 70,
+          "end_page": 71
+        },
+        {
+          "section_number": "2.5",
+          "title": "2.5 Risk governance",
+          "start_page": 72,
+          "end_page": 75
+        },
+        {
+          "section_number": "2.5.1",
+          "title": "2.5.1 What is risk governance and why is it essential?",
+          "start_page": 72,
+          "end_page": 72
+        },
+        {
+          "section_number": "2.5.2",
+          "title": "2.5.2 The human factor and risk communication",
+          "start_page": 73,
+          "end_page": 73
+        },
+        {
+          "section_number": "2.5.3",
+          "title": "2.5.3 Security culture and awareness",
+          "start_page": 74,
+          "end_page": 74
+        },
+        {
+          "section_number": "2.5.4",
+          "title": "2.5.4 Enacting Security Policy",
+          "start_page": 75,
+          "end_page": 75
+        },
+        {
+          "section_number": "2.6",
+          "title": "2.6 Risk assessment and management principles",
+          "start_page": 76,
+          "end_page": 90
+        },
+        {
+          "section_number": "2.6.1",
+          "title": "2.6.1 Component vs. Systems Perspectives",
+          "start_page": 77,
+          "end_page": 77
+        },
+        {
+          "section_number": "2.6.2",
+          "title": "2.6.2 Elements of Risk",
+          "start_page": 78,
+          "end_page": 78
+        },
+        {
+          "section_number": "2.6.3",
+          "title": "2.6.3 Risk assessment and management methods",
+          "start_page": 79,
+          "end_page": 86
+        },
+        {
+          "section_number": "2.6.4",
+          "title": "2.6.4 Vulnerability management",
+          "start_page": 87,
+          "end_page": 87
+        },
+        {
+          "section_number": "2.6.5",
+          "title": "2.6.5 Risk assessment and management in cyber-physical systems and operational technology",
+          "start_page": 88,
+          "end_page": 88
+        },
+        {
+          "section_number": "2.6.6",
+          "title": "2.6.6 Security Metrics",
+          "start_page": 89,
+          "end_page": 90
+        },
+        {
+          "section_number": "2.7",
+          "title": "2.7 Business continuity: incident response and recovery planning",
+          "start_page": 91,
+          "end_page": 92
+        },
+        {
+          "section_number": "2.8",
+          "title": "2.8 Conclusion",
+          "start_page": 93,
+          "end_page": 94
+        }
+      ]
+    },
+    {
+      "ka_code": "A2",
+      "official_title": "Law & Regulation",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "start_page": 95,
+      "end_page": 190,
+      "sections": [
+        {
+          "section_number": "3.1",
+          "title": "3.1 Introductory principles of law and legal research",
+          "start_page": 98,
+          "end_page": 104
+        },
+        {
+          "section_number": "3.1.1",
+          "title": "3.1.1 The nature of law and legal analysis",
+          "start_page": 98,
+          "end_page": 99
+        },
+        {
+          "section_number": "3.1.2",
+          "title": "3.1.2 Applying law to cyberspace and information technologies",
+          "start_page": 100,
+          "end_page": 100
+        },
+        {
+          "section_number": "3.1.3",
+          "title": "3.1.3 Distinguishing criminal and civil law",
+          "start_page": 100,
+          "end_page": 101
+        },
+        {
+          "section_number": "3.1.3.1",
+          "title": "3.1.3.1 Criminal law",
+          "start_page": 101,
+          "end_page": 101
+        },
+        {
+          "section_number": "3.1.3.2",
+          "title": "3.1.3.2 Civil (non-criminal) law",
+          "start_page": 101,
+          "end_page": 101
+        },
+        {
+          "section_number": "3.1.3.3",
+          "title": "3.1.3.3 One act: two types of liability & two courts",
+          "start_page": 102,
+          "end_page": 102
+        },
+        {
+          "section_number": "3.1.4",
+          "title": "3.1.4 The nature of evidence and proof",
+          "start_page": 102,
+          "end_page": 102
+        },
+        {
+          "section_number": "3.1.5",
+          "title": "3.1.5 A more holistic approach to legal risk analysis",
+          "start_page": 102,
+          "end_page": 104
+        },
+        {
+          "section_number": "3.2",
+          "title": "3.2 Jurisdiction",
+          "start_page": 105,
+          "end_page": 113
+        },
+        {
+          "section_number": "3.2.1",
+          "title": "3.2.1 Territorial jurisdiction",
+          "start_page": 105,
+          "end_page": 105
+        },
+        {
+          "section_number": "3.2.2",
+          "title": "3.2.2 Prescriptive jurisdiction",
+          "start_page": 106,
+          "end_page": 107
+        },
+        {
+          "section_number": "3.2.2.1",
+          "title": "3.2.2.1 Prescriptive jurisdiction over online content",
+          "start_page": 107,
+          "end_page": 107
+        },
+        {
+          "section_number": "3.2.2.2",
+          "title": "3.2.2.2 Prescriptive jurisdiction over computer crime",
+          "start_page": 107,
+          "end_page": 107
+        },
+        {
+          "section_number": "3.2.2.3",
+          "title": "3.2.2.3 Prescriptive jurisdiction and data protection (GDPR)",
+          "start_page": 107,
+          "end_page": 107
+        },
+        {
+          "section_number": "3.2.3",
+          "title": "3.2.3 Enforcement jurisdiction",
+          "start_page": 108,
+          "end_page": 112
+        },
+        {
+          "section_number": "3.2.3.1",
+          "title": "3.2.3.1 Asset seizure and forfeiture generally",
+          "start_page": 108,
+          "end_page": 108
+        },
+        {
+          "section_number": "3.2.3.2",
+          "title": "3.2.3.2 Seizure and forfeiture of servers, domain names, and registries",
+          "start_page": 108,
+          "end_page": 108
+        },
+        {
+          "section_number": "3.2.3.3",
+          "title": "3.2.3.3 Territorial location of the right to demand repayment of bank deposits",
+          "start_page": 109,
+          "end_page": 109
+        },
+        {
+          "section_number": "3.2.3.4",
+          "title": "3.2.3.4 Foreign recognition and enforcement of civil judgments",
+          "start_page": 109,
+          "end_page": 109
+        },
+        {
+          "section_number": "3.2.3.5",
+          "title": "3.2.3.5 The arrest of natural persons in state territory",
+          "start_page": 110,
+          "end_page": 110
+        },
+        {
+          "section_number": "3.2.3.6",
+          "title": "3.2.3.6 Extradition of natural persons",
+          "start_page": 110,
+          "end_page": 110
+        },
+        {
+          "section_number": "3.2.3.7",
+          "title": "3.2.3.7 Technological content filtering",
+          "start_page": 110,
+          "end_page": 110
+        },
+        {
+          "section_number": "3.2.3.8",
+          "title": "3.2.3.8 Orders to in-state persons directing production of data under their control whether held on domestic or foreign IT systems",
+          "start_page": 111,
+          "end_page": 111
+        },
+        {
+          "section_number": "3.2.3.9",
+          "title": "3.2.3.9 International legal assistance",
+          "start_page": 112,
+          "end_page": 112
+        },
+        {
+          "section_number": "3.2.4",
+          "title": "3.2.4 The problem of data sovereignty",
+          "start_page": 113,
+          "end_page": 113
+        },
+        {
+          "section_number": "3.3",
+          "title": "3.3 Privacy laws in general and electronic interception",
+          "start_page": 114,
+          "end_page": 117
+        },
+        {
+          "section_number": "3.3.1",
+          "title": "3.3.1 International norms: foundations from international human rights law",
+          "start_page": 114,
+          "end_page": 114
+        },
+        {
+          "section_number": "3.3.2",
+          "title": "3.3.2 Interception by a state",
+          "start_page": 115,
+          "end_page": 116
+        },
+        {
+          "section_number": "3.3.3",
+          "title": "3.3.3 Interception by persons other than states",
+          "start_page": 117,
+          "end_page": 117
+        },
+        {
+          "section_number": "3.3.4",
+          "title": "3.3.4 Enforcement of privacy laws \u2013 penalties for violation",
+          "start_page": 118,
+          "end_page": 118
+        },
+        {
+          "section_number": "3.4",
+          "title": "3.4 Data protection",
+          "start_page": 118,
+          "end_page": 126
+        },
+        {
+          "section_number": "3.4.1",
+          "title": "3.4.1 Subject matter and regulatory focus",
+          "start_page": 119,
+          "end_page": 120
+        },
+        {
+          "section_number": "3.4.1.1",
+          "title": "3.4.1.1 Data subject, personal data (and PII)",
+          "start_page": 119,
+          "end_page": 119
+        },
+        {
+          "section_number": "3.4.1.2",
+          "title": "3.4.1.2 Processing",
+          "start_page": 120,
+          "end_page": 120
+        },
+        {
+          "section_number": "3.4.1.3",
+          "title": "3.4.1.3 Controller and processor",
+          "start_page": 120,
+          "end_page": 120
+        },
+        {
+          "section_number": "3.4.2",
+          "title": "3.4.2 Core regulatory principles",
+          "start_page": 121,
+          "end_page": 121
+        },
+        {
+          "section_number": "3.4.3",
+          "title": "3.4.3 Investigation and prevention of crime, and similar activities",
+          "start_page": 122,
+          "end_page": 122
+        },
+        {
+          "section_number": "3.4.4",
+          "title": "3.4.4 Appropriate security measures",
+          "start_page": 122,
+          "end_page": 122
+        },
+        {
+          "section_number": "3.4.5",
+          "title": "3.4.5 Assessment and design of processing systems",
+          "start_page": 123,
+          "end_page": 123
+        },
+        {
+          "section_number": "3.4.6",
+          "title": "3.4.6 International data transfer",
+          "start_page": 123,
+          "end_page": 124
+        },
+        {
+          "section_number": "3.4.6.1",
+          "title": "3.4.6.1 Adequacy determinations and Privacy Shield",
+          "start_page": 123,
+          "end_page": 123
+        },
+        {
+          "section_number": "3.4.6.2",
+          "title": "3.4.6.2 Transfers subject to safeguards",
+          "start_page": 124,
+          "end_page": 124
+        },
+        {
+          "section_number": "3.4.6.3",
+          "title": "3.4.6.3 Transfers pursuant to international mutual legal assistance treaty",
+          "start_page": 124,
+          "end_page": 124
+        },
+        {
+          "section_number": "3.4.6.4",
+          "title": "3.4.6.4 Derogations allowing transfers",
+          "start_page": 124,
+          "end_page": 124
+        },
+        {
+          "section_number": "3.4.7",
+          "title": "3.4.7 Personal data breach notification",
+          "start_page": 125,
+          "end_page": 125
+        },
+        {
+          "section_number": "3.4.8",
+          "title": "3.4.8 Enforcement and penalties",
+          "start_page": 125,
+          "end_page": 126
+        },
+        {
+          "section_number": "3.5",
+          "title": "3.5 Computer Crime",
+          "start_page": 127,
+          "end_page": 131
+        },
+        {
+          "section_number": "3.5.1",
+          "title": "3.5.1 Crimes against information systems",
+          "start_page": 127,
+          "end_page": 128
+        },
+        {
+          "section_number": "3.5.1.1",
+          "title": "3.5.1.1 Improper access to a system",
+          "start_page": 128,
+          "end_page": 128
+        },
+        {
+          "section_number": "3.5.1.2",
+          "title": "3.5.1.2 Improper interference with data",
+          "start_page": 128,
+          "end_page": 128
+        },
+        {
+          "section_number": "3.5.1.3",
+          "title": "3.5.1.3 Improper interference with systems",
+          "start_page": 128,
+          "end_page": 128
+        },
+        {
+          "section_number": "3.5.1.4",
+          "title": "3.5.1.4 Improper interception of communication",
+          "start_page": 128,
+          "end_page": 128
+        },
+        {
+          "section_number": "3.5.1.5",
+          "title": "3.5.1.5 Producing hacking tools with improper intentions",
+          "start_page": 129,
+          "end_page": 129
+        },
+        {
+          "section_number": "3.5.2",
+          "title": "3.5.2 De minimis exceptions to crimes against information systems",
+          "start_page": 129,
+          "end_page": 129
+        },
+        {
+          "section_number": "3.5.3",
+          "title": "3.5.3 The enforcement of and penalties for crimes against information systems",
+          "start_page": 129,
+          "end_page": 129
+        },
+        {
+          "section_number": "3.5.4",
+          "title": "3.5.4 Warranted state activity",
+          "start_page": 130,
+          "end_page": 130
+        },
+        {
+          "section_number": "3.5.5",
+          "title": "3.5.5 Research and development activities conducted by non-state persons",
+          "start_page": 130,
+          "end_page": 130
+        },
+        {
+          "section_number": "3.5.6",
+          "title": "3.5.6 Self-help disfavoured: software locks and hack-back",
+          "start_page": 131,
+          "end_page": 131
+        },
+        {
+          "section_number": "3.5.6.1",
+          "title": "3.5.6.1 Undisclosed software locks",
+          "start_page": 131,
+          "end_page": 131
+        },
+        {
+          "section_number": "3.5.6.2",
+          "title": "3.5.6.2 Hack-back",
+          "start_page": 132,
+          "end_page": 132
+        },
+        {
+          "section_number": "3.6",
+          "title": "3.6 Contract",
+          "start_page": 132,
+          "end_page": 138
+        },
+        {
+          "section_number": "3.6.1",
+          "title": "3.6.1 Online contracts: time of contract and receipt of contractual communication",
+          "start_page": 133,
+          "end_page": 133
+        },
+        {
+          "section_number": "3.6.2",
+          "title": "3.6.2 Encouraging security standards via contract",
+          "start_page": 134,
+          "end_page": 134
+        },
+        {
+          "section_number": "3.6.2.1",
+          "title": "3.6.2.1 Supply chain",
+          "start_page": 134,
+          "end_page": 134
+        },
+        {
+          "section_number": "3.6.2.2",
+          "title": "3.6.2.2 Closed trading and payment systems",
+          "start_page": 134,
+          "end_page": 134
+        },
+        {
+          "section_number": "3.6.2.3",
+          "title": "3.6.2.3 Freedom of contract and its limitations",
+          "start_page": 135,
+          "end_page": 135
+        },
+        {
+          "section_number": "3.6.3",
+          "title": "3.6.3 Warranties and their exclusion",
+          "start_page": 135,
+          "end_page": 135
+        },
+        {
+          "section_number": "3.6.4",
+          "title": "3.6.4 Limitations of liability and exclusions of liability",
+          "start_page": 136,
+          "end_page": 136
+        },
+        {
+          "section_number": "3.6.5",
+          "title": "3.6.5 Breach of contract & remedies",
+          "start_page": 137,
+          "end_page": 137
+        },
+        {
+          "section_number": "3.6.6",
+          "title": "3.6.6 Effect of contract on non-contracting parties",
+          "start_page": 137,
+          "end_page": 137
+        },
+        {
+          "section_number": "3.6.7",
+          "title": "3.6.7 Conflict of law \u2013 contracts",
+          "start_page": 138,
+          "end_page": 138
+        },
+        {
+          "section_number": "3.7",
+          "title": "3.7 Tort",
+          "start_page": 139,
+          "end_page": 148
+        },
+        {
+          "section_number": "3.7.1",
+          "title": "3.7.1 Negligence",
+          "start_page": 139,
+          "end_page": 142
+        },
+        {
+          "section_number": "3.7.1.1",
+          "title": "3.7.1.1 Duty of care: how far does it extend",
+          "start_page": 140,
+          "end_page": 140
+        },
+        {
+          "section_number": "3.7.1.2",
+          "title": "3.7.1.2 Breach of duty: measuring reasonableness",
+          "start_page": 140,
+          "end_page": 142
+        },
+        {
+          "section_number": "3.7.1.3",
+          "title": "3.7.1.3 The interpretation of `fault' differs by place and changes over time",
+          "start_page": 143,
+          "end_page": 143
+        },
+        {
+          "section_number": "3.7.2",
+          "title": "3.7.2 Strict liability for defective products",
+          "start_page": 143,
+          "end_page": 143
+        },
+        {
+          "section_number": "3.7.3",
+          "title": "3.7.3 Limiting the scope of liability: legal causation",
+          "start_page": 144,
+          "end_page": 144
+        },
+        {
+          "section_number": "3.7.4",
+          "title": "3.7.4 Quantum of liability",
+          "start_page": 145,
+          "end_page": 145
+        },
+        {
+          "section_number": "3.7.5",
+          "title": "3.7.5 Attributing, apportioning and reducing tort liability",
+          "start_page": 146,
+          "end_page": 147
+        },
+        {
+          "section_number": "3.7.5.1",
+          "title": "3.7.5.1 Vicarious liability",
+          "start_page": 147,
+          "end_page": 147
+        },
+        {
+          "section_number": "3.7.5.2",
+          "title": "3.7.5.2 Joint and several liability",
+          "start_page": 147,
+          "end_page": 147
+        },
+        {
+          "section_number": "3.7.5.3",
+          "title": "3.7.5.3 Affirmative defences",
+          "start_page": 147,
+          "end_page": 147
+        },
+        {
+          "section_number": "3.7.6",
+          "title": "3.7.6 Conflict of law \u2013 torts",
+          "start_page": 148,
+          "end_page": 148
+        },
+        {
+          "section_number": "3.8",
+          "title": "3.8 Intellectual property",
+          "start_page": 149,
+          "end_page": 155
+        },
+        {
+          "section_number": "3.8.1",
+          "title": "3.8.1 Understanding intellectual property",
+          "start_page": 149,
+          "end_page": 149
+        },
+        {
+          "section_number": "3.8.2",
+          "title": "3.8.2 Catalogue of intellectual property rights",
+          "start_page": 149,
+          "end_page": 152
+        },
+        {
+          "section_number": "3.8.2.1",
+          "title": "3.8.2.1 Copyright",
+          "start_page": 150,
+          "end_page": 150
+        },
+        {
+          "section_number": "3.8.2.2",
+          "title": "3.8.2.2 Patents",
+          "start_page": 150,
+          "end_page": 151
+        },
+        {
+          "section_number": "3.8.2.3",
+          "title": "3.8.2.3 Trademarks",
+          "start_page": 152,
+          "end_page": 152
+        },
+        {
+          "section_number": "3.8.2.4",
+          "title": "3.8.2.4 Trade secrets",
+          "start_page": 152,
+          "end_page": 152
+        },
+        {
+          "section_number": "3.8.3",
+          "title": "3.8.3 Enforcement \u2013 remedies",
+          "start_page": 153,
+          "end_page": 153
+        },
+        {
+          "section_number": "3.8.3.1",
+          "title": "3.8.3.1 Criminal liability",
+          "start_page": 153,
+          "end_page": 153
+        },
+        {
+          "section_number": "3.8.3.2",
+          "title": "3.8.3.2 Civil liability",
+          "start_page": 154,
+          "end_page": 154
+        },
+        {
+          "section_number": "3.8.4",
+          "title": "3.8.4 Reverse engineering",
+          "start_page": 154,
+          "end_page": 154
+        },
+        {
+          "section_number": "3.8.4.1",
+          "title": "3.8.4.1 Circumventing copyright technological protection measures",
+          "start_page": 155,
+          "end_page": 155
+        },
+        {
+          "section_number": "3.8.4.2",
+          "title": "3.8.4.2 Testing a proprietary cryptographic algorithm",
+          "start_page": 155,
+          "end_page": 155
+        },
+        {
+          "section_number": "3.8.5",
+          "title": "3.8.5 International treatment and conflict of law",
+          "start_page": 155,
+          "end_page": 155
+        },
+        {
+          "section_number": "3.9",
+          "title": "3.9 Internet intermediaries - shields from liability and take-down procedures",
+          "start_page": 156,
+          "end_page": 156
+        },
+        {
+          "section_number": "3.10",
+          "title": "3.10 Dematerialisation of documents and electronic trust services",
+          "start_page": 157,
+          "end_page": 160
+        },
+        {
+          "section_number": "3.10.1",
+          "title": "3.10.1 Admission into evidence of electronic documents",
+          "start_page": 157,
+          "end_page": 157
+        },
+        {
+          "section_number": "3.10.2",
+          "title": "3.10.2 Requirements of form and the threat of unenforceability",
+          "start_page": 157,
+          "end_page": 158
+        },
+        {
+          "section_number": "3.10.3",
+          "title": "3.10.3 Electronic signatures and identity trust services",
+          "start_page": 159,
+          "end_page": 160
+        },
+        {
+          "section_number": "3.10.4",
+          "title": "3.10.4 Conflict of law \u2013 electronic signatures and trust services",
+          "start_page": 161,
+          "end_page": 161
+        },
+        {
+          "section_number": "3.11",
+          "title": "3.11 Other regulatory matters",
+          "start_page": 161,
+          "end_page": 163
+        },
+        {
+          "section_number": "3.11.1",
+          "title": "3.11.1 Industry-specific regulations and NIS Directive",
+          "start_page": 162,
+          "end_page": 162
+        },
+        {
+          "section_number": "3.11.2",
+          "title": "3.11.2 Encouraging increased cyber security for products and services",
+          "start_page": 162,
+          "end_page": 162
+        },
+        {
+          "section_number": "3.11.3",
+          "title": "3.11.3 Restrictions on exporting security technologies",
+          "start_page": 163,
+          "end_page": 163
+        },
+        {
+          "section_number": "3.11.4",
+          "title": "3.11.4 Matters classified as secret by a state",
+          "start_page": 163,
+          "end_page": 163
+        },
+        {
+          "section_number": "3.12",
+          "title": "3.12 Public international law",
+          "start_page": 164,
+          "end_page": 167
+        },
+        {
+          "section_number": "3.12.1",
+          "title": "3.12.1 Attributing action to a state under international law",
+          "start_page": 164,
+          "end_page": 164
+        },
+        {
+          "section_number": "3.12.2",
+          "title": "3.12.2 State cyber operations in general",
+          "start_page": 165,
+          "end_page": 165
+        },
+        {
+          "section_number": "3.12.3",
+          "title": "3.12.3 Cyber espionage in peacetime",
+          "start_page": 166,
+          "end_page": 166
+        },
+        {
+          "section_number": "3.12.4",
+          "title": "3.12.4 Cross-border criminal investigation",
+          "start_page": 166,
+          "end_page": 166
+        },
+        {
+          "section_number": "3.12.5",
+          "title": "3.12.5 The law of armed conflict",
+          "start_page": 167,
+          "end_page": 167
+        },
+        {
+          "section_number": "3.13",
+          "title": "3.13 Ethics",
+          "start_page": 168,
+          "end_page": 172
+        },
+        {
+          "section_number": "3.13.1",
+          "title": "3.13.1 Obligations owed to a client",
+          "start_page": 168,
+          "end_page": 168
+        },
+        {
+          "section_number": "3.13.2",
+          "title": "3.13.2 Codes of conduct",
+          "start_page": 169,
+          "end_page": 169
+        },
+        {
+          "section_number": "3.13.3",
+          "title": "3.13.3 Vulnerability testing and disclosure",
+          "start_page": 170,
+          "end_page": 172
+        },
+        {
+          "section_number": "3.13.3.1",
+          "title": "3.13.3.1 Testing for vulnerabilities",
+          "start_page": 171,
+          "end_page": 171
+        },
+        {
+          "section_number": "3.13.3.2",
+          "title": "3.13.3.2 Disclosure of vulnerabilities",
+          "start_page": 171,
+          "end_page": 171
+        },
+        {
+          "section_number": "3.13.3.3",
+          "title": "3.13.3.3 Facilitating and acting on vulnerability disclosures",
+          "start_page": 172,
+          "end_page": 172
+        },
+        {
+          "section_number": "3.14",
+          "title": "3.14 Conclusion: Legal Risk Management",
+          "start_page": 173,
+          "end_page": 190
+        }
+      ]
+    },
+    {
+      "ka_code": "A3",
+      "official_title": "Human Factors",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "start_page": 191,
+      "end_page": 214,
+      "sections": [
+        {
+          "section_number": "4.1",
+          "title": "4.1 Introduction: Understanding human behaviour in security",
+          "start_page": 192,
+          "end_page": 193
+        },
+        {
+          "section_number": "4.2",
+          "title": "4.2 Usable security \u2013 the basics",
+          "start_page": 194,
+          "end_page": 202
+        },
+        {
+          "section_number": "4.2.1",
+          "title": "4.2.1 Fitting the task to the human",
+          "start_page": 195,
+          "end_page": 202
+        },
+        {
+          "section_number": "4.2.1.1",
+          "title": "4.2.1.1 General human capabilities and limitations",
+          "start_page": 195,
+          "end_page": 197
+        },
+        {
+          "section_number": "4.2.1.2",
+          "title": "4.2.1.2 Goals and tasks",
+          "start_page": 198,
+          "end_page": 200
+        },
+        {
+          "section_number": "4.2.1.3",
+          "title": "4.2.1.3 Interaction Context",
+          "start_page": 201,
+          "end_page": 201
+        },
+        {
+          "section_number": "4.2.1.4",
+          "title": "4.2.1.4 Capabilities and limitations of the device",
+          "start_page": 202,
+          "end_page": 202
+        },
+        {
+          "section_number": "4.3",
+          "title": "4.3 Human Error",
+          "start_page": 203,
+          "end_page": 205
+        },
+        {
+          "section_number": "4.4",
+          "title": "4.4 Cyber security awareness and education",
+          "start_page": 206,
+          "end_page": 209
+        },
+        {
+          "section_number": "4.4.1",
+          "title": "4.4.1 New approaches to support security awareness and behaviour change",
+          "start_page": 207,
+          "end_page": 208
+        },
+        {
+          "section_number": "4.4.2",
+          "title": "4.4.2 Mental models of cyber risks and defences",
+          "start_page": 209,
+          "end_page": 209
+        },
+        {
+          "section_number": "4.5",
+          "title": "4.5 Positive Security",
+          "start_page": 210,
+          "end_page": 210
+        },
+        {
+          "section_number": "4.6",
+          "title": "4.6 Stakeholder Engagement",
+          "start_page": 210,
+          "end_page": 212
+        },
+        {
+          "section_number": "4.6.1",
+          "title": "4.6.1 Employees",
+          "start_page": 211,
+          "end_page": 211
+        },
+        {
+          "section_number": "4.6.2",
+          "title": "4.6.2 Software developers and usable security",
+          "start_page": 212,
+          "end_page": 212
+        },
+        {
+          "section_number": "4.7",
+          "title": "4.7 Conclusion",
+          "start_page": 213,
+          "end_page": 214
+        }
+      ]
+    },
+    {
+      "ka_code": "A4",
+      "official_title": "Privacy & Online Rights",
+      "category": "Human, Organisational & Regulatory Aspects",
+      "start_page": 215,
+      "end_page": 241,
+      "sections": [
+        {
+          "section_number": "5.1",
+          "title": "5.1 Privacy as Confidentiality",
+          "start_page": 218,
+          "end_page": 230
+        },
+        {
+          "section_number": "5.1.1",
+          "title": "5.1.1 Data Confidentiality",
+          "start_page": 218,
+          "end_page": 226
+        },
+        {
+          "section_number": "5.1.1.1",
+          "title": "5.1.1.1 Cryptography-based access control",
+          "start_page": 218,
+          "end_page": 221
+        },
+        {
+          "section_number": "5.1.1.2",
+          "title": "5.1.1.2 Obfuscation-based inference control",
+          "start_page": 222,
+          "end_page": 226
+        },
+        {
+          "section_number": "5.1.2",
+          "title": "5.1.2 Metadata Confidentiality",
+          "start_page": 227,
+          "end_page": 230
+        },
+        {
+          "section_number": "5.2",
+          "title": "5.2 Privacy as Control",
+          "start_page": 231,
+          "end_page": 232
+        },
+        {
+          "section_number": "5.2.1",
+          "title": "5.2.1 Support for privacy settings configuration",
+          "start_page": 231,
+          "end_page": 231
+        },
+        {
+          "section_number": "5.2.2",
+          "title": "5.2.2 Support for privacy policy negotiation",
+          "start_page": 232,
+          "end_page": 232
+        },
+        {
+          "section_number": "5.2.3",
+          "title": "5.2.3 Support for privacy policy interpretability",
+          "start_page": 233,
+          "end_page": 233
+        },
+        {
+          "section_number": "5.3",
+          "title": "5.3 Privacy as Transparency",
+          "start_page": 233,
+          "end_page": 233
+        },
+        {
+          "section_number": "5.3.1",
+          "title": "5.3.1 Feedback-based transparency",
+          "start_page": 233,
+          "end_page": 233
+        },
+        {
+          "section_number": "5.3.2",
+          "title": "5.3.2 Audit-based transparency",
+          "start_page": 234,
+          "end_page": 234
+        },
+        {
+          "section_number": "5.4",
+          "title": "5.4 Privacy Technologies and Democratic Values",
+          "start_page": 234,
+          "end_page": 238
+        },
+        {
+          "section_number": "5.4.1",
+          "title": "5.4.1 Privacy technologies as support for democratic political systems",
+          "start_page": 235,
+          "end_page": 236
+        },
+        {
+          "section_number": "5.4.2",
+          "title": "5.4.2 Censorship resistance and freedom of speech",
+          "start_page": 237,
+          "end_page": 238
+        },
+        {
+          "section_number": "5.5",
+          "title": "5.5 Privacy Engineering",
+          "start_page": 239,
+          "end_page": 240
+        },
+        {
+          "section_number": "5.6",
+          "title": "5.6 Conclusions",
+          "start_page": 241,
+          "end_page": 241
+        }
+      ]
+    },
+    {
+      "ka_code": "B5",
+      "official_title": "Malware & Attack Technologies",
+      "category": "Attacks & Defences",
+      "start_page": 245,
+      "end_page": 266,
+      "sections": [
+        {
+          "section_number": "6.1",
+          "title": "6.1 A taxonomy of Malware",
+          "start_page": 246,
+          "end_page": 248
+        },
+        {
+          "section_number": "6.1.1",
+          "title": "6.1.1 Potentially unwanted programs (PUPs)",
+          "start_page": 249,
+          "end_page": 249
+        },
+        {
+          "section_number": "6.2",
+          "title": "6.2 Malicious Activities by Malware",
+          "start_page": 249,
+          "end_page": 250
+        },
+        {
+          "section_number": "6.2.1",
+          "title": "6.2.1 The Underground Eco-System",
+          "start_page": 251,
+          "end_page": 251
+        },
+        {
+          "section_number": "6.3",
+          "title": "6.3 Malware Analysis",
+          "start_page": 251,
+          "end_page": 257
+        },
+        {
+          "section_number": "6.3.1",
+          "title": "6.3.1 Analysis Techniques",
+          "start_page": 252,
+          "end_page": 253
+        },
+        {
+          "section_number": "6.3.1.1",
+          "title": "6.3.1.1 Static Analysis",
+          "start_page": 252,
+          "end_page": 252
+        },
+        {
+          "section_number": "6.3.1.2",
+          "title": "6.3.1.2 Dynamic analysis",
+          "start_page": 252,
+          "end_page": 252
+        },
+        {
+          "section_number": "6.3.1.3",
+          "title": "6.3.1.3 Fuzzing",
+          "start_page": 253,
+          "end_page": 253
+        },
+        {
+          "section_number": "6.3.1.4",
+          "title": "6.3.1.4 Symbolic Execution",
+          "start_page": 253,
+          "end_page": 253
+        },
+        {
+          "section_number": "6.3.1.5",
+          "title": "6.3.1.5 Concolic Execution",
+          "start_page": 253,
+          "end_page": 253
+        },
+        {
+          "section_number": "6.3.2",
+          "title": "6.3.2 Analysis Environments",
+          "start_page": 254,
+          "end_page": 254
+        },
+        {
+          "section_number": "6.3.2.1",
+          "title": "6.3.2.1 Safety and Live-Environment Requirements",
+          "start_page": 255,
+          "end_page": 255
+        },
+        {
+          "section_number": "6.3.2.2",
+          "title": "6.3.2.2 Virtualised Network Environments",
+          "start_page": 255,
+          "end_page": 255
+        },
+        {
+          "section_number": "6.3.3",
+          "title": "6.3.3 Anti-Analysis and Evasion Techniques",
+          "start_page": 255,
+          "end_page": 257
+        },
+        {
+          "section_number": "6.3.3.1",
+          "title": "6.3.3.1 Evading the Analysis Methods",
+          "start_page": 256,
+          "end_page": 256
+        },
+        {
+          "section_number": "6.3.3.2",
+          "title": "6.3.3.2 Identifying the Analysis Environments",
+          "start_page": 257,
+          "end_page": 257
+        },
+        {
+          "section_number": "6.4",
+          "title": "6.4 Malware Detection",
+          "start_page": 258,
+          "end_page": 262
+        },
+        {
+          "section_number": "6.4.1",
+          "title": "6.4.1 Identifying the Presence of Malware",
+          "start_page": 258,
+          "end_page": 258
+        },
+        {
+          "section_number": "6.4.1.1",
+          "title": "6.4.1.1 Finding Malware in a Haystack",
+          "start_page": 258,
+          "end_page": 258
+        },
+        {
+          "section_number": "6.4.2",
+          "title": "6.4.2 Detection of Malware Attacks",
+          "start_page": 259,
+          "end_page": 262
+        },
+        {
+          "section_number": "6.4.2.1",
+          "title": "6.4.2.1 Host-based and Network-Based Monitoring",
+          "start_page": 259,
+          "end_page": 259
+        },
+        {
+          "section_number": "6.4.2.2",
+          "title": "6.4.2.2 Machine Learning-Based Security Analytics",
+          "start_page": 260,
+          "end_page": 260
+        },
+        {
+          "section_number": "6.4.2.3",
+          "title": "6.4.2.3 Evasion, Countermeasures, and Limitations",
+          "start_page": 261,
+          "end_page": 262
+        },
+        {
+          "section_number": "6.5",
+          "title": "6.5 Malware Response",
+          "start_page": 263,
+          "end_page": 266
+        },
+        {
+          "section_number": "6.5.1",
+          "title": "6.5.1 Disruption of Malware Operations",
+          "start_page": 263,
+          "end_page": 263
+        },
+        {
+          "section_number": "6.5.1.1",
+          "title": "6.5.1.1 Evasion and Countermeasures",
+          "start_page": 263,
+          "end_page": 263
+        },
+        {
+          "section_number": "6.5.2",
+          "title": "6.5.2 Attribution",
+          "start_page": 264,
+          "end_page": 266
+        },
+        {
+          "section_number": "6.5.2.1",
+          "title": "6.5.2.1 Evasion and Countermeasures",
+          "start_page": 265,
+          "end_page": 266
+        }
+      ]
+    },
+    {
+      "ka_code": "B6",
+      "official_title": "Adversarial Behaviours",
+      "category": "Attacks & Defences",
+      "start_page": 267,
+      "end_page": 294,
+      "sections": [
+        {
+          "section_number": "7.1",
+          "title": "7.1 A Characterisation of Adversaries",
+          "start_page": 268,
+          "end_page": 278
+        },
+        {
+          "section_number": "7.2",
+          "title": "7.2 The Elements of a Malicious Operation",
+          "start_page": 279,
+          "end_page": 285
+        },
+        {
+          "section_number": "7.3",
+          "title": "7.3 Models to Understand Malicious Operations",
+          "start_page": 286,
+          "end_page": 294
+        }
+      ]
+    },
+    {
+      "ka_code": "B7",
+      "official_title": "Security Operations & Incident Management",
+      "category": "Attacks & Defences",
+      "start_page": 295,
+      "end_page": 332,
+      "sections": [
+        {
+          "section_number": "8.1",
+          "title": "8.1 Fundamental concepts",
+          "start_page": 297,
+          "end_page": 299
+        },
+        {
+          "section_number": "8.1.1",
+          "title": "8.1.1 Workflows and vocabulary",
+          "start_page": 297,
+          "end_page": 297
+        },
+        {
+          "section_number": "8.1.2",
+          "title": "8.1.2 Architectural principles",
+          "start_page": 298,
+          "end_page": 299
+        },
+        {
+          "section_number": "8.2",
+          "title": "8.2 Monitor: data sources",
+          "start_page": 300,
+          "end_page": 306
+        },
+        {
+          "section_number": "8.2.1",
+          "title": "8.2.1 Network traffic",
+          "start_page": 301,
+          "end_page": 301
+        },
+        {
+          "section_number": "8.2.2",
+          "title": "8.2.2 Network aggregates: Netflow",
+          "start_page": 302,
+          "end_page": 302
+        },
+        {
+          "section_number": "8.2.3",
+          "title": "8.2.3 Network infrastructure information",
+          "start_page": 303,
+          "end_page": 303
+        },
+        {
+          "section_number": "8.2.3.1",
+          "title": "8.2.3.1 Naming",
+          "start_page": 303,
+          "end_page": 303
+        },
+        {
+          "section_number": "8.2.3.2",
+          "title": "8.2.3.2 Routing",
+          "start_page": 304,
+          "end_page": 304
+        },
+        {
+          "section_number": "8.2.4",
+          "title": "8.2.4 Application logs: web server logs and files",
+          "start_page": 304,
+          "end_page": 304
+        },
+        {
+          "section_number": "8.2.4.1",
+          "title": "8.2.4.1 Web server logs",
+          "start_page": 304,
+          "end_page": 304
+        },
+        {
+          "section_number": "8.2.4.2",
+          "title": "8.2.4.2 Files and documents",
+          "start_page": 305,
+          "end_page": 305
+        },
+        {
+          "section_number": "8.2.5",
+          "title": "8.2.5 System and kernel logs",
+          "start_page": 305,
+          "end_page": 305
+        },
+        {
+          "section_number": "8.2.6",
+          "title": "8.2.6 Syslog",
+          "start_page": 306,
+          "end_page": 306
+        },
+        {
+          "section_number": "8.3",
+          "title": "8.3 Analyse: analysis methods",
+          "start_page": 307,
+          "end_page": 313
+        },
+        {
+          "section_number": "8.3.1",
+          "title": "8.3.1 Misuse detection",
+          "start_page": 307,
+          "end_page": 308
+        },
+        {
+          "section_number": "8.3.2",
+          "title": "8.3.2 Anomaly detection",
+          "start_page": 309,
+          "end_page": 310
+        },
+        {
+          "section_number": "8.3.2.1",
+          "title": "8.3.2.1 Models",
+          "start_page": 309,
+          "end_page": 309
+        },
+        {
+          "section_number": "8.3.2.2",
+          "title": "8.3.2.2 Specification versus learning",
+          "start_page": 310,
+          "end_page": 310
+        },
+        {
+          "section_number": "8.3.2.3",
+          "title": "8.3.2.3 Adherence to use cases",
+          "start_page": 311,
+          "end_page": 311
+        },
+        {
+          "section_number": "8.3.3",
+          "title": "8.3.3 Blended misuse and anomaly detection",
+          "start_page": 311,
+          "end_page": 311
+        },
+        {
+          "section_number": "8.3.4",
+          "title": "8.3.4 Machine learning",
+          "start_page": 311,
+          "end_page": 311
+        },
+        {
+          "section_number": "8.3.5",
+          "title": "8.3.5 Testing and validating intrusion detection systems",
+          "start_page": 312,
+          "end_page": 313
+        },
+        {
+          "section_number": "8.3.6",
+          "title": "8.3.6 The base-rate fallacy",
+          "start_page": 314,
+          "end_page": 314
+        },
+        {
+          "section_number": "8.3.7",
+          "title": "8.3.7 Contribution of SIEM to analysis and detection",
+          "start_page": 314,
+          "end_page": 314
+        },
+        {
+          "section_number": "8.4",
+          "title": "8.4 Plan: security information and event management",
+          "start_page": 314,
+          "end_page": 318
+        },
+        {
+          "section_number": "8.4.1",
+          "title": "8.4.1 Data collection",
+          "start_page": 315,
+          "end_page": 316
+        },
+        {
+          "section_number": "8.4.2",
+          "title": "8.4.2 Alert correlation",
+          "start_page": 317,
+          "end_page": 317
+        },
+        {
+          "section_number": "8.4.3",
+          "title": "8.4.3 Security operations and benchmarking",
+          "start_page": 318,
+          "end_page": 318
+        },
+        {
+          "section_number": "8.5",
+          "title": "8.5 Execute: Mitigation and countermeasures",
+          "start_page": 319,
+          "end_page": 322
+        },
+        {
+          "section_number": "8.5.1",
+          "title": "8.5.1 Intrusion prevention systems",
+          "start_page": 319,
+          "end_page": 319
+        },
+        {
+          "section_number": "8.5.2",
+          "title": "8.5.2 Denial-of-service",
+          "start_page": 320,
+          "end_page": 320
+        },
+        {
+          "section_number": "8.5.3",
+          "title": "8.5.3 SIEM platforms and countermeasures",
+          "start_page": 321,
+          "end_page": 321
+        },
+        {
+          "section_number": "8.5.4",
+          "title": "8.5.4 SOAR: Impact and risk assessment",
+          "start_page": 321,
+          "end_page": 321
+        },
+        {
+          "section_number": "8.5.5",
+          "title": "8.5.5 Site reliability engineering",
+          "start_page": 322,
+          "end_page": 322
+        },
+        {
+          "section_number": "8.6",
+          "title": "8.6 Knowledge: Intelligence and analytics",
+          "start_page": 323,
+          "end_page": 325
+        },
+        {
+          "section_number": "8.6.1",
+          "title": "8.6.1 Cybersecurity knowledge managment",
+          "start_page": 323,
+          "end_page": 323
+        },
+        {
+          "section_number": "8.6.2",
+          "title": "8.6.2 Honeypots and honeynets",
+          "start_page": 324,
+          "end_page": 324
+        },
+        {
+          "section_number": "8.6.3",
+          "title": "8.6.3 Cyber-threat intelligence",
+          "start_page": 325,
+          "end_page": 325
+        },
+        {
+          "section_number": "8.6.4",
+          "title": "8.6.4 Situational awareness",
+          "start_page": 326,
+          "end_page": 326
+        },
+        {
+          "section_number": "8.7",
+          "title": "8.7 Human factors: Incident management",
+          "start_page": 326,
+          "end_page": 329
+        },
+        {
+          "section_number": "8.7.1",
+          "title": "8.7.1 Prepare: Incident management planning",
+          "start_page": 327,
+          "end_page": 328
+        },
+        {
+          "section_number": "8.7.2",
+          "title": "8.7.2 Handle: Actual incident response",
+          "start_page": 329,
+          "end_page": 329
+        },
+        {
+          "section_number": "8.7.3",
+          "title": "8.7.3 Follow-up: post-incident activities",
+          "start_page": 329,
+          "end_page": 329
+        },
+        {
+          "section_number": "8.8",
+          "title": "8.8 Conclusion",
+          "start_page": 330,
+          "end_page": 332
+        }
+      ]
+    },
+    {
+      "ka_code": "B8",
+      "official_title": "Forensics",
+      "category": "Attacks & Defences",
+      "start_page": 333,
+      "end_page": 361,
+      "sections": [
+        {
+          "section_number": "9.1",
+          "title": "9.1 Definitions and Conceptual Models",
+          "start_page": 334,
+          "end_page": 343
+        },
+        {
+          "section_number": "9.1.1",
+          "title": "9.1.1 Legal Concerns and the Daubert Standard",
+          "start_page": 335,
+          "end_page": 335
+        },
+        {
+          "section_number": "9.1.2",
+          "title": "9.1.2 Definitions",
+          "start_page": 336,
+          "end_page": 337
+        },
+        {
+          "section_number": "9.1.3",
+          "title": "9.1.3 Conceptual Models",
+          "start_page": 338,
+          "end_page": 343
+        },
+        {
+          "section_number": "9.1.3.1",
+          "title": "9.1.3.1 Cognitive Task Model",
+          "start_page": 338,
+          "end_page": 339
+        },
+        {
+          "section_number": "9.1.3.2",
+          "title": "9.1.3.2 Bottom-Up Processes",
+          "start_page": 340,
+          "end_page": 340
+        },
+        {
+          "section_number": "9.1.3.3",
+          "title": "9.1.3.3 Top-Down Processes",
+          "start_page": 341,
+          "end_page": 341
+        },
+        {
+          "section_number": "9.1.3.4",
+          "title": "9.1.3.4 The Foraging Loop",
+          "start_page": 341,
+          "end_page": 341
+        },
+        {
+          "section_number": "9.1.3.5",
+          "title": "9.1.3.5 The Sense-Making Loop",
+          "start_page": 342,
+          "end_page": 342
+        },
+        {
+          "section_number": "9.1.3.6",
+          "title": "9.1.3.6 Data Extraction vs. Analysis vs. Legal Interpretation",
+          "start_page": 342,
+          "end_page": 342
+        },
+        {
+          "section_number": "9.1.3.7",
+          "title": "9.1.3.7 Forensic Process",
+          "start_page": 343,
+          "end_page": 343
+        },
+        {
+          "section_number": "9.2",
+          "title": "9.2 Operating System Analysis",
+          "start_page": 344,
+          "end_page": 351
+        },
+        {
+          "section_number": "9.2.1",
+          "title": "9.2.1 Storage Forensics",
+          "start_page": 345,
+          "end_page": 345
+        },
+        {
+          "section_number": "9.2.1.1",
+          "title": "9.2.1.1 Data Abstraction Layers",
+          "start_page": 345,
+          "end_page": 345
+        },
+        {
+          "section_number": "9.2.2",
+          "title": "9.2.2 Data Acquisition",
+          "start_page": 346,
+          "end_page": 347
+        },
+        {
+          "section_number": "9.2.3",
+          "title": "9.2.3 Filesystem Analysis",
+          "start_page": 348,
+          "end_page": 348
+        },
+        {
+          "section_number": "9.2.4",
+          "title": "9.2.4 Block Device Analysis",
+          "start_page": 349,
+          "end_page": 349
+        },
+        {
+          "section_number": "9.2.5",
+          "title": "9.2.5 Data Recovery & File Content Carving",
+          "start_page": 350,
+          "end_page": 351
+        },
+        {
+          "section_number": "9.3",
+          "title": "9.3 Main Memory Forensics",
+          "start_page": 352,
+          "end_page": 352
+        },
+        {
+          "section_number": "9.4",
+          "title": "9.4 Application Forensics",
+          "start_page": 353,
+          "end_page": 354
+        },
+        {
+          "section_number": "9.4.1",
+          "title": "9.4.1 Case Study: the Web Browser",
+          "start_page": 354,
+          "end_page": 354
+        },
+        {
+          "section_number": "9.5",
+          "title": "9.5 Cloud Forensics",
+          "start_page": 355,
+          "end_page": 357
+        },
+        {
+          "section_number": "9.5.1",
+          "title": "9.5.1 Cloud Basics",
+          "start_page": 355,
+          "end_page": 355
+        },
+        {
+          "section_number": "9.5.2",
+          "title": "9.5.2 Forensic Challenges",
+          "start_page": 356,
+          "end_page": 356
+        },
+        {
+          "section_number": "9.5.3",
+          "title": "9.5.3 SaaS Forensics",
+          "start_page": 357,
+          "end_page": 357
+        },
+        {
+          "section_number": "9.6",
+          "title": "9.6 Artifact Analysis",
+          "start_page": 358,
+          "end_page": 361
+        },
+        {
+          "section_number": "9.6.1",
+          "title": "9.6.1 Finding a Known Data Object: Cryptographic Hashing",
+          "start_page": 358,
+          "end_page": 358
+        },
+        {
+          "section_number": "9.6.2",
+          "title": "9.6.2 Block-Level Analysis",
+          "start_page": 359,
+          "end_page": 359
+        },
+        {
+          "section_number": "9.6.3",
+          "title": "9.6.3 approximate matching",
+          "start_page": 360,
+          "end_page": 360
+        },
+        {
+          "section_number": "9.6.4",
+          "title": "9.6.4 Cloud-Native Artifacts",
+          "start_page": 361,
+          "end_page": 361
+        },
+        {
+          "section_number": "9.7",
+          "title": "9.7 Conclusion",
+          "start_page": 362,
+          "end_page": 362
+        }
+      ]
+    },
+    {
+      "ka_code": "C9",
+      "official_title": "Cryptography",
+      "category": "Systems Security",
+      "start_page": 365,
+      "end_page": 400,
+      "sections": [
+        {
+          "section_number": "10.1",
+          "title": "10.1 Mathematics",
+          "start_page": 367,
+          "end_page": 367
+        },
+        {
+          "section_number": "10.2",
+          "title": "10.2 Cryptographic Security Models",
+          "start_page": 367,
+          "end_page": 372
+        },
+        {
+          "section_number": "10.2.1",
+          "title": "10.2.1 Syntax of Basic Schemes",
+          "start_page": 368,
+          "end_page": 368
+        },
+        {
+          "section_number": "10.2.2",
+          "title": "10.2.2 Basic Security Definitions",
+          "start_page": 369,
+          "end_page": 370
+        },
+        {
+          "section_number": "10.2.3",
+          "title": "10.2.3 Hard Problems",
+          "start_page": 371,
+          "end_page": 371
+        },
+        {
+          "section_number": "10.2.4",
+          "title": "10.2.4 Setup Assumptions",
+          "start_page": 372,
+          "end_page": 372
+        },
+        {
+          "section_number": "10.2.5",
+          "title": "10.2.5 Simulation and UC Security",
+          "start_page": 372,
+          "end_page": 372
+        },
+        {
+          "section_number": "10.3",
+          "title": "10.3 Information-theoretically Secure Constructions",
+          "start_page": 373,
+          "end_page": 373
+        },
+        {
+          "section_number": "10.3.1",
+          "title": "10.3.1 One-Time Pad",
+          "start_page": 373,
+          "end_page": 373
+        },
+        {
+          "section_number": "10.3.2",
+          "title": "10.3.2 Secret Sharing",
+          "start_page": 373,
+          "end_page": 373
+        },
+        {
+          "section_number": "10.4",
+          "title": "10.4 Symmetric Primitives",
+          "start_page": 374,
+          "end_page": 377
+        },
+        {
+          "section_number": "10.4.1",
+          "title": "10.4.1 Block Ciphers",
+          "start_page": 375,
+          "end_page": 375
+        },
+        {
+          "section_number": "10.4.2",
+          "title": "10.4.2 Stream Ciphers",
+          "start_page": 376,
+          "end_page": 376
+        },
+        {
+          "section_number": "10.4.3",
+          "title": "10.4.3 Hash Functions",
+          "start_page": 376,
+          "end_page": 377
+        },
+        {
+          "section_number": "10.4.3.1",
+          "title": "10.4.3.1 Merkle-Damg\u00e5rd Construction",
+          "start_page": 376,
+          "end_page": 376
+        },
+        {
+          "section_number": "10.4.3.2",
+          "title": "10.4.3.2 Sponge Constructions",
+          "start_page": 377,
+          "end_page": 377
+        },
+        {
+          "section_number": "10.4.3.3",
+          "title": "10.4.3.3 Random Oracle Model",
+          "start_page": 377,
+          "end_page": 377
+        },
+        {
+          "section_number": "10.5",
+          "title": "10.5 Symmetric Encryption and Authentication",
+          "start_page": 378,
+          "end_page": 381
+        },
+        {
+          "section_number": "10.5.1",
+          "title": "10.5.1 Modes of Operation",
+          "start_page": 378,
+          "end_page": 378
+        },
+        {
+          "section_number": "10.5.2",
+          "title": "10.5.2 Message Authentication Codes",
+          "start_page": 379,
+          "end_page": 380
+        },
+        {
+          "section_number": "10.5.3",
+          "title": "10.5.3 Key Derivation and Extendable Output Functions",
+          "start_page": 381,
+          "end_page": 381
+        },
+        {
+          "section_number": "10.5.4",
+          "title": "10.5.4 Merkle-Trees and Blockchains",
+          "start_page": 381,
+          "end_page": 381
+        },
+        {
+          "section_number": "10.6",
+          "title": "10.6 Public Key Encryption",
+          "start_page": 382,
+          "end_page": 383
+        },
+        {
+          "section_number": "10.6.1",
+          "title": "10.6.1 KEM-DEM Philosophy",
+          "start_page": 382,
+          "end_page": 382
+        },
+        {
+          "section_number": "10.6.2",
+          "title": "10.6.2 Constructions based on RSA",
+          "start_page": 383,
+          "end_page": 383
+        },
+        {
+          "section_number": "10.6.3",
+          "title": "10.6.3 Constructions based on Elliptic Curves",
+          "start_page": 384,
+          "end_page": 384
+        },
+        {
+          "section_number": "10.6.4",
+          "title": "10.6.4 Lattice-based Constructions",
+          "start_page": 384,
+          "end_page": 384
+        },
+        {
+          "section_number": "10.7",
+          "title": "10.7 Public Key Signatures",
+          "start_page": 384,
+          "end_page": 386
+        },
+        {
+          "section_number": "10.7.1",
+          "title": "10.7.1 RSA-PSS",
+          "start_page": 385,
+          "end_page": 385
+        },
+        {
+          "section_number": "10.7.2",
+          "title": "10.7.2 DSA, EC-DSA and Schnorr Signatures",
+          "start_page": 386,
+          "end_page": 386
+        },
+        {
+          "section_number": "10.8",
+          "title": "10.8 Standard Protocols",
+          "start_page": 387,
+          "end_page": 390
+        },
+        {
+          "section_number": "10.8.1",
+          "title": "10.8.1 Authentication Protocols",
+          "start_page": 387,
+          "end_page": 387
+        },
+        {
+          "section_number": "10.8.1.1",
+          "title": "10.8.1.1 Encryption-Based Protocols",
+          "start_page": 387,
+          "end_page": 387
+        },
+        {
+          "section_number": "10.8.1.2",
+          "title": "10.8.1.2 Message Authentication-Based Protocols",
+          "start_page": 388,
+          "end_page": 388
+        },
+        {
+          "section_number": "10.8.1.3",
+          "title": "10.8.1.3 Zero-Knowledge-Based",
+          "start_page": 388,
+          "end_page": 388
+        },
+        {
+          "section_number": "10.8.2",
+          "title": "10.8.2 Key Agreement Protocols",
+          "start_page": 388,
+          "end_page": 390
+        },
+        {
+          "section_number": "10.8.2.1",
+          "title": "10.8.2.1 Key Transport",
+          "start_page": 389,
+          "end_page": 389
+        },
+        {
+          "section_number": "10.8.2.2",
+          "title": "10.8.2.2 Diffie\u2013Hellman Key Agreement",
+          "start_page": 390,
+          "end_page": 390
+        },
+        {
+          "section_number": "10.8.2.3",
+          "title": "10.8.2.3 Station-to-Station Protocol",
+          "start_page": 390,
+          "end_page": 390
+        },
+        {
+          "section_number": "10.9",
+          "title": "10.9 Advanced Protocols",
+          "start_page": 391,
+          "end_page": 394
+        },
+        {
+          "section_number": "10.9.1",
+          "title": "10.9.1 Oblivious Transfer",
+          "start_page": 391,
+          "end_page": 391
+        },
+        {
+          "section_number": "10.9.2",
+          "title": "10.9.2 Private Information Retrieval and ORAM",
+          "start_page": 392,
+          "end_page": 392
+        },
+        {
+          "section_number": "10.9.3",
+          "title": "10.9.3 Zero-Knowledge",
+          "start_page": 392,
+          "end_page": 393
+        },
+        {
+          "section_number": "10.9.3.1",
+          "title": "10.9.3.1 -Protocols",
+          "start_page": 394,
+          "end_page": 394
+        },
+        {
+          "section_number": "10.9.4",
+          "title": "10.9.4 Secure Multi-Party Computation",
+          "start_page": 394,
+          "end_page": 394
+        },
+        {
+          "section_number": "10.10",
+          "title": "10.10 Public Key Encryption/Signatures With Special Properties",
+          "start_page": 395,
+          "end_page": 397
+        },
+        {
+          "section_number": "10.10.1",
+          "title": "10.10.1 Group Signatures",
+          "start_page": 396,
+          "end_page": 396
+        },
+        {
+          "section_number": "10.10.2",
+          "title": "10.10.2 Ring Signatures",
+          "start_page": 396,
+          "end_page": 396
+        },
+        {
+          "section_number": "10.10.3",
+          "title": "10.10.3 Blind Signatures",
+          "start_page": 396,
+          "end_page": 396
+        },
+        {
+          "section_number": "10.10.4",
+          "title": "10.10.4 Identity-Based Encryption",
+          "start_page": 397,
+          "end_page": 397
+        },
+        {
+          "section_number": "10.10.5",
+          "title": "10.10.5 Linearly Homomorphic Encryption",
+          "start_page": 397,
+          "end_page": 397
+        },
+        {
+          "section_number": "10.10.6",
+          "title": "10.10.6 Fully Homomorphic Encryption",
+          "start_page": 397,
+          "end_page": 397
+        },
+        {
+          "section_number": "10.11",
+          "title": "10.11 Implementation Aspects",
+          "start_page": 398,
+          "end_page": 400
+        }
+      ]
+    },
+    {
+      "ka_code": "C10",
+      "official_title": "Operating Systems & Virtualisation Security",
+      "category": "Systems Security",
+      "start_page": 401,
+      "end_page": 436,
+      "sections": [
+        {
+          "section_number": "11.1",
+          "title": "11.1 Attacker model",
+          "start_page": 403,
+          "end_page": 406
+        },
+        {
+          "section_number": "11.2",
+          "title": "11.2 The role of operating systems and their design in security",
+          "start_page": 407,
+          "end_page": 409
+        },
+        {
+          "section_number": "11.3",
+          "title": "11.3 Operating System Security Principles and Models",
+          "start_page": 410,
+          "end_page": 412
+        },
+        {
+          "section_number": "11.3.1",
+          "title": "11.3.1 Security principles in operating systems",
+          "start_page": 411,
+          "end_page": 411
+        },
+        {
+          "section_number": "11.3.2",
+          "title": "11.3.2 Security models in operating systems",
+          "start_page": 412,
+          "end_page": 412
+        },
+        {
+          "section_number": "11.4",
+          "title": "11.4 Primitives for Isolation and Mediation",
+          "start_page": 413,
+          "end_page": 425
+        },
+        {
+          "section_number": "11.4.1",
+          "title": "11.4.1 Authentication and identification",
+          "start_page": 414,
+          "end_page": 414
+        },
+        {
+          "section_number": "11.4.2",
+          "title": "11.4.2 Access control lists",
+          "start_page": 414,
+          "end_page": 415
+        },
+        {
+          "section_number": "11.4.3",
+          "title": "11.4.3 Capabilities",
+          "start_page": 416,
+          "end_page": 417
+        },
+        {
+          "section_number": "11.4.4",
+          "title": "11.4.4 Physical access and secure deletion",
+          "start_page": 418,
+          "end_page": 418
+        },
+        {
+          "section_number": "11.4.5",
+          "title": "11.4.5 Memory protection and address spaces",
+          "start_page": 418,
+          "end_page": 420
+        },
+        {
+          "section_number": "11.4.6",
+          "title": "11.4.6 Modern hardware extensions for memory protection",
+          "start_page": 421,
+          "end_page": 422
+        },
+        {
+          "section_number": "11.4.7",
+          "title": "11.4.7 Protection rings",
+          "start_page": 423,
+          "end_page": 424
+        },
+        {
+          "section_number": "11.4.8",
+          "title": "11.4.8 One ring to rule them all. And another. And another.",
+          "start_page": 425,
+          "end_page": 425
+        },
+        {
+          "section_number": "11.4.9",
+          "title": "11.4.9 Low-end devices and the IoT",
+          "start_page": 425,
+          "end_page": 425
+        },
+        {
+          "section_number": "11.5",
+          "title": "11.5 Operating System Hardening",
+          "start_page": 426,
+          "end_page": 431
+        },
+        {
+          "section_number": "11.5.1",
+          "title": "11.5.1 Information hiding",
+          "start_page": 426,
+          "end_page": 426
+        },
+        {
+          "section_number": "11.5.2",
+          "title": "11.5.2 Control-flow restrictions",
+          "start_page": 427,
+          "end_page": 427
+        },
+        {
+          "section_number": "11.5.3",
+          "title": "11.5.3 Partitioning.",
+          "start_page": 428,
+          "end_page": 429
+        },
+        {
+          "section_number": "11.5.4",
+          "title": "11.5.4 Code and data integrity checks",
+          "start_page": 430,
+          "end_page": 431
+        },
+        {
+          "section_number": "11.5.5",
+          "title": "11.5.5 Anomaly detection",
+          "start_page": 432,
+          "end_page": 432
+        },
+        {
+          "section_number": "11.6",
+          "title": "11.6 Operating Systems, Hypervisors\u2014what about related areas?",
+          "start_page": 432,
+          "end_page": 433
+        },
+        {
+          "section_number": "11.7",
+          "title": "11.7 Embracing Security",
+          "start_page": 434,
+          "end_page": 436
+        }
+      ]
+    },
+    {
+      "ka_code": "C11",
+      "official_title": "Distributed Systems Security",
+      "category": "Systems Security",
+      "start_page": 437,
+      "end_page": 468,
+      "sections": [
+        {
+          "section_number": "12.1",
+          "title": "12.1 Classes of Distributed Systems and Vulnerabilities",
+          "start_page": 439,
+          "end_page": 441
+        },
+        {
+          "section_number": "12.1.1",
+          "title": "12.1.1 Classes of Distributed Systems",
+          "start_page": 439,
+          "end_page": 439
+        },
+        {
+          "section_number": "12.1.2",
+          "title": "12.1.2 Classes of Vulnerabilities & Threats",
+          "start_page": 440,
+          "end_page": 441
+        },
+        {
+          "section_number": "12.1.2.1",
+          "title": "12.1.2.1 Access/Admission Control & ID Management",
+          "start_page": 440,
+          "end_page": 440
+        },
+        {
+          "section_number": "12.1.2.2",
+          "title": "12.1.2.2 Data Transportation",
+          "start_page": 441,
+          "end_page": 441
+        },
+        {
+          "section_number": "12.1.2.3",
+          "title": "12.1.2.3 Resource Management and Coordination Services",
+          "start_page": 441,
+          "end_page": 441
+        },
+        {
+          "section_number": "12.1.2.4",
+          "title": "12.1.2.4 Data Security",
+          "start_page": 442,
+          "end_page": 442
+        },
+        {
+          "section_number": "12.2",
+          "title": "12.2 Distributed Systems: Decentralised P2P Models",
+          "start_page": 442,
+          "end_page": 444
+        },
+        {
+          "section_number": "12.2.1",
+          "title": "12.2.1 Unstructured P2P Protocols",
+          "start_page": 443,
+          "end_page": 443
+        },
+        {
+          "section_number": "12.2.2",
+          "title": "12.2.2 Structured P2P Protocols",
+          "start_page": 444,
+          "end_page": 444
+        },
+        {
+          "section_number": "12.2.3",
+          "title": "12.2.3 Hybrid P2P Protocols",
+          "start_page": 445,
+          "end_page": 445
+        },
+        {
+          "section_number": "12.2.4",
+          "title": "12.2.4 Hierarchical P2P Protocols",
+          "start_page": 445,
+          "end_page": 445
+        },
+        {
+          "section_number": "12.3",
+          "title": "12.3 Distributed Systems: Attacking P2P Systems",
+          "start_page": 445,
+          "end_page": 449
+        },
+        {
+          "section_number": "12.3.1",
+          "title": "12.3.1 Attack Types",
+          "start_page": 446,
+          "end_page": 448
+        },
+        {
+          "section_number": "12.3.1.1",
+          "title": "12.3.1.1 Summary",
+          "start_page": 448,
+          "end_page": 448
+        },
+        {
+          "section_number": "12.3.2",
+          "title": "12.3.2 Attacks and their Mitigation",
+          "start_page": 449,
+          "end_page": 449
+        },
+        {
+          "section_number": "12.4",
+          "title": "12.4 Distributed Systems: Coordinated Resource Clustering",
+          "start_page": 450,
+          "end_page": 456
+        },
+        {
+          "section_number": "12.4.1",
+          "title": "12.4.1 Systems Coordination Styles",
+          "start_page": 452,
+          "end_page": 452
+        },
+        {
+          "section_number": "12.4.2",
+          "title": "12.4.2 Reliable and Secure Group Communication",
+          "start_page": 452,
+          "end_page": 452
+        },
+        {
+          "section_number": "12.4.3",
+          "title": "12.4.3 Coordination Properties",
+          "start_page": 452,
+          "end_page": 453
+        },
+        {
+          "section_number": "12.4.4",
+          "title": "12.4.4 Replication Management and Coordination Schema: The Basis Behind Attack Mitigation",
+          "start_page": 454,
+          "end_page": 456
+        },
+        {
+          "section_number": "12.5",
+          "title": "12.5 Distributed Systems: Coordination Classes and Attackability",
+          "start_page": 457,
+          "end_page": 468
+        },
+        {
+          "section_number": "12.5.1",
+          "title": "12.5.1 The Resource Coordination Class \u2013 Infrastructure View",
+          "start_page": 459,
+          "end_page": 461
+        },
+        {
+          "section_number": "12.5.2",
+          "title": "12.5.2 The Services Coordination Class \u2013 Applications View",
+          "start_page": 462,
+          "end_page": 468
+        }
+      ]
+    },
+    {
+      "ka_code": "C12",
+      "official_title": "Formal Methods for Security",
+      "category": "Systems Security",
+      "start_page": 469,
+      "end_page": 508,
+      "sections": [
+        {
+          "section_number": "13.1",
+          "title": "13.1 Motivation",
+          "start_page": 471,
+          "end_page": 473
+        },
+        {
+          "section_number": "13.1.1",
+          "title": "13.1.1 Inadequacy of Traditional Development Methods",
+          "start_page": 471,
+          "end_page": 471
+        },
+        {
+          "section_number": "13.1.2",
+          "title": "13.1.2 Towards More Scientific Development Methods",
+          "start_page": 472,
+          "end_page": 472
+        },
+        {
+          "section_number": "13.1.3",
+          "title": "13.1.3 Limitations",
+          "start_page": 473,
+          "end_page": 473
+        },
+        {
+          "section_number": "13.2",
+          "title": "13.2 Foundations, Methods, and Tools",
+          "start_page": 474,
+          "end_page": 482
+        },
+        {
+          "section_number": "13.2.1",
+          "title": "13.2.1 Properties of Systems and Their Executions",
+          "start_page": 474,
+          "end_page": 477
+        },
+        {
+          "section_number": "13.2.1.1",
+          "title": "13.2.1.1 Trace Properties",
+          "start_page": 474,
+          "end_page": 474
+        },
+        {
+          "section_number": "13.2.1.2",
+          "title": "13.2.1.2 Hyperproperties",
+          "start_page": 475,
+          "end_page": 475
+        },
+        {
+          "section_number": "13.2.1.3",
+          "title": "13.2.1.3 Relations on Systems",
+          "start_page": 476,
+          "end_page": 477
+        },
+        {
+          "section_number": "13.2.2",
+          "title": "13.2.2 Logics and Specification Languages",
+          "start_page": 478,
+          "end_page": 478
+        },
+        {
+          "section_number": "13.2.3",
+          "title": "13.2.3 Property Checking",
+          "start_page": 479,
+          "end_page": 482
+        },
+        {
+          "section_number": "13.2.3.1",
+          "title": "13.2.3.1 Interactive Theorem Proving",
+          "start_page": 479,
+          "end_page": 479
+        },
+        {
+          "section_number": "13.2.3.2",
+          "title": "13.2.3.2 Decision Procedures",
+          "start_page": 479,
+          "end_page": 480
+        },
+        {
+          "section_number": "13.2.3.3",
+          "title": "13.2.3.3 Static Analysis",
+          "start_page": 481,
+          "end_page": 481
+        },
+        {
+          "section_number": "13.2.3.4",
+          "title": "13.2.3.4 Dynamic Analysis",
+          "start_page": 482,
+          "end_page": 482
+        },
+        {
+          "section_number": "13.3",
+          "title": "13.3 Hardware",
+          "start_page": 483,
+          "end_page": 485
+        },
+        {
+          "section_number": "13.3.1",
+          "title": "13.3.1 Hardware Verification",
+          "start_page": 483,
+          "end_page": 483
+        },
+        {
+          "section_number": "13.3.2",
+          "title": "13.3.2 Side-Channels",
+          "start_page": 484,
+          "end_page": 484
+        },
+        {
+          "section_number": "13.3.3",
+          "title": "13.3.3 API Attacks on Security Hardware",
+          "start_page": 485,
+          "end_page": 485
+        },
+        {
+          "section_number": "13.4",
+          "title": "13.4 Cryptographic Protocols",
+          "start_page": 486,
+          "end_page": 493
+        },
+        {
+          "section_number": "13.4.1",
+          "title": "13.4.1 Symbolic Methods",
+          "start_page": 486,
+          "end_page": 490
+        },
+        {
+          "section_number": "13.4.1.1",
+          "title": "13.4.1.1 Theorem Proving",
+          "start_page": 487,
+          "end_page": 487
+        },
+        {
+          "section_number": "13.4.1.2",
+          "title": "13.4.1.2 Model Checking Trace Properties",
+          "start_page": 488,
+          "end_page": 489
+        },
+        {
+          "section_number": "13.4.1.3",
+          "title": "13.4.1.3 Model Checking Non-trace Properties",
+          "start_page": 490,
+          "end_page": 490
+        },
+        {
+          "section_number": "13.4.2",
+          "title": "13.4.2 Stochastic Methods",
+          "start_page": 491,
+          "end_page": 491
+        },
+        {
+          "section_number": "13.4.3",
+          "title": "13.4.3 Computational Methods",
+          "start_page": 492,
+          "end_page": 493
+        },
+        {
+          "section_number": "13.4.3.1",
+          "title": "13.4.3.1 Game-based Proofs",
+          "start_page": 492,
+          "end_page": 493
+        },
+        {
+          "section_number": "13.4.3.2",
+          "title": "13.4.3.2 Simulation-based Proofs",
+          "start_page": 494,
+          "end_page": 494
+        },
+        {
+          "section_number": "13.5",
+          "title": "13.5 Software and Large-Scale Systems",
+          "start_page": 494,
+          "end_page": 503
+        },
+        {
+          "section_number": "13.5.1",
+          "title": "13.5.1 Information Flow Control",
+          "start_page": 495,
+          "end_page": 496
+        },
+        {
+          "section_number": "13.5.1.1",
+          "title": "13.5.1.1 Static Analysis and Typing",
+          "start_page": 495,
+          "end_page": 495
+        },
+        {
+          "section_number": "13.5.1.2",
+          "title": "13.5.1.2 Self-composition and Product Programs",
+          "start_page": 496,
+          "end_page": 496
+        },
+        {
+          "section_number": "13.5.2",
+          "title": "13.5.2 Cryptographic Libraries",
+          "start_page": 497,
+          "end_page": 498
+        },
+        {
+          "section_number": "13.5.3",
+          "title": "13.5.3 Low-level Code",
+          "start_page": 499,
+          "end_page": 499
+        },
+        {
+          "section_number": "13.5.4",
+          "title": "13.5.4 Operating Systems",
+          "start_page": 500,
+          "end_page": 501
+        },
+        {
+          "section_number": "13.5.4.1",
+          "title": "13.5.4.1 Functional Correctness of Kernel Components",
+          "start_page": 500,
+          "end_page": 500
+        },
+        {
+          "section_number": "13.5.4.2",
+          "title": "13.5.4.2 Absence of Bug Classes",
+          "start_page": 501,
+          "end_page": 501
+        },
+        {
+          "section_number": "13.5.5",
+          "title": "13.5.5 Web-based Applications",
+          "start_page": 502,
+          "end_page": 502
+        },
+        {
+          "section_number": "13.5.5.1",
+          "title": "13.5.5.1 Web Programming",
+          "start_page": 502,
+          "end_page": 502
+        },
+        {
+          "section_number": "13.5.5.2",
+          "title": "13.5.5.2 Web Components",
+          "start_page": 503,
+          "end_page": 503
+        },
+        {
+          "section_number": "13.5.5.3",
+          "title": "13.5.5.3 Component Interaction",
+          "start_page": 503,
+          "end_page": 503
+        },
+        {
+          "section_number": "13.5.6",
+          "title": "13.5.6 Full-stack Verification",
+          "start_page": 503,
+          "end_page": 503
+        },
+        {
+          "section_number": "13.6",
+          "title": "13.6 Configuration",
+          "start_page": 504,
+          "end_page": 508
+        },
+        {
+          "section_number": "13.6.1",
+          "title": "13.6.1 Policy Analysis",
+          "start_page": 505,
+          "end_page": 505
+        },
+        {
+          "section_number": "13.6.2",
+          "title": "13.6.2 Specification-based Synthesis",
+          "start_page": 506,
+          "end_page": 508
+        }
+      ]
+    },
+    {
+      "ka_code": "C13",
+      "official_title": "Authentication, Authorisation & Accountability",
+      "category": "Systems Security",
+      "start_page": 509,
+      "end_page": 537,
+      "sections": [
+        {
+          "section_number": "14.1",
+          "title": "14.1 Introduction",
+          "start_page": 510,
+          "end_page": 510
+        },
+        {
+          "section_number": "14.2",
+          "title": "14.2 Content",
+          "start_page": 510,
+          "end_page": 510
+        },
+        {
+          "section_number": "14.3",
+          "title": "14.3 Authorisation",
+          "start_page": 511,
+          "end_page": 518
+        },
+        {
+          "section_number": "14.3.1",
+          "title": "14.3.1 Access Control",
+          "start_page": 511,
+          "end_page": 515
+        },
+        {
+          "section_number": "14.3.1.1",
+          "title": "14.3.1.1 Core Concepts",
+          "start_page": 511,
+          "end_page": 511
+        },
+        {
+          "section_number": "14.3.1.2",
+          "title": "14.3.1.2 Security Policies",
+          "start_page": 512,
+          "end_page": 512
+        },
+        {
+          "section_number": "14.3.1.3",
+          "title": "14.3.1.3 Role-based Access Control",
+          "start_page": 513,
+          "end_page": 513
+        },
+        {
+          "section_number": "14.3.1.4",
+          "title": "14.3.1.4 Attribute-based Access Control",
+          "start_page": 514,
+          "end_page": 514
+        },
+        {
+          "section_number": "14.3.1.5",
+          "title": "14.3.1.5 Code-based Access Control",
+          "start_page": 514,
+          "end_page": 514
+        },
+        {
+          "section_number": "14.3.1.6",
+          "title": "14.3.1.6 Mobile Security",
+          "start_page": 514,
+          "end_page": 514
+        },
+        {
+          "section_number": "14.3.1.7",
+          "title": "14.3.1.7 Digital Rights Management",
+          "start_page": 515,
+          "end_page": 515
+        },
+        {
+          "section_number": "14.3.1.8",
+          "title": "14.3.1.8 Usage Control",
+          "start_page": 515,
+          "end_page": 515
+        },
+        {
+          "section_number": "14.3.2",
+          "title": "14.3.2 Enforcing Access Control",
+          "start_page": 516,
+          "end_page": 516
+        },
+        {
+          "section_number": "14.3.2.1",
+          "title": "14.3.2.1 Delegation and Revocation",
+          "start_page": 516,
+          "end_page": 516
+        },
+        {
+          "section_number": "14.3.2.2",
+          "title": "14.3.2.2 Reference Monitor",
+          "start_page": 516,
+          "end_page": 516
+        },
+        {
+          "section_number": "14.3.2.3",
+          "title": "14.3.2.3 Types of Reference Monitors",
+          "start_page": 517,
+          "end_page": 517
+        },
+        {
+          "section_number": "14.3.3",
+          "title": "14.3.3 Theory",
+          "start_page": 517,
+          "end_page": 518
+        },
+        {
+          "section_number": "14.3.3.1",
+          "title": "14.3.3.1 Security Models",
+          "start_page": 518,
+          "end_page": 518
+        },
+        {
+          "section_number": "14.3.3.2",
+          "title": "14.3.3.2 Enforceable Policies",
+          "start_page": 518,
+          "end_page": 518
+        },
+        {
+          "section_number": "14.3.3.3",
+          "title": "14.3.3.3 Access Control Logics",
+          "start_page": 518,
+          "end_page": 518
+        },
+        {
+          "section_number": "14.4",
+          "title": "14.4 Access Control in Distributed Systems",
+          "start_page": 519,
+          "end_page": 521
+        },
+        {
+          "section_number": "14.4.1",
+          "title": "14.4.1 Core Concepts",
+          "start_page": 519,
+          "end_page": 519
+        },
+        {
+          "section_number": "14.4.2",
+          "title": "14.4.2 Origin-based Policies",
+          "start_page": 519,
+          "end_page": 520
+        },
+        {
+          "section_number": "14.4.2.1",
+          "title": "14.4.2.1 Cross-site Scripting",
+          "start_page": 520,
+          "end_page": 520
+        },
+        {
+          "section_number": "14.4.2.2",
+          "title": "14.4.2.2 Cross-origin Resource Sharing",
+          "start_page": 520,
+          "end_page": 520
+        },
+        {
+          "section_number": "14.4.3",
+          "title": "14.4.3 Federated Access Control",
+          "start_page": 521,
+          "end_page": 521
+        },
+        {
+          "section_number": "14.4.4",
+          "title": "14.4.4 Cryptography and Access Control",
+          "start_page": 521,
+          "end_page": 521
+        },
+        {
+          "section_number": "14.4.4.1",
+          "title": "14.4.4.1 Attribute-Based Encryption",
+          "start_page": 522,
+          "end_page": 522
+        },
+        {
+          "section_number": "14.4.4.2",
+          "title": "14.4.4.2 Key-centric Access Control",
+          "start_page": 522,
+          "end_page": 522
+        },
+        {
+          "section_number": "14.5",
+          "title": "14.5 Authentication",
+          "start_page": 522,
+          "end_page": 532
+        },
+        {
+          "section_number": "14.5.1",
+          "title": "14.5.1 Identity Management",
+          "start_page": 523,
+          "end_page": 523
+        },
+        {
+          "section_number": "14.5.2",
+          "title": "14.5.2 User Authentication",
+          "start_page": 524,
+          "end_page": 526
+        },
+        {
+          "section_number": "14.5.2.1",
+          "title": "14.5.2.1 Passwords",
+          "start_page": 524,
+          "end_page": 524
+        },
+        {
+          "section_number": "14.5.2.2",
+          "title": "14.5.2.2 Biometrics for Authentication",
+          "start_page": 525,
+          "end_page": 525
+        },
+        {
+          "section_number": "14.5.2.3",
+          "title": "14.5.2.3 Authentication Tokens",
+          "start_page": 525,
+          "end_page": 525
+        },
+        {
+          "section_number": "14.5.2.4",
+          "title": "14.5.2.4 Behavioural Authentication",
+          "start_page": 526,
+          "end_page": 526
+        },
+        {
+          "section_number": "14.5.2.5",
+          "title": "14.5.2.5 Two-factor Authentication 2FA",
+          "start_page": 527,
+          "end_page": 527
+        },
+        {
+          "section_number": "14.5.3",
+          "title": "14.5.3 Authentication in Distributed Systems",
+          "start_page": 527,
+          "end_page": 530
+        },
+        {
+          "section_number": "14.5.3.1",
+          "title": "14.5.3.1 Needham-Schroeder Protocol",
+          "start_page": 528,
+          "end_page": 528
+        },
+        {
+          "section_number": "14.5.3.2",
+          "title": "14.5.3.2 Kerberos",
+          "start_page": 528,
+          "end_page": 528
+        },
+        {
+          "section_number": "14.5.3.3",
+          "title": "14.5.3.3 SAML",
+          "start_page": 528,
+          "end_page": 529
+        },
+        {
+          "section_number": "14.5.3.4",
+          "title": "14.5.3.4 OAuth 2 \u2013 OpenID Connect",
+          "start_page": 530,
+          "end_page": 530
+        },
+        {
+          "section_number": "14.5.4",
+          "title": "14.5.4 Facets of Authentication",
+          "start_page": 531,
+          "end_page": 532
+        },
+        {
+          "section_number": "14.5.4.1",
+          "title": "14.5.4.1 Patterns for Entity Authentication",
+          "start_page": 531,
+          "end_page": 531
+        },
+        {
+          "section_number": "14.5.4.2",
+          "title": "14.5.4.2 Correspondence Properties",
+          "start_page": 532,
+          "end_page": 532
+        },
+        {
+          "section_number": "14.5.4.3",
+          "title": "14.5.4.3 Authentication as Verified Association",
+          "start_page": 532,
+          "end_page": 532
+        },
+        {
+          "section_number": "14.5.4.4",
+          "title": "14.5.4.4 Authentication for Credit or for Responsibility",
+          "start_page": 533,
+          "end_page": 533
+        },
+        {
+          "section_number": "14.6",
+          "title": "14.6 Accountability",
+          "start_page": 533,
+          "end_page": 537
+        },
+        {
+          "section_number": "14.6.1",
+          "title": "14.6.1 Technical Aspects",
+          "start_page": 533,
+          "end_page": 534
+        },
+        {
+          "section_number": "14.6.1.1",
+          "title": "14.6.1.1 Audit Policies",
+          "start_page": 534,
+          "end_page": 534
+        },
+        {
+          "section_number": "14.6.1.2",
+          "title": "14.6.1.2 Preserving the Evidence",
+          "start_page": 534,
+          "end_page": 534
+        },
+        {
+          "section_number": "14.6.1.3",
+          "title": "14.6.1.3 Analysing the Evidence",
+          "start_page": 534,
+          "end_page": 534
+        },
+        {
+          "section_number": "14.6.1.4",
+          "title": "14.6.1.4 Assessing the Evidence",
+          "start_page": 534,
+          "end_page": 534
+        },
+        {
+          "section_number": "14.6.2",
+          "title": "14.6.2 Privacy and Accountability",
+          "start_page": 535,
+          "end_page": 535
+        },
+        {
+          "section_number": "14.6.3",
+          "title": "14.6.3 Distributed Logs",
+          "start_page": 535,
+          "end_page": 535
+        },
+        {
+          "section_number": "14.6.4",
+          "title": "14.6.4 Related Concepts",
+          "start_page": 536,
+          "end_page": 537
+        }
+      ]
+    },
+    {
+      "ka_code": "D14",
+      "official_title": "Software Security",
+      "category": "Software & Platform Security",
+      "start_page": 541,
+      "end_page": 568,
+      "sections": [
+        {
+          "section_number": "15.1",
+          "title": "15.1 Categories of Vulnerabilities",
+          "start_page": 543,
+          "end_page": 551
+        },
+        {
+          "section_number": "15.1.1",
+          "title": "15.1.1 Memory Management Vulnerabilities",
+          "start_page": 544,
+          "end_page": 544
+        },
+        {
+          "section_number": "15.1.2",
+          "title": "15.1.2 Structured Output Generation Vulnerabilities",
+          "start_page": 545,
+          "end_page": 546
+        },
+        {
+          "section_number": "15.1.3",
+          "title": "15.1.3 Race Condition Vulnerabilities",
+          "start_page": 547,
+          "end_page": 547
+        },
+        {
+          "section_number": "15.1.4",
+          "title": "15.1.4 API Vulnerabilities",
+          "start_page": 548,
+          "end_page": 548
+        },
+        {
+          "section_number": "15.1.5",
+          "title": "15.1.5 Side-channel Vulnerabilities",
+          "start_page": 549,
+          "end_page": 549
+        },
+        {
+          "section_number": "15.1.6",
+          "title": "15.1.6 Discussion",
+          "start_page": 550,
+          "end_page": 551
+        },
+        {
+          "section_number": "15.1.6.1",
+          "title": "15.1.6.1 Better connection with overall security objectives needs more complex specifications",
+          "start_page": 550,
+          "end_page": 550
+        },
+        {
+          "section_number": "15.1.6.2",
+          "title": "15.1.6.2 Side channel vulnerabilities are different",
+          "start_page": 551,
+          "end_page": 551
+        },
+        {
+          "section_number": "15.1.6.3",
+          "title": "15.1.6.3 Vulnerabilities as faults",
+          "start_page": 551,
+          "end_page": 551
+        },
+        {
+          "section_number": "15.2",
+          "title": "15.2 Prevention of Vulnerabilities",
+          "start_page": 552,
+          "end_page": 556
+        },
+        {
+          "section_number": "15.2.1",
+          "title": "15.2.1 Language Design and Type Systems",
+          "start_page": 552,
+          "end_page": 554
+        },
+        {
+          "section_number": "15.2.1.1",
+          "title": "15.2.1.1 Memory management vulnerabilities",
+          "start_page": 553,
+          "end_page": 553
+        },
+        {
+          "section_number": "15.2.1.2",
+          "title": "15.2.1.2 Structured output generation vulnerabilities",
+          "start_page": 554,
+          "end_page": 554
+        },
+        {
+          "section_number": "15.2.1.3",
+          "title": "15.2.1.3 Race condition vulnerabilities",
+          "start_page": 554,
+          "end_page": 554
+        },
+        {
+          "section_number": "15.2.1.4",
+          "title": "15.2.1.4 Other vulnerabilities",
+          "start_page": 555,
+          "end_page": 555
+        },
+        {
+          "section_number": "15.2.2",
+          "title": "15.2.2 API Design",
+          "start_page": 555,
+          "end_page": 555
+        },
+        {
+          "section_number": "15.2.3",
+          "title": "15.2.3 Coding Practices",
+          "start_page": 556,
+          "end_page": 556
+        },
+        {
+          "section_number": "15.3",
+          "title": "15.3 Detection of Vulnerabilities",
+          "start_page": 557,
+          "end_page": 561
+        },
+        {
+          "section_number": "15.3.1",
+          "title": "15.3.1 Static Detection",
+          "start_page": 558,
+          "end_page": 559
+        },
+        {
+          "section_number": "15.3.1.1",
+          "title": "15.3.1.1 Heuristic static detection",
+          "start_page": 559,
+          "end_page": 559
+        },
+        {
+          "section_number": "15.3.1.2",
+          "title": "15.3.1.2 Sound static verification",
+          "start_page": 560,
+          "end_page": 560
+        },
+        {
+          "section_number": "15.3.2",
+          "title": "15.3.2 Dynamic Detection",
+          "start_page": 560,
+          "end_page": 561
+        },
+        {
+          "section_number": "15.3.2.1",
+          "title": "15.3.2.1 Monitoring",
+          "start_page": 561,
+          "end_page": 561
+        },
+        {
+          "section_number": "15.3.2.2",
+          "title": "15.3.2.2 Generating relevant executions",
+          "start_page": 561,
+          "end_page": 561
+        },
+        {
+          "section_number": "15.3.3",
+          "title": "15.3.3 Hybrid Detection",
+          "start_page": 562,
+          "end_page": 562
+        },
+        {
+          "section_number": "15.4",
+          "title": "15.4 Mitigating Exploitation of Vulnerabilities",
+          "start_page": 562,
+          "end_page": 568
+        },
+        {
+          "section_number": "15.4.1",
+          "title": "15.4.1 Runtime Detection of Attacks",
+          "start_page": 563,
+          "end_page": 563
+        },
+        {
+          "section_number": "15.4.2",
+          "title": "15.4.2 Automated Software Diversity",
+          "start_page": 563,
+          "end_page": 563
+        },
+        {
+          "section_number": "15.4.3",
+          "title": "15.4.3 Limiting Privileges",
+          "start_page": 564,
+          "end_page": 564
+        },
+        {
+          "section_number": "15.4.4",
+          "title": "15.4.4 Software Integrity Checking",
+          "start_page": 565,
+          "end_page": 568
+        }
+      ]
+    },
+    {
+      "ka_code": "D15",
+      "official_title": "Web & Mobile Security",
+      "category": "Software & Platform Security",
+      "start_page": 569,
+      "end_page": 602,
+      "sections": [
+        {
+          "section_number": "16.1",
+          "title": "16.1 Introduction",
+          "start_page": 570,
+          "end_page": 571
+        },
+        {
+          "section_number": "16.2",
+          "title": "16.2 Fundamental Concepts and Approaches",
+          "start_page": 572,
+          "end_page": 588
+        },
+        {
+          "section_number": "16.2.1",
+          "title": "16.2.1 Appification",
+          "start_page": 572,
+          "end_page": 572
+        },
+        {
+          "section_number": "16.2.2",
+          "title": "16.2.2 Webification",
+          "start_page": 573,
+          "end_page": 576
+        },
+        {
+          "section_number": "16.2.2.1",
+          "title": "16.2.2.1 Uniform Resource Locators",
+          "start_page": 573,
+          "end_page": 573
+        },
+        {
+          "section_number": "16.2.2.2",
+          "title": "16.2.2.2 Hypertext Transfer Protocol",
+          "start_page": 574,
+          "end_page": 574
+        },
+        {
+          "section_number": "16.2.2.3",
+          "title": "16.2.2.3 Hypertext Markup Language",
+          "start_page": 575,
+          "end_page": 575
+        },
+        {
+          "section_number": "16.2.2.4",
+          "title": "16.2.2.4 Cascading Style Sheets",
+          "start_page": 575,
+          "end_page": 575
+        },
+        {
+          "section_number": "16.2.2.5",
+          "title": "16.2.2.5 JavaScript",
+          "start_page": 576,
+          "end_page": 576
+        },
+        {
+          "section_number": "16.2.2.6",
+          "title": "16.2.2.6 WebAssembly",
+          "start_page": 576,
+          "end_page": 576
+        },
+        {
+          "section_number": "16.2.2.7",
+          "title": "16.2.2.7 WebViews",
+          "start_page": 576,
+          "end_page": 576
+        },
+        {
+          "section_number": "16.2.3",
+          "title": "16.2.3 Application Stores",
+          "start_page": 577,
+          "end_page": 577
+        },
+        {
+          "section_number": "16.2.4",
+          "title": "16.2.4 Sandboxing",
+          "start_page": 578,
+          "end_page": 578
+        },
+        {
+          "section_number": "16.2.4.1",
+          "title": "16.2.4.1 Application Isolation",
+          "start_page": 578,
+          "end_page": 578
+        },
+        {
+          "section_number": "16.2.4.2",
+          "title": "16.2.4.2 Content Isolation",
+          "start_page": 578,
+          "end_page": 578
+        },
+        {
+          "section_number": "16.2.5",
+          "title": "16.2.5 Permission Dialog Based Access Control",
+          "start_page": 579,
+          "end_page": 580
+        },
+        {
+          "section_number": "16.2.5.1",
+          "title": "16.2.5.1 The Security Principals",
+          "start_page": 579,
+          "end_page": 579
+        },
+        {
+          "section_number": "16.2.5.2",
+          "title": "16.2.5.2 The Reference Monitor",
+          "start_page": 580,
+          "end_page": 580
+        },
+        {
+          "section_number": "16.2.5.3",
+          "title": "16.2.5.3 The Security Policy",
+          "start_page": 580,
+          "end_page": 580
+        },
+        {
+          "section_number": "16.2.5.4",
+          "title": "16.2.5.4 Different Permission Approaches",
+          "start_page": 580,
+          "end_page": 580
+        },
+        {
+          "section_number": "16.2.6",
+          "title": "16.2.6 Web PKI and HTTPS",
+          "start_page": 581,
+          "end_page": 582
+        },
+        {
+          "section_number": "16.2.7",
+          "title": "16.2.7 Authentication",
+          "start_page": 583,
+          "end_page": 584
+        },
+        {
+          "section_number": "16.2.7.1",
+          "title": "16.2.7.1 HTTP Authentication",
+          "start_page": 584,
+          "end_page": 584
+        },
+        {
+          "section_number": "16.2.7.2",
+          "title": "16.2.7.2 Mobile Device Authentication",
+          "start_page": 585,
+          "end_page": 585
+        },
+        {
+          "section_number": "16.2.8",
+          "title": "16.2.8 Cookies",
+          "start_page": 585,
+          "end_page": 585
+        },
+        {
+          "section_number": "16.2.9",
+          "title": "16.2.9 Passwords and Alternatives",
+          "start_page": 586,
+          "end_page": 587
+        },
+        {
+          "section_number": "16.2.9.1",
+          "title": "16.2.9.1 Password Policies",
+          "start_page": 586,
+          "end_page": 586
+        },
+        {
+          "section_number": "16.2.9.2",
+          "title": "16.2.9.2 Password Strength Meters",
+          "start_page": 587,
+          "end_page": 587
+        },
+        {
+          "section_number": "16.2.9.3",
+          "title": "16.2.9.3 Password Managers",
+          "start_page": 587,
+          "end_page": 587
+        },
+        {
+          "section_number": "16.2.9.4",
+          "title": "16.2.9.4 Multi-Factor Authentication",
+          "start_page": 587,
+          "end_page": 587
+        },
+        {
+          "section_number": "16.2.9.5",
+          "title": "16.2.9.5 WebAuthn",
+          "start_page": 587,
+          "end_page": 587
+        },
+        {
+          "section_number": "16.2.9.6",
+          "title": "16.2.9.6 OAuth",
+          "start_page": 588,
+          "end_page": 588
+        },
+        {
+          "section_number": "16.2.10",
+          "title": "16.2.10 Frequent Software Updates",
+          "start_page": 588,
+          "end_page": 588
+        },
+        {
+          "section_number": "16.3",
+          "title": "16.3 Client Side Vulnerabilities and Mitigations",
+          "start_page": 589,
+          "end_page": 592
+        },
+        {
+          "section_number": "16.3.1",
+          "title": "16.3.1 Phishing & Clickjacking",
+          "start_page": 589,
+          "end_page": 590
+        },
+        {
+          "section_number": "16.3.1.1",
+          "title": "16.3.1.1 Phishing",
+          "start_page": 589,
+          "end_page": 589
+        },
+        {
+          "section_number": "16.3.1.2",
+          "title": "16.3.1.2 Clickjacking",
+          "start_page": 590,
+          "end_page": 590
+        },
+        {
+          "section_number": "16.3.2",
+          "title": "16.3.2 Client Side Storage",
+          "start_page": 591,
+          "end_page": 591
+        },
+        {
+          "section_number": "16.3.2.1",
+          "title": "16.3.2.1 Client Side Storage in the Browser",
+          "start_page": 591,
+          "end_page": 591
+        },
+        {
+          "section_number": "16.3.2.2",
+          "title": "16.3.2.2 Client Side Storage in Mobile Applications",
+          "start_page": 592,
+          "end_page": 592
+        },
+        {
+          "section_number": "16.3.3",
+          "title": "16.3.3 Physical Attacks",
+          "start_page": 592,
+          "end_page": 592
+        },
+        {
+          "section_number": "16.3.3.1",
+          "title": "16.3.3.1 Smudge attacks",
+          "start_page": 593,
+          "end_page": 593
+        },
+        {
+          "section_number": "16.3.3.2",
+          "title": "16.3.3.2 Shoulder Surfing",
+          "start_page": 593,
+          "end_page": 593
+        },
+        {
+          "section_number": "16.4",
+          "title": "16.4 Server Side Vulnerabilities and Mitigations",
+          "start_page": 593,
+          "end_page": 598
+        },
+        {
+          "section_number": "16.4.1",
+          "title": "16.4.1 Injection Vulnerabilities",
+          "start_page": 593,
+          "end_page": 596
+        },
+        {
+          "section_number": "16.4.1.1",
+          "title": "16.4.1.1 SQL-Injection",
+          "start_page": 594,
+          "end_page": 594
+        },
+        {
+          "section_number": "16.4.1.2",
+          "title": "16.4.1.2 Command Injections",
+          "start_page": 595,
+          "end_page": 595
+        },
+        {
+          "section_number": "16.4.1.3",
+          "title": "16.4.1.3 User Uploaded Files",
+          "start_page": 595,
+          "end_page": 595
+        },
+        {
+          "section_number": "16.4.1.4",
+          "title": "16.4.1.4 Local File Inclusion",
+          "start_page": 596,
+          "end_page": 596
+        },
+        {
+          "section_number": "16.4.1.5",
+          "title": "16.4.1.5 Cross-Site Scripting (XSS)",
+          "start_page": 596,
+          "end_page": 596
+        },
+        {
+          "section_number": "16.4.1.6",
+          "title": "16.4.1.6 Cross-Site Request Forgery",
+          "start_page": 597,
+          "end_page": 597
+        },
+        {
+          "section_number": "16.4.2",
+          "title": "16.4.2 Server Side Misconfigurations & Vulnerable Components",
+          "start_page": 597,
+          "end_page": 598
+        },
+        {
+          "section_number": "16.4.2.1",
+          "title": "16.4.2.1 Firewall",
+          "start_page": 598,
+          "end_page": 598
+        },
+        {
+          "section_number": "16.4.2.2",
+          "title": "16.4.2.2 Load Balancers",
+          "start_page": 598,
+          "end_page": 598
+        },
+        {
+          "section_number": "16.4.2.3",
+          "title": "16.4.2.3 Databases",
+          "start_page": 599,
+          "end_page": 599
+        },
+        {
+          "section_number": "16.5",
+          "title": "16.5 Conclusion",
+          "start_page": 599,
+          "end_page": 602
+        }
+      ]
+    },
+    {
+      "ka_code": "D16",
+      "official_title": "Secure Software Lifecycle",
+      "category": "Software & Platform Security",
+      "start_page": 603,
+      "end_page": 661,
+      "sections": [
+        {
+          "section_number": "17.1",
+          "title": "17.1 Motivation",
+          "start_page": 604,
+          "end_page": 605
+        },
+        {
+          "section_number": "17.2",
+          "title": "17.2 Secure Software Development",
+          "start_page": 606,
+          "end_page": 626
+        },
+        {
+          "section_number": "17.2.1",
+          "title": "17.2.1 Seminal Prescriptive Secure Software Lifecycle Processes",
+          "start_page": 606,
+          "end_page": 621
+        },
+        {
+          "section_number": "17.2.1.1",
+          "title": "17.2.1.1 Microsoft Security Development Lifecycle (SDL)",
+          "start_page": 607,
+          "end_page": 615
+        },
+        {
+          "section_number": "17.2.1.2",
+          "title": "17.2.1.2 Touchpoints",
+          "start_page": 616,
+          "end_page": 618
+        },
+        {
+          "section_number": "17.2.1.3",
+          "title": "17.2.1.3 SAFECode",
+          "start_page": 619,
+          "end_page": 620
+        },
+        {
+          "section_number": "17.2.1.4",
+          "title": "17.2.1.4 Comparing the seminal prescriptive models",
+          "start_page": 621,
+          "end_page": 621
+        },
+        {
+          "section_number": "17.2.2",
+          "title": "17.2.2 NIST 800-218: Recommendations for Mitigating the Risk of Software Vulnerabilities (SSDF)",
+          "start_page": 622,
+          "end_page": 626
+        },
+        {
+          "section_number": "17.3",
+          "title": "17.3 Agile/DevOps/DevSecOps Software Development",
+          "start_page": 627,
+          "end_page": 629
+        },
+        {
+          "section_number": "17.4",
+          "title": "17.4 Software Supply Chain Security",
+          "start_page": 630,
+          "end_page": 633
+        },
+        {
+          "section_number": "17.4.1",
+          "title": "17.4.1 Dependency Management, Provenance, and Package Ecosystem Attacks",
+          "start_page": 631,
+          "end_page": 631
+        },
+        {
+          "section_number": "17.4.1.1",
+          "title": "17.4.1.1 Artifact Provenance and Integrity",
+          "start_page": 631,
+          "end_page": 631
+        },
+        {
+          "section_number": "17.4.1.2",
+          "title": "17.4.1.2 Package Ecosystem Attacks",
+          "start_page": 631,
+          "end_page": 631
+        },
+        {
+          "section_number": "17.4.2",
+          "title": "17.4.2 US Executive Order 14028: Improving the Nation\u2019s Cybersecurity",
+          "start_page": 632,
+          "end_page": 632
+        },
+        {
+          "section_number": "17.4.3",
+          "title": "17.4.3 Other secure software supply chain risk management frameworks",
+          "start_page": 633,
+          "end_page": 633
+        },
+        {
+          "section_number": "17.5",
+          "title": "17.5 AI Code Generation and AI-Native Software Development",
+          "start_page": 634,
+          "end_page": 638
+        },
+        {
+          "section_number": "17.5.1",
+          "title": "17.5.1 Security Risks of AI-Generated Code",
+          "start_page": 634,
+          "end_page": 634
+        },
+        {
+          "section_number": "17.5.2",
+          "title": "17.5.2 Security of AI-Native Systems",
+          "start_page": 635,
+          "end_page": 636
+        },
+        {
+          "section_number": "17.5.3",
+          "title": "17.5.3 OWASP Top 10 for LLM Applications",
+          "start_page": 637,
+          "end_page": 637
+        },
+        {
+          "section_number": "17.5.4",
+          "title": "17.5.4 NIST 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models (SSDF-AI)",
+          "start_page": 637,
+          "end_page": 638
+        },
+        {
+          "section_number": "17.6",
+          "title": "17.6 Domain-Specific Secure Software Lifecycle",
+          "start_page": 639,
+          "end_page": 649
+        },
+        {
+          "section_number": "17.6.1",
+          "title": "17.6.1 Mobile",
+          "start_page": 639,
+          "end_page": 639
+        },
+        {
+          "section_number": "17.6.2",
+          "title": "17.6.2 Cloud Computing",
+          "start_page": 640,
+          "end_page": 643
+        },
+        {
+          "section_number": "17.6.3",
+          "title": "17.6.3 Internet of Things (IoT)",
+          "start_page": 644,
+          "end_page": 645
+        },
+        {
+          "section_number": "17.6.4",
+          "title": "17.6.4 Road Vehicles",
+          "start_page": 646,
+          "end_page": 647
+        },
+        {
+          "section_number": "17.6.5",
+          "title": "17.6.5 ECommerce/Payment Card Industry",
+          "start_page": 648,
+          "end_page": 648
+        },
+        {
+          "section_number": "17.6.6",
+          "title": "17.6.6 Application Software Interface (API)",
+          "start_page": 649,
+          "end_page": 649
+        },
+        {
+          "section_number": "17.7",
+          "title": "17.7 Assessment of the Secure Software Lifecycle",
+          "start_page": 650,
+          "end_page": 653
+        },
+        {
+          "section_number": "17.7.1",
+          "title": "17.7.1 OWASP Software Assurance Maturity Model (SAMM)",
+          "start_page": 650,
+          "end_page": 650
+        },
+        {
+          "section_number": "17.7.2",
+          "title": "17.7.2 Building Security In Maturity Model (BSIMM)",
+          "start_page": 651,
+          "end_page": 651
+        },
+        {
+          "section_number": "17.7.3",
+          "title": "17.7.3 The Common Criteria",
+          "start_page": 652,
+          "end_page": 653
+        },
+        {
+          "section_number": "17.8",
+          "title": "17.8 Regulations of the Secure Software Lifecycle",
+          "start_page": 654,
+          "end_page": 654
+        },
+        {
+          "section_number": "17.8.1",
+          "title": "17.8.1 EU Cyber Resilience Act (CRA)",
+          "start_page": 654,
+          "end_page": 654
+        },
+        {
+          "section_number": "17.8.2",
+          "title": "17.8.2 Other regulations",
+          "start_page": 654,
+          "end_page": 654
+        },
+        {
+          "section_number": "17.9",
+          "title": "17.9 Adopting a Secure Software Lifecycle",
+          "start_page": 655,
+          "end_page": 661
+        }
+      ]
+    },
+    {
+      "ka_code": "E17",
+      "official_title": "Applied Cryptography",
+      "category": "Infrastructure Security",
+      "start_page": 665,
+      "end_page": 716,
+      "sections": [
+        {
+          "section_number": "18.1",
+          "title": "18.1 Algorithms, Schemes and Protocols",
+          "start_page": 669,
+          "end_page": 689
+        },
+        {
+          "section_number": "18.1.1",
+          "title": "18.1.1 Basic Concepts",
+          "start_page": 670,
+          "end_page": 670
+        },
+        {
+          "section_number": "18.1.2",
+          "title": "18.1.2 Hash functions",
+          "start_page": 670,
+          "end_page": 670
+        },
+        {
+          "section_number": "18.1.3",
+          "title": "18.1.3 Block ciphers",
+          "start_page": 671,
+          "end_page": 671
+        },
+        {
+          "section_number": "18.1.4",
+          "title": "18.1.4 Stream ciphers",
+          "start_page": 672,
+          "end_page": 672
+        },
+        {
+          "section_number": "18.1.5",
+          "title": "18.1.5 Message Authentication Code (MAC) schemes",
+          "start_page": 672,
+          "end_page": 672
+        },
+        {
+          "section_number": "18.1.6",
+          "title": "18.1.6 Authenticated Encryption (AE) schemes",
+          "start_page": 673,
+          "end_page": 675
+        },
+        {
+          "section_number": "18.1.6.1",
+          "title": "18.1.6.1 AE Security",
+          "start_page": 674,
+          "end_page": 674
+        },
+        {
+          "section_number": "18.1.6.2",
+          "title": "18.1.6.2 Nonces in AE",
+          "start_page": 675,
+          "end_page": 675
+        },
+        {
+          "section_number": "18.1.6.3",
+          "title": "18.1.6.3 AE Variants",
+          "start_page": 675,
+          "end_page": 675
+        },
+        {
+          "section_number": "18.1.6.4",
+          "title": "18.1.6.4 Constructing AE Schemes",
+          "start_page": 675,
+          "end_page": 675
+        },
+        {
+          "section_number": "18.1.7",
+          "title": "18.1.7 Public Key Encryption Schemes and Key Encapsulation Mechanisms",
+          "start_page": 676,
+          "end_page": 678
+        },
+        {
+          "section_number": "18.1.7.1",
+          "title": "18.1.7.1 PKE Security",
+          "start_page": 677,
+          "end_page": 677
+        },
+        {
+          "section_number": "18.1.7.2",
+          "title": "18.1.7.2 Key Encapsulation Mechanisms",
+          "start_page": 677,
+          "end_page": 677
+        },
+        {
+          "section_number": "18.1.7.3",
+          "title": "18.1.7.3 Some common PKE schemes and KEMs",
+          "start_page": 678,
+          "end_page": 678
+        },
+        {
+          "section_number": "18.1.8",
+          "title": "18.1.8 Diffie-Hellman Key Exchange",
+          "start_page": 679,
+          "end_page": 679
+        },
+        {
+          "section_number": "18.1.8.1",
+          "title": "18.1.8.1 From Diffie-Hellman to ElGamal",
+          "start_page": 680,
+          "end_page": 680
+        },
+        {
+          "section_number": "18.1.9",
+          "title": "18.1.9 Digital Signatures",
+          "start_page": 680,
+          "end_page": 681
+        },
+        {
+          "section_number": "18.1.10",
+          "title": "18.1.10 Cryptographic Diversity",
+          "start_page": 682,
+          "end_page": 682
+        },
+        {
+          "section_number": "18.1.11",
+          "title": "18.1.11 The Adversary",
+          "start_page": 682,
+          "end_page": 682
+        },
+        {
+          "section_number": "18.1.12",
+          "title": "18.1.12 The Role of Formal Security Definitions and Proofs",
+          "start_page": 683,
+          "end_page": 683
+        },
+        {
+          "section_number": "18.1.13",
+          "title": "18.1.13 Key Sizes",
+          "start_page": 684,
+          "end_page": 684
+        },
+        {
+          "section_number": "18.1.14",
+          "title": "18.1.14 Cryptographic Agility",
+          "start_page": 685,
+          "end_page": 685
+        },
+        {
+          "section_number": "18.1.15",
+          "title": "18.1.15 Development of Standardised Cryptography",
+          "start_page": 686,
+          "end_page": 686
+        },
+        {
+          "section_number": "18.1.16",
+          "title": "18.1.16 Post-quantum Cryptography",
+          "start_page": 687,
+          "end_page": 687
+        },
+        {
+          "section_number": "18.1.17",
+          "title": "18.1.17 Quantum Key Distribution",
+          "start_page": 688,
+          "end_page": 688
+        },
+        {
+          "section_number": "18.1.18",
+          "title": "18.1.18 From Schemes to Protocols",
+          "start_page": 688,
+          "end_page": 689
+        },
+        {
+          "section_number": "18.2",
+          "title": "18.2 Cryptographic Implementation",
+          "start_page": 690,
+          "end_page": 696
+        },
+        {
+          "section_number": "18.2.1",
+          "title": "18.2.1 Cryptographic Libraries",
+          "start_page": 690,
+          "end_page": 690
+        },
+        {
+          "section_number": "18.2.2",
+          "title": "18.2.2 API Design for Cryptographic Libraries",
+          "start_page": 691,
+          "end_page": 691
+        },
+        {
+          "section_number": "18.2.3",
+          "title": "18.2.3 Implementation Challenges",
+          "start_page": 692,
+          "end_page": 694
+        },
+        {
+          "section_number": "18.2.3.1",
+          "title": "18.2.3.1 Length Side Channels",
+          "start_page": 692,
+          "end_page": 692
+        },
+        {
+          "section_number": "18.2.3.2",
+          "title": "18.2.3.2 Timing Side Channels",
+          "start_page": 692,
+          "end_page": 692
+        },
+        {
+          "section_number": "18.2.3.3",
+          "title": "18.2.3.3 Error Side Channels",
+          "start_page": 693,
+          "end_page": 693
+        },
+        {
+          "section_number": "18.2.3.4",
+          "title": "18.2.3.4 Attacks Arising from Shared Resources",
+          "start_page": 693,
+          "end_page": 693
+        },
+        {
+          "section_number": "18.2.3.5",
+          "title": "18.2.3.5 Implementation Weaknesses",
+          "start_page": 694,
+          "end_page": 694
+        },
+        {
+          "section_number": "18.2.3.6",
+          "title": "18.2.3.6 Attacks Arising from Composition",
+          "start_page": 694,
+          "end_page": 694
+        },
+        {
+          "section_number": "18.2.3.7",
+          "title": "18.2.3.7 Hardware Side Channels",
+          "start_page": 694,
+          "end_page": 694
+        },
+        {
+          "section_number": "18.2.3.8",
+          "title": "18.2.3.8 Fault Attacks",
+          "start_page": 695,
+          "end_page": 695
+        },
+        {
+          "section_number": "18.2.4",
+          "title": "18.2.4 Defences",
+          "start_page": 695,
+          "end_page": 695
+        },
+        {
+          "section_number": "18.2.5",
+          "title": "18.2.5 Random Bit Generation",
+          "start_page": 696,
+          "end_page": 696
+        },
+        {
+          "section_number": "18.3",
+          "title": "18.3 Key Management",
+          "start_page": 697,
+          "end_page": 706
+        },
+        {
+          "section_number": "18.3.1",
+          "title": "18.3.1 The Key Life-cycle",
+          "start_page": 697,
+          "end_page": 698
+        },
+        {
+          "section_number": "18.3.2",
+          "title": "18.3.2 Key Derivation",
+          "start_page": 699,
+          "end_page": 699
+        },
+        {
+          "section_number": "18.3.3",
+          "title": "18.3.3 Password-Based Key Derivation",
+          "start_page": 699,
+          "end_page": 699
+        },
+        {
+          "section_number": "18.3.4",
+          "title": "18.3.4 Key Generation",
+          "start_page": 700,
+          "end_page": 700
+        },
+        {
+          "section_number": "18.3.5",
+          "title": "18.3.5 Key Storage",
+          "start_page": 701,
+          "end_page": 701
+        },
+        {
+          "section_number": "18.3.6",
+          "title": "18.3.6 Key Transportation",
+          "start_page": 702,
+          "end_page": 702
+        },
+        {
+          "section_number": "18.3.7",
+          "title": "18.3.7 Refreshing Keys and Forward Security",
+          "start_page": 702,
+          "end_page": 703
+        },
+        {
+          "section_number": "18.3.8",
+          "title": "18.3.8 Managing Public Keys and Public Key Infrastructure",
+          "start_page": 704,
+          "end_page": 706
+        },
+        {
+          "section_number": "18.3.8.1",
+          "title": "18.3.8.1 Binding Public Keys and Identities via Certificates",
+          "start_page": 704,
+          "end_page": 704
+        },
+        {
+          "section_number": "18.3.8.2",
+          "title": "18.3.8.2 Reliance on Naming, CA Operations and Time",
+          "start_page": 705,
+          "end_page": 705
+        },
+        {
+          "section_number": "18.3.8.3",
+          "title": "18.3.8.3 Reliance on Certificate Status Information",
+          "start_page": 706,
+          "end_page": 706
+        },
+        {
+          "section_number": "18.3.8.4",
+          "title": "18.3.8.4 Reliance on Correct Software and Unbroken Cryptography",
+          "start_page": 706,
+          "end_page": 706
+        },
+        {
+          "section_number": "18.3.8.5",
+          "title": "18.3.8.5 Other Approaches to Managing Public Keys",
+          "start_page": 707,
+          "end_page": 707
+        },
+        {
+          "section_number": "18.4",
+          "title": "18.4 Consuming Cryptography",
+          "start_page": 707,
+          "end_page": 709
+        },
+        {
+          "section_number": "18.4.1",
+          "title": "18.4.1 The Challenges of Consuming Cryptography",
+          "start_page": 707,
+          "end_page": 707
+        },
+        {
+          "section_number": "18.4.2",
+          "title": "18.4.2 Addressing the Challenges",
+          "start_page": 708,
+          "end_page": 708
+        },
+        {
+          "section_number": "18.4.3",
+          "title": "18.4.3 Making Cryptography Invisible",
+          "start_page": 709,
+          "end_page": 709
+        },
+        {
+          "section_number": "18.5",
+          "title": "18.5 Applied Cryptography in Action",
+          "start_page": 710,
+          "end_page": 713
+        },
+        {
+          "section_number": "18.5.1",
+          "title": "18.5.1 Transport Layer Security",
+          "start_page": 710,
+          "end_page": 710
+        },
+        {
+          "section_number": "18.5.2",
+          "title": "18.5.2 Secure Messaging",
+          "start_page": 711,
+          "end_page": 712
+        },
+        {
+          "section_number": "18.5.2.1",
+          "title": "18.5.2.1 Apple iMessage",
+          "start_page": 711,
+          "end_page": 711
+        },
+        {
+          "section_number": "18.5.2.2",
+          "title": "18.5.2.2 Signal",
+          "start_page": 712,
+          "end_page": 712
+        },
+        {
+          "section_number": "18.5.2.3",
+          "title": "18.5.2.3 Telegram",
+          "start_page": 713,
+          "end_page": 713
+        },
+        {
+          "section_number": "18.5.3",
+          "title": "18.5.3 Contact Tracing \u00e0 la DP-3T",
+          "start_page": 713,
+          "end_page": 713
+        },
+        {
+          "section_number": "18.6",
+          "title": "18.6 The Future of Applied Cryptography",
+          "start_page": 714,
+          "end_page": 716
+        }
+      ]
+    },
+    {
+      "ka_code": "E18",
+      "official_title": "Network Security",
+      "category": "Infrastructure Security",
+      "start_page": 717,
+      "end_page": 752,
+      "sections": [
+        {
+          "section_number": "19.1",
+          "title": "19.1 Security Goals and Attacker Models",
+          "start_page": 718,
+          "end_page": 719
+        },
+        {
+          "section_number": "19.1.1",
+          "title": "19.1.1 Security Goals in Networked Systems",
+          "start_page": 718,
+          "end_page": 718
+        },
+        {
+          "section_number": "19.1.2",
+          "title": "19.1.2 Attacker Models",
+          "start_page": 719,
+          "end_page": 719
+        },
+        {
+          "section_number": "19.2",
+          "title": "19.2 Networking Applications",
+          "start_page": 720,
+          "end_page": 722
+        },
+        {
+          "section_number": "19.2.1",
+          "title": "19.2.1 Local Area Networks (LANs)",
+          "start_page": 720,
+          "end_page": 720
+        },
+        {
+          "section_number": "19.2.2",
+          "title": "19.2.2 Connected Networks and the Internet",
+          "start_page": 721,
+          "end_page": 721
+        },
+        {
+          "section_number": "19.2.3",
+          "title": "19.2.3 Bus Networks",
+          "start_page": 721,
+          "end_page": 721
+        },
+        {
+          "section_number": "19.2.4",
+          "title": "19.2.4 Wireless Networks",
+          "start_page": 722,
+          "end_page": 722
+        },
+        {
+          "section_number": "19.2.5",
+          "title": "19.2.5 Fully-Distributed Networks: DHTs and Unstructured P2P Networks",
+          "start_page": 722,
+          "end_page": 722
+        },
+        {
+          "section_number": "19.2.6",
+          "title": "19.2.6 Software-Defined Networking and Network Function Virtualisation",
+          "start_page": 722,
+          "end_page": 722
+        },
+        {
+          "section_number": "19.3",
+          "title": "19.3 Network Protocols and Their Security",
+          "start_page": 723,
+          "end_page": 741
+        },
+        {
+          "section_number": "19.3.1",
+          "title": "19.3.1 Security at the Application Layer",
+          "start_page": 724,
+          "end_page": 727
+        },
+        {
+          "section_number": "19.3.1.1",
+          "title": "19.3.1.1 Email and Messaging Security",
+          "start_page": 724,
+          "end_page": 724
+        },
+        {
+          "section_number": "19.3.1.2",
+          "title": "19.3.1.2 Hyper Text Transfer Protocol Secure (HTTPS)",
+          "start_page": 725,
+          "end_page": 725
+        },
+        {
+          "section_number": "19.3.1.3",
+          "title": "19.3.1.3 DNS Security",
+          "start_page": 725,
+          "end_page": 725
+        },
+        {
+          "section_number": "19.3.1.4",
+          "title": "19.3.1.4 Network Time Protocol (NTP) Security",
+          "start_page": 726,
+          "end_page": 726
+        },
+        {
+          "section_number": "19.3.1.5",
+          "title": "19.3.1.5 DHT Security",
+          "start_page": 726,
+          "end_page": 726
+        },
+        {
+          "section_number": "19.3.1.6",
+          "title": "19.3.1.6 Anonymous and Censorship-Free Communication",
+          "start_page": 727,
+          "end_page": 727
+        },
+        {
+          "section_number": "19.3.2",
+          "title": "19.3.2 Security at the Transport Layer",
+          "start_page": 728,
+          "end_page": 731
+        },
+        {
+          "section_number": "19.3.2.1",
+          "title": "19.3.2.1 TLS (Transport Layer Security)",
+          "start_page": 728,
+          "end_page": 729
+        },
+        {
+          "section_number": "19.3.2.2",
+          "title": "19.3.2.2 Public Key Infrastructure",
+          "start_page": 730,
+          "end_page": 730
+        },
+        {
+          "section_number": "19.3.2.3",
+          "title": "19.3.2.3 TCP Security",
+          "start_page": 730,
+          "end_page": 730
+        },
+        {
+          "section_number": "19.3.2.4",
+          "title": "19.3.2.4 UDP Security",
+          "start_page": 731,
+          "end_page": 731
+        },
+        {
+          "section_number": "19.3.2.5",
+          "title": "19.3.2.5 QUIC",
+          "start_page": 732,
+          "end_page": 732
+        },
+        {
+          "section_number": "19.3.3",
+          "title": "19.3.3 Security at the Internet Layer",
+          "start_page": 732,
+          "end_page": 736
+        },
+        {
+          "section_number": "19.3.3.1",
+          "title": "19.3.3.1 IPv4 Security",
+          "start_page": 732,
+          "end_page": 734
+        },
+        {
+          "section_number": "19.3.3.2",
+          "title": "19.3.3.2 IPv6 Security",
+          "start_page": 735,
+          "end_page": 735
+        },
+        {
+          "section_number": "19.3.3.3",
+          "title": "19.3.3.3 Routing Security",
+          "start_page": 735,
+          "end_page": 735
+        },
+        {
+          "section_number": "19.3.3.4",
+          "title": "19.3.3.4 ICMP Security",
+          "start_page": 736,
+          "end_page": 736
+        },
+        {
+          "section_number": "19.3.4",
+          "title": "19.3.4 Security on the Link Layer",
+          "start_page": 737,
+          "end_page": 741
+        },
+        {
+          "section_number": "19.3.4.1",
+          "title": "19.3.4.1 Port-based Network Access Control (IEEE 802.1X)",
+          "start_page": 737,
+          "end_page": 737
+        },
+        {
+          "section_number": "19.3.4.2",
+          "title": "19.3.4.2 WAN Link-Layer Security",
+          "start_page": 738,
+          "end_page": 738
+        },
+        {
+          "section_number": "19.3.4.3",
+          "title": "19.3.4.3 Attacks On Ethernet Switches",
+          "start_page": 738,
+          "end_page": 738
+        },
+        {
+          "section_number": "19.3.4.4",
+          "title": "19.3.4.4 ARP / NDP",
+          "start_page": 739,
+          "end_page": 739
+        },
+        {
+          "section_number": "19.3.4.5",
+          "title": "19.3.4.5 Network Segmentation",
+          "start_page": 740,
+          "end_page": 740
+        },
+        {
+          "section_number": "19.3.4.6",
+          "title": "19.3.4.6 Wireless Security",
+          "start_page": 740,
+          "end_page": 740
+        },
+        {
+          "section_number": "19.3.4.7",
+          "title": "19.3.4.7 Bus Security",
+          "start_page": 741,
+          "end_page": 741
+        },
+        {
+          "section_number": "19.4",
+          "title": "19.4 Network Security Tools",
+          "start_page": 742,
+          "end_page": 747
+        },
+        {
+          "section_number": "19.4.1",
+          "title": "19.4.1 Firewalling",
+          "start_page": 743,
+          "end_page": 743
+        },
+        {
+          "section_number": "19.4.2",
+          "title": "19.4.2 Intrusion Detection and Prevention Systems",
+          "start_page": 744,
+          "end_page": 744
+        },
+        {
+          "section_number": "19.4.3",
+          "title": "19.4.3 Network Security Monitoring",
+          "start_page": 745,
+          "end_page": 745
+        },
+        {
+          "section_number": "19.4.4",
+          "title": "19.4.4 SDN and NFV Security",
+          "start_page": 746,
+          "end_page": 746
+        },
+        {
+          "section_number": "19.4.5",
+          "title": "19.4.5 Network Access Control",
+          "start_page": 747,
+          "end_page": 747
+        },
+        {
+          "section_number": "19.4.6",
+          "title": "19.4.6 Zero Trust Networking",
+          "start_page": 747,
+          "end_page": 747
+        },
+        {
+          "section_number": "19.4.7",
+          "title": "19.4.7 DoS Countermeasures",
+          "start_page": 748,
+          "end_page": 748
+        },
+        {
+          "section_number": "19.5",
+          "title": "19.5 Conclusion",
+          "start_page": 748,
+          "end_page": 752
+        },
+        {
+          "section_number": "19.5.1",
+          "title": "19.5.1 The Art of Secure Networking",
+          "start_page": 749,
+          "end_page": 749
+        },
+        {
+          "section_number": "19.5.2",
+          "title": "19.5.2 Further Network Security Topics",
+          "start_page": 749,
+          "end_page": 752
+        }
+      ]
+    },
+    {
+      "ka_code": "E19",
+      "official_title": "Hardware Security",
+      "category": "Infrastructure Security",
+      "start_page": 753,
+      "end_page": 778,
+      "sections": [
+        {
+          "section_number": "20.1",
+          "title": "20.1 Hardware design cycle and its link to hardware security",
+          "start_page": 754,
+          "end_page": 757
+        },
+        {
+          "section_number": "20.1.1",
+          "title": "20.1.1 Short background on the hardware design process",
+          "start_page": 754,
+          "end_page": 754
+        },
+        {
+          "section_number": "20.1.2",
+          "title": "20.1.2 Root of trust",
+          "start_page": 755,
+          "end_page": 755
+        },
+        {
+          "section_number": "20.1.3",
+          "title": "20.1.3 Threat model",
+          "start_page": 756,
+          "end_page": 756
+        },
+        {
+          "section_number": "20.1.4",
+          "title": "20.1.4 Root of trust, threat model and hardware design abstraction layers",
+          "start_page": 757,
+          "end_page": 757
+        },
+        {
+          "section_number": "20.2",
+          "title": "20.2 Measuring hardware security",
+          "start_page": 758,
+          "end_page": 759
+        },
+        {
+          "section_number": "20.2.1",
+          "title": "20.2.1 FIPS140-2",
+          "start_page": 759,
+          "end_page": 759
+        },
+        {
+          "section_number": "20.2.2",
+          "title": "20.2.2 Common criteria and EMVCo",
+          "start_page": 759,
+          "end_page": 759
+        },
+        {
+          "section_number": "20.2.3",
+          "title": "20.2.3 SESIP: Security Evaluation Standard for IoT Platforms",
+          "start_page": 760,
+          "end_page": 760
+        },
+        {
+          "section_number": "20.3",
+          "title": "20.3 Secure Platforms",
+          "start_page": 760,
+          "end_page": 761
+        },
+        {
+          "section_number": "20.3.1",
+          "title": "20.3.1 HSM Hardware Security Module",
+          "start_page": 761,
+          "end_page": 761
+        },
+        {
+          "section_number": "20.3.2",
+          "title": "20.3.2 Secure Element and Smartcard",
+          "start_page": 761,
+          "end_page": 761
+        },
+        {
+          "section_number": "20.3.3",
+          "title": "20.3.3 Trusted Platform Module (TPM)",
+          "start_page": 762,
+          "end_page": 762
+        },
+        {
+          "section_number": "20.4",
+          "title": "20.4 Hardware support for software security at architecture level",
+          "start_page": 762,
+          "end_page": 766
+        },
+        {
+          "section_number": "20.4.1",
+          "title": "20.4.1 Trusted Execution Environment (TEE)",
+          "start_page": 764,
+          "end_page": 764
+        },
+        {
+          "section_number": "20.4.2",
+          "title": "20.4.2 IBM 4758 Secure coprocessor",
+          "start_page": 765,
+          "end_page": 765
+        },
+        {
+          "section_number": "20.4.3",
+          "title": "20.4.3 ARM Trustzone",
+          "start_page": 765,
+          "end_page": 765
+        },
+        {
+          "section_number": "20.4.4",
+          "title": "20.4.4 Protected Module Architectures and HWSW co-design solutions",
+          "start_page": 765,
+          "end_page": 765
+        },
+        {
+          "section_number": "20.4.5",
+          "title": "20.4.5 Light-weight and individual solutions",
+          "start_page": 766,
+          "end_page": 766
+        },
+        {
+          "section_number": "20.5",
+          "title": "20.5 Hardware design for cryptographic algorithms at RTL level",
+          "start_page": 767,
+          "end_page": 768
+        },
+        {
+          "section_number": "20.5.1",
+          "title": "20.5.1 Design process from RTL to ASIC or FPGA",
+          "start_page": 767,
+          "end_page": 767
+        },
+        {
+          "section_number": "20.5.2",
+          "title": "20.5.2 Cryptographic algorithms at RTL level",
+          "start_page": 768,
+          "end_page": 768
+        },
+        {
+          "section_number": "20.6",
+          "title": "20.6 Side-channel attacks, fault attacks and countermeasures",
+          "start_page": 769,
+          "end_page": 772
+        },
+        {
+          "section_number": "20.6.1",
+          "title": "20.6.1 Attacks",
+          "start_page": 769,
+          "end_page": 770
+        },
+        {
+          "section_number": "20.6.2",
+          "title": "20.6.2 Countermeasures",
+          "start_page": 771,
+          "end_page": 772
+        },
+        {
+          "section_number": "20.7",
+          "title": "20.7 Entropy generating building blocks: random numbers, physically unclonable functions",
+          "start_page": 773,
+          "end_page": 775
+        },
+        {
+          "section_number": "20.7.1",
+          "title": "20.7.1 Random number generation",
+          "start_page": 773,
+          "end_page": 774
+        },
+        {
+          "section_number": "20.7.2",
+          "title": "20.7.2 Physically Unclonable Functions",
+          "start_page": 775,
+          "end_page": 775
+        },
+        {
+          "section_number": "20.8",
+          "title": "20.8 Hardware design process",
+          "start_page": 776,
+          "end_page": 777
+        },
+        {
+          "section_number": "20.8.1",
+          "title": "20.8.1 Design and fabrication of silicon integrated circuits",
+          "start_page": 776,
+          "end_page": 776
+        },
+        {
+          "section_number": "20.8.2",
+          "title": "20.8.2 Trojan circuits",
+          "start_page": 777,
+          "end_page": 777
+        },
+        {
+          "section_number": "20.8.3",
+          "title": "20.8.3 Circuit level techniques",
+          "start_page": 777,
+          "end_page": 777
+        },
+        {
+          "section_number": "20.8.4",
+          "title": "20.8.4 Board Level Security",
+          "start_page": 777,
+          "end_page": 777
+        },
+        {
+          "section_number": "20.8.5",
+          "title": "20.8.5 Time",
+          "start_page": 778,
+          "end_page": 778
+        },
+        {
+          "section_number": "20.9",
+          "title": "20.9 Conclusion",
+          "start_page": 778,
+          "end_page": 778
+        }
+      ]
+    },
+    {
+      "ka_code": "E20",
+      "official_title": "Cyber-Physical Systems Security",
+      "category": "Infrastructure Security",
+      "start_page": 779,
+      "end_page": 812,
+      "sections": [
+        {
+          "section_number": "21.1",
+          "title": "21.1 Cyber-Physical Systems and their Security Risks",
+          "start_page": 780,
+          "end_page": 789
+        },
+        {
+          "section_number": "21.1.1",
+          "title": "21.1.1 Characteristics of CPS",
+          "start_page": 782,
+          "end_page": 782
+        },
+        {
+          "section_number": "21.1.2",
+          "title": "21.1.2 Protections Against Natural Events and Accidents",
+          "start_page": 783,
+          "end_page": 785
+        },
+        {
+          "section_number": "21.1.3",
+          "title": "21.1.3 Security and Privacy Concerns",
+          "start_page": 786,
+          "end_page": 789
+        },
+        {
+          "section_number": "21.1.3.1",
+          "title": "21.1.3.1 Attacks Against CPSs",
+          "start_page": 786,
+          "end_page": 787
+        },
+        {
+          "section_number": "21.1.3.2",
+          "title": "21.1.3.2 High-Profile, Real-World Attacks Against CPSs",
+          "start_page": 788,
+          "end_page": 789
+        },
+        {
+          "section_number": "21.2",
+          "title": "21.2 Crosscutting Security",
+          "start_page": 790,
+          "end_page": 795
+        },
+        {
+          "section_number": "21.2.1",
+          "title": "21.2.1 Preventing Attacks",
+          "start_page": 790,
+          "end_page": 791
+        },
+        {
+          "section_number": "21.2.2",
+          "title": "21.2.2 Detecting Attacks",
+          "start_page": 792,
+          "end_page": 793
+        },
+        {
+          "section_number": "21.2.3",
+          "title": "21.2.3 Mitigating Attacks",
+          "start_page": 794,
+          "end_page": 795
+        },
+        {
+          "section_number": "21.3",
+          "title": "21.3 CPS Domains",
+          "start_page": 796,
+          "end_page": 805
+        },
+        {
+          "section_number": "21.3.1",
+          "title": "21.3.1 Industrial Control Systems",
+          "start_page": 797,
+          "end_page": 798
+        },
+        {
+          "section_number": "21.3.2",
+          "title": "21.3.2 Electric Power Grids",
+          "start_page": 799,
+          "end_page": 801
+        },
+        {
+          "section_number": "21.3.2.1",
+          "title": "21.3.2.1 Smart Grids",
+          "start_page": 799,
+          "end_page": 801
+        },
+        {
+          "section_number": "21.3.3",
+          "title": "21.3.3 Transportation Systems and Autonomous Vehicles",
+          "start_page": 802,
+          "end_page": 802
+        },
+        {
+          "section_number": "21.3.3.1",
+          "title": "21.3.3.1 Ground, Air, and Sea Vehicles",
+          "start_page": 802,
+          "end_page": 802
+        },
+        {
+          "section_number": "21.3.4",
+          "title": "21.3.4 Robotics and Advanced Manufacturing",
+          "start_page": 803,
+          "end_page": 803
+        },
+        {
+          "section_number": "21.3.5",
+          "title": "21.3.5 Medical Devices",
+          "start_page": 804,
+          "end_page": 804
+        },
+        {
+          "section_number": "21.3.6",
+          "title": "21.3.6 The Internet of Things",
+          "start_page": 805,
+          "end_page": 805
+        },
+        {
+          "section_number": "21.4",
+          "title": "21.4 Policy and Political Aspects of CPS Security",
+          "start_page": 806,
+          "end_page": 812
+        },
+        {
+          "section_number": "21.4.1",
+          "title": "21.4.1 Incentives and Regulation",
+          "start_page": 806,
+          "end_page": 806
+        },
+        {
+          "section_number": "21.4.2",
+          "title": "21.4.2 Cyber-Conflict",
+          "start_page": 807,
+          "end_page": 808
+        },
+        {
+          "section_number": "21.4.3",
+          "title": "21.4.3 Industry Practices and Standards",
+          "start_page": 809,
+          "end_page": 812
+        }
+      ]
+    },
+    {
+      "ka_code": "E21",
+      "official_title": "Physical Layer & Telecommunications Security",
+      "category": "Infrastructure Security",
+      "start_page": 813,
+      "end_page": 840,
+      "sections": [
+        {
+          "section_number": "22.1",
+          "title": "22.1 Physical Layer Schemes for Confidentiality, Integrity and Access Control",
+          "start_page": 815,
+          "end_page": 818
+        },
+        {
+          "section_number": "22.1.1",
+          "title": "22.1.1 Key Establishment based on Channel Reciprocity",
+          "start_page": 815,
+          "end_page": 815
+        },
+        {
+          "section_number": "22.1.2",
+          "title": "22.1.2 MIMO-supported Approaches: Orthogonal Blinding, Zero-Forcing",
+          "start_page": 816,
+          "end_page": 816
+        },
+        {
+          "section_number": "22.1.3",
+          "title": "22.1.3 Secrecy Capacity",
+          "start_page": 816,
+          "end_page": 816
+        },
+        {
+          "section_number": "22.1.4",
+          "title": "22.1.4 Friendly Jamming",
+          "start_page": 817,
+          "end_page": 817
+        },
+        {
+          "section_number": "22.1.5",
+          "title": "22.1.5 Using Physical Layer to Protect Data Integrity",
+          "start_page": 818,
+          "end_page": 818
+        },
+        {
+          "section_number": "22.1.6",
+          "title": "22.1.6 Low probability of intercept and Covert Communication",
+          "start_page": 818,
+          "end_page": 818
+        },
+        {
+          "section_number": "22.2",
+          "title": "22.2 Jamming and Jamming-Resilient Communication",
+          "start_page": 819,
+          "end_page": 820
+        },
+        {
+          "section_number": "22.2.1",
+          "title": "22.2.1 Coordinated Spread Spectrum Techniques",
+          "start_page": 819,
+          "end_page": 819
+        },
+        {
+          "section_number": "22.2.2",
+          "title": "22.2.2 Uncoordinated Spread Spectrum Techniques",
+          "start_page": 820,
+          "end_page": 820
+        },
+        {
+          "section_number": "22.2.3",
+          "title": "22.2.3 Signal Annihilation and Overshadowing",
+          "start_page": 821,
+          "end_page": 821
+        },
+        {
+          "section_number": "22.3",
+          "title": "22.3 Physical-Layer Identification",
+          "start_page": 821,
+          "end_page": 824
+        },
+        {
+          "section_number": "22.3.1",
+          "title": "22.3.1 Device under Identification",
+          "start_page": 822,
+          "end_page": 822
+        },
+        {
+          "section_number": "22.3.2",
+          "title": "22.3.2 Identification Signals",
+          "start_page": 823,
+          "end_page": 823
+        },
+        {
+          "section_number": "22.3.3",
+          "title": "22.3.3 Device Fingerprints",
+          "start_page": 824,
+          "end_page": 824
+        },
+        {
+          "section_number": "22.3.4",
+          "title": "22.3.4 Attacks on Physical Layer Identification",
+          "start_page": 824,
+          "end_page": 824
+        },
+        {
+          "section_number": "22.4",
+          "title": "22.4 Distance Bounding and Secure Positioning",
+          "start_page": 825,
+          "end_page": 829
+        },
+        {
+          "section_number": "22.4.1",
+          "title": "22.4.1 Distance Bounding Protocols",
+          "start_page": 825,
+          "end_page": 825
+        },
+        {
+          "section_number": "22.4.2",
+          "title": "22.4.2 Distance Measurement Techniques",
+          "start_page": 826,
+          "end_page": 826
+        },
+        {
+          "section_number": "22.4.3",
+          "title": "22.4.3 Physical Layer Attacks on Secure Distance Measurement",
+          "start_page": 827,
+          "end_page": 828
+        },
+        {
+          "section_number": "22.4.4",
+          "title": "22.4.4 Secure Positioning",
+          "start_page": 829,
+          "end_page": 829
+        },
+        {
+          "section_number": "22.5",
+          "title": "22.5 Compromising Emanations and Sensor Spoofing",
+          "start_page": 830,
+          "end_page": 831
+        },
+        {
+          "section_number": "22.5.1",
+          "title": "22.5.1 Compromising Emanations",
+          "start_page": 830,
+          "end_page": 830
+        },
+        {
+          "section_number": "22.5.2",
+          "title": "22.5.2 Sensor Compromise",
+          "start_page": 831,
+          "end_page": 831
+        },
+        {
+          "section_number": "22.6",
+          "title": "22.6 Physical Layer Security of Selected Communication Technologies",
+          "start_page": 832,
+          "end_page": 840
+        },
+        {
+          "section_number": "22.6.1",
+          "title": "22.6.1 Near-field communication (NFC)",
+          "start_page": 832,
+          "end_page": 832
+        },
+        {
+          "section_number": "22.6.2",
+          "title": "22.6.2 Air Traffic Communication Networks",
+          "start_page": 833,
+          "end_page": 833
+        },
+        {
+          "section_number": "22.6.3",
+          "title": "22.6.3 Cellular Networks",
+          "start_page": 834,
+          "end_page": 835
+        },
+        {
+          "section_number": "22.6.4",
+          "title": "22.6.4 GNSS Security and Spoofing Attacks",
+          "start_page": 836,
+          "end_page": 840
+        }
+      ]
+    }
+  ]
+}

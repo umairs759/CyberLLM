@@ -1,0 +1,81 @@
+{
+  "comparison_date": "2026-12-01",
+  "legacy_engine_identifier": "cybok-engine-v1.1.0",
+  "legacy_nodes": 32,
+  "legacy_nodes_by_knowledge_area": {
+    "A1": 4,
+    "A2": 1,
+    "A3": 2,
+    "A4": 1,
+    "B5": 2,
+    "B6": 2,
+    "B7": 1,
+    "B8": 1,
+    "C10": 1,
+    "C11": 1,
+    "C12": 1,
+    "C13": 2,
+    "C9": 1,
+    "D14": 1,
+    "D15": 2,
+    "D16": 1,
+    "E17": 1,
+    "E18": 3,
+    "E19": 1,
+    "E20": 2,
+    "E21": 1
+  },
+  "legacy_nodes_missing_areas": [],
+  "invalid_legacy_knowledge_area_codes": [],
+  "duplicate_node_ids": 0,
+  "v1_2_source_metadata": {
+    "doc_key": "cybok_v1_2_0",
+    "version": "1.2.0",
+    "sha256": "4fac5cd0ada7e9b17c23b1db20d5ba7776defc1eb1453f8160804607d5e97b94",
+    "license_type": "OGL-3.0",
+    "relative_path": "knowledge_sources/licensed/CyBOK_v1.2.0.pdf",
+    "is_restricted": false
+  },
+  "database_source_metadata": {
+    "version": "1.2.0",
+    "sha256": "4fac5cd0ada7e9b17c23b1db20d5ba7776defc1eb1453f8160804607d5e97b94",
+    "license_type": "OGL-3.0",
+    "is_restricted": false
+  },
+  "v1_2_knowledge_area_count": 21,
+  "indexed_knowledge_area_count": 21,
+  "legacy_vs_v1_2_metadata_mismatches": [
+    {
+      "ka_code": "E20",
+      "legacy_title": "Cyber-Physical Systems (CPS) / ICS-SCADA",
+      "official_v1_2_title": "Cyber-Physical Systems Security",
+      "legacy_category": "Infrastructure Security",
+      "official_v1_2_category": "Infrastructure Security"
+    }
+  ],
+  "database_integrity": "ok",
+  "duplicate_chunk_hash_excess_rows": 0,
+  "chunk_source_reference_page_mismatches": 0,
+  "provenance_limit": "No source PDF or per-node citations for the legacy ontology were found. Its declared v1.1.0 label cannot be mapped or certified node-by-node against v1.2.0. The local v1.2.0 index is a separate source.",
+  "content_action": "No legacy ontology node content or existing database record was modified or relabeled. One verifiable terminology correction supported by the indexed CyBOK v1.2.0 taxonomy was applied: E20 title corrected from \"Cyber-Physical Systems (CPS) / ICS-SCADA\" to \"Cyber-Physical Systems Security\" (v1.2.0 official title; category unchanged, so the mismatch is resolved).",
+  "corrections_applied": [
+    {
+      "ka_code": "E20",
+      "previous_title": "Cyber-Physical Systems (CPS) / ICS-SCADA",
+      "corrected_title": "Cyber-Physical Systems Security",
+      "category": "Infrastructure Security",
+      "category_matches": true,
+      "resolved": true,
+      "supported_by": "CyBOK v1.2.0 indexed taxonomy",
+      "files": [
+        "services/knowledge_engine.py",
+        "data/knowledge/cybok/cybok_index.json"
+      ]
+    }
+  ],
+  "taxonomy_version_recorded": {
+    "field": "taxonomy_version",
+    "value": "1.2.0",
+    "file": "services/knowledge_engine.py"
+  }
+}

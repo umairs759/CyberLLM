@@ -1,0 +1,50 @@
+{
+  "note_id": "A4_privacy_online_rights",
+  "topic": "Privacy & Online Rights",
+  "definition": "Privacy & Online Rights (A4) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Human, Organisational & Regulatory Aspects' category. INTRODUCTION The pervasiveness of data collection, processing, and dissemination raises severe privacy concerns regarding individual and societal harms. Information leaks may cause physical or psychological damage to individuals, e.g., when published information can be used by thieves to infer when users are not home, by enemies to \ufb01nd out weak points to launch attacks on users or by advertising companies to build pro\ufb01les and in\ufb02uence users. On a large scale, the use of this information can be used to in\ufb02uence society as a whole, causing irreversible harm to democracy.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 215\u2013241 across 17 indexed sections. uce system designers to the concepts and tech- nologies that are used to engineer systems that inherently protect users\u2019 privacy. We aim to provide designers with the ability to identify privacy problems, to describe them from a technical perspective, and to select adequate technologies to eliminate, or at least, mitigate these problems. Privacy is recognised as a fundamental human right [ 128]: \u201cNo one shall be subjected to arbitrary interference with his privacy, family, home or correspondence, nor to attacks upon his honour and reputation\u201d.",
+  "important_terminology": [
+    "Privacy as Confidentiality",
+    "Data Confidentiality",
+    "Cryptography-based access control",
+    "Obfuscation-based inference control",
+    "Metadata Confidentiality",
+    "Privacy as Control"
+  ],
+  "technical_concepts": [
+    "5.1 Privacy as Confidentiality (pp. 218\u2013230)",
+    "5.1.1 Data Confidentiality (pp. 218\u2013226)",
+    "5.1.1.1 Cryptography-based access control (pp. 218\u2013221)",
+    "5.1.1.2 Obfuscation-based inference control (pp. 222\u2013226)",
+    "5.1.2 Metadata Confidentiality (pp. 227\u2013230)",
+    "5.2 Privacy as Control (pp. 231\u2013232)",
+    "5.2.1 Support for privacy settings configuration (pp. 231\u2013231)",
+    "5.2.2 Support for privacy policy negotiation (pp. 232\u2013232)"
+  ],
+  "defensive_applications": [
+    "Data minimization",
+    "Differential privacy & anonymization",
+    "Privacy-by-design architecture reviews"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK A4 section '5.1 Privacy as Confidentiality' (p.218)",
+    "Referenced in CyBOK A4 section '5.1.1 Data Confidentiality' (p.218)",
+    "Referenced in CyBOK A4 section '5.1.1.1 Cryptography-based access control' (p.218)"
+  ],
+  "common_misconceptions": [
+    "Removing direct identifiers (names/emails) alone rarely prevents re-identification."
+  ],
+  "related_cybersecurity_topics": [
+    "Law & Regulation (A2)",
+    "Cryptography (C9)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "A4 \u2014 Privacy & Online Rights (Human, Organisational & Regulatory Aspects)",
+  "page_reference": "pp. 215\u2013241",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "note_id": "C10_operating_systems_virtualisation_security",
+  "topic": "Operating Systems & Virtualisation Security",
+  "definition": "Operating Systems & Virtualisation Security (C10) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Systems Security' category. INTRODUCTION In this Knowledge Area, we introduce the principles, primitives and practices for ensuring security at the operating system and hypervisor levels. We shall see that the challenges related to operating system security have evolved over the past few decades, even if the principles have stayed mostly the same. For instance, when few people had their own computers and most computing was done on multi-user (often mainframe-based) computer systems with limited connectivity, security was mostly focused on isolating users or classes of users from each other 1.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 401\u2013436 across 23 indexed sections. a few other security domains in recent years, we still have the kernel, user processes and virtual machines as the main security domains today. However, the threats have evolved tremendously, and in response, so have the security mechanisms. As we shall see, some operating systems (e.g., in embedded devices) do not have any notion of security domains whatsoever, but most distinguish between multiple security domains such as the kernel, user processes and trusted execution environments.",
+  "important_terminology": [
+    "Attacker model",
+    "The role of operating systems and their design in security",
+    "Operating System Security Principles and Models",
+    "Security principles in operating systems",
+    "Security models in operating systems",
+    "Primitives for Isolation and Mediation"
+  ],
+  "technical_concepts": [
+    "11.1 Attacker model (pp. 403\u2013406)",
+    "11.2 The role of operating systems and their design in security (pp. 407\u2013409)",
+    "11.3 Operating System Security Principles and Models (pp. 410\u2013412)",
+    "11.3.1 Security principles in operating systems (pp. 411\u2013411)",
+    "11.3.2 Security models in operating systems (pp. 412\u2013412)",
+    "11.4 Primitives for Isolation and Mediation (pp. 413\u2013425)",
+    "11.4.1 Authentication and identification (pp. 414\u2013414)",
+    "11.4.2 Access control lists (pp. 414\u2013415)"
+  ],
+  "defensive_applications": [
+    "Kernel hardening & ASLR/DEP",
+    "Least-privilege containers & hypervisors",
+    "Mandatory Access Control (SELinux/AppArmor)"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK C10 section '11.1 Attacker model' (p.403)",
+    "Referenced in CyBOK C10 section '11.2 The role of operating systems and their design in security' (p.407)",
+    "Referenced in CyBOK C10 section '11.3 Operating System Security Principles and Models' (p.410)"
+  ],
+  "common_misconceptions": [
+    "Containers do not provide the same isolation boundary as hardware-virtualized VMs by default."
+  ],
+  "related_cybersecurity_topics": [
+    "Software Security (D14)",
+    "Hardware Security (E19)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "C10 \u2014 Operating Systems & Virtualisation Security (Systems Security)",
+  "page_reference": "pp. 401\u2013436",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

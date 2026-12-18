@@ -1,0 +1,42 @@
+{
+  "note_id": "B6_adversarial_behaviours",
+  "topic": "Adversarial Behaviours",
+  "definition": "Adversarial Behaviours (B6) is a core Knowledge Area in The Cyber Security Body of Knowledge (CyBOK) v1.2.0 within the 'Attacks & Defences' category. INTRODUCTION The technological advancements witnessed by our society in recent decades have brought improvements in our quality of life, but they have also created a number of opportunities for attackers to cause harm. Before the Internet revolution, most crime and malicious activity generally required a victim and a perpetrator to come into physical contact, and this limited the reach that malicious parties had. Technology has removed the need for physical contact to perform many types of crime, and now attackers can reach victims anywhere in the world, as long as they are connected to the Internet.",
+  "explanation": "In CyBOK v1.2.0, this Knowledge Area spans pages 267\u2013294 across 3 indexed sections. motivations and capabilities, and then move on to the technological and human elements that adversaries require to run a successful operation. We then discuss a number of frameworks that have been proposed to model malicious operations. Since adversarial behaviours are not a purely technical topic, we draw from research in a number of \ufb01elds (computer science, criminology, war studies).",
+  "important_terminology": [
+    "A Characterisation of Adversaries",
+    "The Elements of a Malicious Operation",
+    "Models to Understand Malicious Operations"
+  ],
+  "technical_concepts": [
+    "7.1 A Characterisation of Adversaries (pp. 268\u2013278)",
+    "7.2 The Elements of a Malicious Operation (pp. 279\u2013285)",
+    "7.3 Models to Understand Malicious Operations (pp. 286\u2013294)"
+  ],
+  "defensive_applications": [
+    "MITRE ATT&CK threat-informed defense",
+    "Threat hunting hypotheses",
+    "Deception & honeytokens"
+  ],
+  "practical_examples": [
+    "Referenced in CyBOK B6 section '7.1 A Characterisation of Adversaries' (p.268)",
+    "Referenced in CyBOK B6 section '7.2 The Elements of a Malicious Operation' (p.279)",
+    "Referenced in CyBOK B6 section '7.3 Models to Understand Malicious Operations' (p.286)"
+  ],
+  "common_misconceptions": [
+    "Attackers rarely rely solely on zero-days; misconfigurations and stolen credentials dominate."
+  ],
+  "related_cybersecurity_topics": [
+    "Malware & Attack Technologies (B5)",
+    "Security Operations & Incident Management (B7)"
+  ],
+  "source_document": "The Cyber Security Body of Knowledge (CyBOK) v1.2.0 (OGL-3.0)",
+  "chapter_or_knowledge_area": "B6 \u2014 Adversarial Behaviours (Attacks & Defences)",
+  "page_reference": "pp. 267\u2013294",
+  "verification_status": {
+    "core_definition_and_sections": "SOURCE_SUPPORTED",
+    "defensive_applications_and_misconceptions": "GENERAL_MODEL_KNOWLEDGE",
+    "attribution": "CyBOK Version 1.2.0 \u00a9 Crown Copyright, The National Cyber Security Centre 2026, licensed under the Open Government Licence: http://www.nationalarchives.gov.uk/doc/open-government-licence/."
+  },
+  "generated_at": "2026-11-30T16:51:46.204057+00:00"
+}

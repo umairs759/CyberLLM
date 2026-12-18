@@ -1,0 +1,219 @@
+{
+  "document": "CyBOK Version 1.2.0",
+  "sha256": "4fac5cd0ada7e9b17c23b1db20d5ba7776defc1eb1453f8160804607d5e97b94",
+  "page_count": 1115,
+  "review_method": "Rendered all 23 low-text pages from the local PDF and inspected a labelled contact sheet. Full-resolution pages 243 and 294 were also inspected to verify divider and blank-page appearance.",
+  "reviewed_pages": 23,
+  "unreviewed_pages": 0,
+  "pages_with_tables_or_figures": 0,
+  "pages_with_missed_technical_content": 0,
+  "page_reviews": [
+    {
+      "page_number": 10,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 26,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 46,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 62,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 64,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 243,
+      "review_status": "VISUALLY_REVIEWED_SECTION_DIVIDER",
+      "visual_observation": "Section divider: \u201cII Attacks & Defences\u201d.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 244,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 294,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 332,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 363,
+      "review_status": "VISUALLY_REVIEWED_SECTION_DIVIDER",
+      "visual_observation": "Section divider: \u201cIII Systems Security\u201d.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 364,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 400,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 436,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 468,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 508,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 540,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 568,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 602,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 664,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 752,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 841,
+      "review_status": "VISUALLY_REVIEWED_SECTION_DIVIDER",
+      "visual_observation": "Section divider: \u201cVI Appendix\u201d.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 842,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    },
+    {
+      "page_number": 1034,
+      "review_status": "VISUALLY_REVIEWED_BLANK",
+      "visual_observation": "Visually blank page; no body text, table, figure, diagram, or technical material observed.",
+      "table_present": false,
+      "figure_or_diagram_present": false,
+      "technical_content_missed_by_text_extraction": false,
+      "remaining_gap": false
+    }
+  ]
+}

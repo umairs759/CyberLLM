@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberGPT Privacy &amp; Data Retention</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <main class="privacy-page" style="max-width: 850px; margin: 3rem auto; padding: 2rem; color: #f5f5f5;">
+    <a href="/">← Back to CyberGPT</a>
+    <h1>Privacy and data retention</h1>
+    <p>This notice describes what this application does with information you submit. Use synthetic or authorized data in this training tool.</p>
+
+    <h2>Chat messages and attachments</h2>
+    <p>Chat messages and text from attachments are processed by this application. A chat attachment is read in your browser, limited by the interface, and included as untrusted message content. When an answer needs an AI provider, the prompt, relevant conversation context, attached text, and any chosen BYOK key are sent from CyberGPT to the configured NVIDIA NIM endpoint. Provider-side handling is governed by NVIDIA's terms and settings. Offline local knowledge answers may avoid an LLM request.</p>
+    <p>On a local development run, conversation history stays in process memory and is removed on restart, explicit clear, expiry, or capacity eviction. A properly configured production deployment stores at most 10 messages per opaque browser session in Redis with a two-hour expiry. The signed HttpOnly browser cookie is refreshed while active and expires after two hours. The clear-history control removes the current browser session's server-side history and rotates its session identity.</p>
+
+    <h2>Provider keys</h2>
+    <p>A BYOK NVIDIA NIM key is held in page memory only, sent to CyberGPT with the chat request, and forwarded to NVIDIA NIM for inference. It is not placed in a URL or intentionally written to logs or server storage. It clears when the page reloads or closes. The page migrates and removes a legacy CyberGPT BYOK browser-storage entry when settings or chat next reads it. Same-origin script access can see page-held credentials, so use a dedicated key with limited permissions and do not enter keys for other providers.</p>
+
+    <h2>Password checks</h2>
+    <p>A candidate password is sent to this application's password-audit endpoint when you select Audit. The app computes the result locally on the server, does not pass it to NVIDIA, does not log or retain the candidate, and returns only its length and analysis; it does not echo the candidate password. Do not submit a real account password.</p>
+
+    <h2>Planner and browser storage</h2>
+    <p>Study Planner tasks are saved in this browser's localStorage and remain until you delete them or clear this site's browser data. They are not sent to the chat service. Recent-operation labels and the visible transcript are held in page memory and disappear on reload.</p>
+
+    <h2>Knowledge and diagnostics</h2>
+    <p>Retrieved passages are processed as untrusted evidence. Restricted-source passages are replaced with citation pointers. Public status endpoints return only coarse readiness information. Knowledge queries and chat context are sent to NVIDIA only when provider inference is used.</p>
+
+    <h2>Limits and deletion</h2>
+    <p>Clearing chat history deletes the current server-side conversation and visible chat view; it cannot remove information already sent to NVIDIA or guarantee provider-side deletion. In-memory development data ends on process restart. Production Redis retention requires the configured two-hour TTL; operators must also set Redis persistence/retention and backup policies. Planner data is controlled by your browser. This notice does not describe hosting-provider access logs, which must be configured and disclosed by the deployment operator.</p>
+  </main>
+</body>
+</html>

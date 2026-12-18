@@ -1,0 +1,86 @@
+services:
+  app:
+    build: .
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    env_file:
+      - deploy/staging.env
+    environment:
+      FLASK_ENV: production
+      FLASK_DEBUG: "0"
+      HOST: 0.0.0.0
+      PORT: "5000"
+      RATELIMIT_STORAGE_URL: redis://:${REDIS_PASSWORD:?set REDIS_PASSWORD in deploy/staging.env}@redis:6379/0
+      TRUST_PROXY: "1"
+      TRUSTED_HOSTS: ${STAGING_DOMAIN:?set STAGING_DOMAIN in deploy/staging.env}
+      ALLOWED_ORIGINS: https://${STAGING_DOMAIN:?set STAGING_DOMAIN in deploy/staging.env}
+      ENABLE_HSTS: "1"
+      REQUIRE_HTTPS: "1"
+      KNOWLEDGE_DB_PATH: knowledge/index/knowledge.db
+      KNOWLEDGE_BACKUP_DIR: knowledge/backups
+    volumes:
+      - ./knowledge/index:/app/knowledge/index
+      - ./knowledge/backups:/app/knowledge/backups
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; req=urllib.request.Request('http://127.0.0.1:5000/api/health', headers={'X-Forwarded-Proto':'https','X-Forwarded-Host':'${STAGING_DOMAIN}'}); urllib.request.urlopen(req, timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 4
+    expose:
+      - "5000"
+    networks:
+      - edge
+      - data
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["sh", "-c", "umask 077; printf 'appendonly yes\\nrequirepass %s\\n' \"$$REDIS_PASSWORD\" > /tmp/redis.conf; exec redis-server /tmp/redis.conf"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=\"$$REDIS_PASSWORD\" redis-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?set REDIS_PASSWORD in deploy/staging.env}
+    networks:
+      - data
+
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      STAGING_DOMAIN: ${STAGING_DOMAIN:?set STAGING_DOMAIN in deploy/staging.env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile.staging:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    networks:
+      - edge
+
+networks:
+  edge:
+  data:
+    internal: true
+
+volumes:
+  redis-data:
+  caddy-data:
+  caddy-config:

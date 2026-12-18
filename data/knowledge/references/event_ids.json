@@ -1,0 +1,142 @@
+{
+  "title": "Security Telemetry Event Catalog",
+  "source_name": "Microsoft Windows Security Auditing & Sysmon Documentation",
+  "source_url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/audit-security-events",
+  "last_verification_date": "2026-04-01",
+  "events": [
+    {
+      "id": 4624,
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "platform": "Windows",
+      "name": "Successful Logon",
+      "fields": [
+        "TargetUserName",
+        "LogonType",
+        "IpAddress",
+        "WorkstationName",
+        "LogonGuid"
+      ],
+      "description": "An account was successfully logged on. LogonType 2 = Interactive (console), 3 = Network (SMB/share), 10 = RemoteInteractive (RDP)."
+    },
+    {
+      "id": 4625,
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "platform": "Windows",
+      "name": "Failed Logon",
+      "fields": [
+        "TargetUserName",
+        "SubStatus",
+        "IpAddress",
+        "WorkstationName"
+      ],
+      "description": "An account failed to log on. SubStatus 0xC000006A = bad password; 0xC0000064 = user name does not exist; 0xC0000234 = user account locked out."
+    },
+    {
+      "id": 4672,
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "platform": "Windows",
+      "name": "Special Privileges Assigned",
+      "fields": [
+        "SubjectUserName",
+        "PrivilegeList"
+      ],
+      "description": "Special privileges assigned to new logon, typically SeDebugPrivilege, SeBackupPrivilege, or Administrator rights."
+    },
+    {
+      "id": 4688,
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "platform": "Windows",
+      "name": "A new process has been created",
+      "fields": [
+        "NewProcessName",
+        "CommandLine",
+        "ParentProcessName",
+        "SubjectUserName"
+      ],
+      "description": "Process creation. Crucial for identifying LOLBAS, suspicious PowerShell flags, and malware execution."
+    },
+    {
+      "id": 4720,
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "platform": "Windows",
+      "name": "A user account was created",
+      "fields": [
+        "TargetUserName",
+        "SubjectUserName"
+      ],
+      "description": "Persistence indicator: new local or domain user created."
+    },
+    {
+      "id": 7045,
+      "provider": "Service Control Manager",
+      "platform": "Windows",
+      "name": "A service was installed in the system",
+      "fields": [
+        "ServiceName",
+        "ImagePath",
+        "ServiceType",
+        "StartType"
+      ],
+      "description": "Persistence / privilege escalation indicator: new service installed."
+    },
+    {
+      "id": 1,
+      "provider": "Microsoft-Windows-Sysmon",
+      "platform": "Windows",
+      "name": "Sysmon Process Create",
+      "fields": [
+        "UtcTime",
+        "ProcessGuid",
+        "Image",
+        "CommandLine",
+        "CurrentDirectory",
+        "User",
+        "ParentImage",
+        "Hashes"
+      ],
+      "description": "Detailed process creation with full SHA256/MD5 hashes and parent process relationship."
+    },
+    {
+      "id": 3,
+      "provider": "Microsoft-Windows-Sysmon",
+      "platform": "Windows",
+      "name": "Sysmon Network Connect",
+      "fields": [
+        "UtcTime",
+        "Image",
+        "User",
+        "Protocol",
+        "SourceIp",
+        "DestinationIp",
+        "DestinationPort"
+      ],
+      "description": "Outbound or inbound TCP/UDP network connection made by a specific process."
+    },
+    {
+      "id": 10,
+      "provider": "Microsoft-Windows-Sysmon",
+      "platform": "Windows",
+      "name": "Sysmon ProcessAccess",
+      "fields": [
+        "SourceImage",
+        "TargetImage",
+        "GrantedAccess",
+        "CallTrace"
+      ],
+      "description": "Process opened another process handle. Crucial for detecting LSASS memory dumping (TargetImage lsass.exe)."
+    },
+    {
+      "id": 22,
+      "provider": "Microsoft-Windows-Sysmon",
+      "platform": "Windows",
+      "name": "Sysmon DNSEvent",
+      "fields": [
+        "QueryName",
+        "QueryStatus",
+        "QueryResults",
+        "Image"
+      ],
+      "description": "DNS lookup executed by a process. Crucial for detecting C2 domains and DNS tunneling."
+    }
+  ]
+}

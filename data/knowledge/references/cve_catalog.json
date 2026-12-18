@@ -1,0 +1,74 @@
+{
+  "CVE-2024-3094": {
+    "name": "XZ Utils Backdoor",
+    "cvss": 10.0,
+    "cwe": "CWE-506",
+    "description": "Malicious code injected into upstream tarballs of xz/liblzma leading to unauthorized SSH authentication bypass."
+  },
+  "CVE-2023-38606": {
+    "name": "Apple Operation Triangulation Zero-Click",
+    "cvss": 9.8,
+    "cwe": "CWE-20",
+    "description": "Hardware memory-mapped I/O registers bypass in Apple Silicon exploited via iMessage."
+  },
+  "CVE-2022-30190": {
+    "name": "Follina MSDT Remote Code Execution",
+    "cvss": 7.8,
+    "cwe": "CWE-94",
+    "description": "Microsoft Windows Support Diagnostic Tool (MSDT) vulnerability executing arbitrary PowerShell commands from Word documents."
+  },
+  "CVE-2022-22965": {
+    "name": "Spring4Shell Spring Framework RCE",
+    "cvss": 9.8,
+    "cwe": "CWE-94",
+    "description": "Remote code execution in Spring Framework via DataBinder class loader manipulation on Tomcat."
+  },
+  "CVE-2021-44228": {
+    "name": "Log4Shell Apache Log4j RCE",
+    "cvss": 10.0,
+    "cwe": "CWE-502",
+    "description": "JNDI lookup injection flaw in Apache Log4j 2 enabling unauthenticated remote code execution."
+  },
+  "CVE-2021-34527": {
+    "name": "PrintNightmare Windows Print Spooler RCE",
+    "cvss": 8.8,
+    "cwe": "CWE-269",
+    "description": "Privilege escalation and remote code execution in Windows Print Spooler service."
+  },
+  "CVE-2021-26855": {
+    "name": "ProxyLogon Microsoft Exchange SSRF",
+    "cvss": 9.8,
+    "cwe": "CWE-918",
+    "description": "Pre-authentication server-side request forgery in Microsoft Exchange Server used for webshell deployment."
+  },
+  "CVE-2020-1472": {
+    "name": "Zerologon Netlogon Elevation of Privilege",
+    "cvss": 10.0,
+    "cwe": "CWE-330",
+    "description": "Flaw in AES-CFB8 implementation in Netlogon protocol allowing domain administrator password reset."
+  },
+  "CVE-2019-0708": {
+    "name": "BlueKeep Windows Remote Desktop Protocol RCE",
+    "cvss": 9.8,
+    "cwe": "CWE-416",
+    "description": "Pre-authentication use-after-free vulnerability in Microsoft Remote Desktop Services."
+  },
+  "CVE-2017-0144": {
+    "name": "EternalBlue SMBv1 Remote Code Execution",
+    "cvss": 9.3,
+    "cwe": "CWE-119",
+    "description": "Buffer overflow in Microsoft SMBv1 protocol exploited by WannaCry and NotPetya ransomware."
+  },
+  "CVE-2014-0160": {
+    "name": "Heartbleed OpenSSL Memory Leak",
+    "cvss": 7.5,
+    "cwe": "CWE-125",
+    "description": "Out-of-bounds read in TLS heartbeat extension leaking private keys and memory contents."
+  },
+  "CVE-2014-6271": {
+    "name": "Shellshock GNU Bash Remote Code Execution",
+    "cvss": 9.8,
+    "cwe": "CWE-94",
+    "description": "Arbitrary command execution via trailing function definitions in environment variables in GNU Bash."
+  }
+}

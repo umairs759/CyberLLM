@@ -1,0 +1,153 @@
+{
+  "framework": "MITRE ATT&CK",
+  "version": "v15.1",
+  "source_name": "MITRE ATT&CK Enterprise Matrix",
+  "source_url": "https://attack.mitre.org",
+  "last_verification_date": "2026-04-15",
+  "techniques": [
+    {
+      "id": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactic": "Execution",
+      "subtechniques": [
+        "T1059.001",
+        "T1059.003",
+        "T1059.005"
+      ],
+      "description": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries.",
+      "telemetry": [
+        "Process Creation (Windows 4688, Sysmon 1)",
+        "Script Block Logging (PowerShell 4104)"
+      ],
+      "defensive_recommendations": [
+        "Enable ScriptBlock and Transcription logging",
+        "Constrain language mode for non-admin users",
+        "AppLocker / WDAC enforcement"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1059.001",
+      "name": "PowerShell",
+      "tactic": "Execution",
+      "parent_id": "T1059",
+      "description": "Adversaries may abuse PowerShell commands and scripts for execution. Common flags include -EncodedCommand (-enc), -WindowStyle Hidden, -NoProfile, -ExecutionPolicy Bypass.",
+      "telemetry": [
+        "EID 4688 with CommandLine containing powershell.exe",
+        "Sysmon 1",
+        "PowerShell EID 4104 (ScriptBlock Logging)"
+      ],
+      "defensive_recommendations": [
+        "Enforce ConstrainedLanguage mode via AppLocker/WDAC",
+        "Audit command line arguments with EID 4688 process creation audit policy",
+        "Alert on base64 encoded command arguments (-enc, -encodedcommand)"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactic": "Defense Evasion, Persistence, Privilege Escalation, Initial Access",
+      "subtechniques": [
+        "T1078.001",
+        "T1078.002",
+        "T1078.003",
+        "T1078.004"
+      ],
+      "description": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.",
+      "telemetry": [
+        "Windows EID 4624 (Logon)",
+        "Windows EID 4625 (Failed Logon)",
+        "Azure SigninLogs",
+        "Linux auth.log pam_unix"
+      ],
+      "defensive_recommendations": [
+        "Enforce phishing-resistant MFA (FIDO2)",
+        "Implement conditional access policies based on impossible travel and device compliance",
+        "Regularly audit privileged account memberships"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1003",
+      "name": "OS Credential Dumping",
+      "tactic": "Credential Access",
+      "subtechniques": [
+        "T1003.001",
+        "T1003.002",
+        "T1003.003",
+        "T1003.004",
+        "T1003.005",
+        "T1003.006"
+      ],
+      "description": "Adversaries may attempt to dump credentials to obtain account login and credential material in the form of hashes or cleartext passwords from the OS.",
+      "telemetry": [
+        "Sysmon EID 10 (ProcessAccess to lsass.exe)",
+        "Windows EID 4656/4663",
+        "Audit File System / Security SAM access"
+      ],
+      "defensive_recommendations": [
+        "Enable Credential Guard (LSA Protection RunAsPPL)",
+        "Restrict Debug Programs privilege (SeDebugPrivilege)",
+        "Deploy EDR with memory scanning capabilities"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1003.001",
+      "name": "LSASS Memory",
+      "tactic": "Credential Access",
+      "parent_id": "T1003",
+      "description": "Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS).",
+      "telemetry": [
+        "Sysmon 10 SourceImage requesting 0x1010 or 0x1F0FFF access rights on TargetImage lsass.exe",
+        "Creation of minidump files"
+      ],
+      "defensive_recommendations": [
+        "Configure RunAsPPL=1 in HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+        "Enable Windows Defender Credential Guard",
+        "Block untrusted processes from opening LSASS handles using ASR rules"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1110.003",
+      "name": "Password Spraying",
+      "tactic": "Credential Access",
+      "parent_id": "T1110",
+      "description": "Adversaries may use a single or small list of common passwords against many different accounts to avoid account lockouts.",
+      "telemetry": [
+        "Clusters of Windows EID 4625 across multiple distinct TargetUserName values with identical Status 0xC000006A (bad password)",
+        "Linux auth.log failed SSH logins from single IP across diverse usernames"
+      ],
+      "defensive_recommendations": [
+        "Deploy smart lockout (Azure AD Smart Lockout)",
+        "Implement multi-factor authentication (MFA)",
+        "Block legacy authentication protocols (e.g., Basic Auth, POP3, IMAP)"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactic": "Initial Access",
+      "subtechniques": [
+        "T1566.001",
+        "T1566.002",
+        "T1566.003"
+      ],
+      "description": "Adversaries may send phishing messages to gain access to victim systems via spearphishing attachment, link, or third-party service.",
+      "telemetry": [
+        "Secure Email Gateway (SEG) logs",
+        "Authentication-Results header (SPF=fail, DKIM=none/fail, DMARC=fail)",
+        "Endpoint proxy/DNS logs for link clicks"
+      ],
+      "defensive_recommendations": [
+        "Enforce DMARC p=reject with SPF and DKIM",
+        "Deploy modern SEG with attachment sandboxing and QR code OCR analysis",
+        "Conduct routine user security awareness training with simulated drills"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    }
+  ]
+}

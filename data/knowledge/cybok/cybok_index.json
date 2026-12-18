@@ -1,0 +1,86 @@
+{
+  "A1": {
+    "name": "Risk Management & Governance",
+    "category": "Human, Organisational & Regulatory Aspects"
+  },
+  "A2": {
+    "name": "Law & Regulation",
+    "category": "Human, Organisational & Regulatory Aspects"
+  },
+  "A3": {
+    "name": "Human Factors",
+    "category": "Human, Organisational & Regulatory Aspects"
+  },
+  "A4": {
+    "name": "Privacy & Online Rights",
+    "category": "Human, Organisational & Regulatory Aspects"
+  },
+  "B5": {
+    "name": "Malware & Attack Technologies",
+    "category": "Attacks & Defences"
+  },
+  "B6": {
+    "name": "Adversarial Behaviours",
+    "category": "Attacks & Defences"
+  },
+  "B7": {
+    "name": "Security Operations & Incident Management",
+    "category": "Attacks & Defences"
+  },
+  "B8": {
+    "name": "Forensics",
+    "category": "Attacks & Defences"
+  },
+  "C9": {
+    "name": "Cryptography",
+    "category": "Systems Security"
+  },
+  "C10": {
+    "name": "Operating Systems & Virtualisation Security",
+    "category": "Systems Security"
+  },
+  "C11": {
+    "name": "Distributed Systems Security",
+    "category": "Systems Security"
+  },
+  "C12": {
+    "name": "Formal Methods for Security",
+    "category": "Systems Security"
+  },
+  "C13": {
+    "name": "Authentication, Authorisation & Accountability",
+    "category": "Systems Security"
+  },
+  "D14": {
+    "name": "Software Security",
+    "category": "Software & Platform Security"
+  },
+  "D15": {
+    "name": "Web & Mobile Security",
+    "category": "Software & Platform Security"
+  },
+  "D16": {
+    "name": "Secure Software Lifecycle",
+    "category": "Software & Platform Security"
+  },
+  "E17": {
+    "name": "Applied Cryptography",
+    "category": "Infrastructure Security"
+  },
+  "E18": {
+    "name": "Network Security",
+    "category": "Infrastructure Security"
+  },
+  "E19": {
+    "name": "Hardware Security",
+    "category": "Infrastructure Security"
+  },
+  "E20": {
+    "name": "Cyber-Physical Systems Security",
+    "category": "Infrastructure Security"
+  },
+  "E21": {
+    "name": "Physical Layer & Telecommunications Security",
+    "category": "Infrastructure Security"
+  }
+}
