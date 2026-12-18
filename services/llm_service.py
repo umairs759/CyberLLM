@@ -116,8 +116,19 @@ def shutdown_bridge():
 # ============================================================================
 # Secret & Diagnostic Redaction
 # ============================================================================
-RE_SECRET = re.compile(r"(nvapi-[A-Za-z0-9_-]{10,}|sk-[A-Za-z0-9_-]{10,}|Bearer\s+[A-Za-z0-9_.-]{15,})", re.IGNORECASE)
-RE_SENSITIVE_FIELD = re.compile(r"(?i)(authorization|api[_-]?key|password|passwd|token|session[_-]?id)\s*([:=])\s*([^\s,;]+)")
+# Strict, boundary-anchored patterns to avoid false positives with CyBOK identifiers
+# (e.g. "risk-management" contains "sk-" substring).
+RE_SECRET = re.compile(
+    r"(?<![A-Za-z0-9])nvapi-[A-Za-z0-9_-]{20,}"
+    r"|(?<![A-Za-z0-9])sk-ant-[A-Za-z0-9_-]{12,}"
+    r"|(?<![A-Za-z0-9])sk-[A-Za-z0-9_-]{32,}"
+    r"|(?<![A-Za-z0-9])eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{2,}\.[A-Za-z0-9_-]{2,}"
+    r"|(?<![A-Za-z0-9])(?:ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})",
+    re.IGNORECASE,
+)
+RE_SENSITIVE_FIELD = re.compile(
+    r"(?i)(authorization|api[_-]?key|password|passwd|token|session[_-]?id)\s*([:=])\s*([^\s,;]+)"
+)
 
 def redact_secrets(val: Any) -> str:
     """Redact sensitive API keys, tokens, and credentials from diagnostics."""
